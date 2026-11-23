@@ -227,6 +227,16 @@
   margin: 0;
 }
 
+/* On phones the header can't fit the CTA + theme + language + menu buttons
+   (it overflowed to ~474px and pushed the menu button off-screen). The
+   Free Kundali link is in the mobile menu and the home hero, so hide the
+   header CTA on narrow screens. */
+@media (max-width: 639px) {
+  .public-cta-link {
+    display: none;
+  }
+}
+
 @media (min-width: 900px) {
   .public-header {
     padding: var(--space-4) var(--space-8);

@@ -5,15 +5,36 @@ function required(name, fallback) {
   return value;
 }
 
+// Allow both "example.com" and "www.example.com" for every configured
+// origin, so the site works no matter which one the visitor opens.
+// localhost and bare IP addresses are left as-is.
+function withWwwVariants(origins) {
+  const result = new Set(origins);
+  origins.forEach((origin) => {
+    try {
+      const url = new URL(origin);
+      const host = url.hostname;
+      if (host === 'localhost' || /^[\d.]+$/.test(host) || host.includes(':') || !host.includes('.')) return;
+      const twinHost = host.startsWith('www.') ? host.slice(4) : `www.${host}`;
+      result.add(`${url.protocol}//${twinHost}${url.port ? `:${url.port}` : ''}`);
+    } catch {
+      // Not a valid URL - keep the original entry only.
+    }
+  });
+  return [...result];
+}
+
 const env = {
   nodeEnv: required('NODE_ENV', 'development'),
   port: parseInt(required('PORT', '5000'), 10),
   apiBasePath: required('API_BASE_PATH', '/api/v1'),
 
-  corsOrigins: required('CORS_ORIGINS', 'http://localhost:5173')
-    .split(',')
-    .map((origin) => origin.trim())
-    .filter(Boolean),
+  corsOrigins: withWwwVariants(
+    required('CORS_ORIGINS', 'http://localhost:5173')
+      .split(',')
+      .map((origin) => origin.trim())
+      .filter(Boolean)
+  ),
 
   db: {
     host: required('DB_HOST', 'localhost'),
