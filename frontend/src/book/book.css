@@ -180,3 +180,16 @@
   }
   .bk-page:last-child { break-after: auto; page-break-after: auto; }
 }
+
+/* Compact Pratyantardasha grid: 3 columns of small tables */
+.bk-three-col { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm 4mm; }
+.bk-three-col .bk-mini { min-width: 0; }
+.bk-three-col .bk-h4 { margin: 0; font-size: 8.5pt; }
+.bk-tiny { font-size: 7pt; color: var(--bk-muted); margin: 0 0 0.6mm; }
+.bk-pt { font-size: 7.5pt; margin-bottom: 0; }
+.bk-pt th { font-size: 7pt; padding: 0.5mm 1mm; }
+.bk-pt td { padding: 0.35mm 1mm; }
+
+.bk-partner { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; flex-basis: 100%; padding-top: 8px; border-top: 1px solid #5a4a2a; }
+.bk-partner input { padding: 6px 8px; border-radius: 6px; border: 1px solid #b8860b; background: #fff; color: #1a1206; font-size: 14px; max-width: 190px; }
+.bk-error { color: #ffb4a8; }

@@ -2,6 +2,7 @@ const kundaliService = require('./kundaliService');
 const kundaliBookRepository = require('../repositories/kundaliBookRepository');
 const bookProvider = require('../providers/astrology/kundaliBookProvider');
 const interpretation = require('./bookInterpretationService');
+const advanced = require('./bookAdvancedService');
 const vimshottari = require('./vimshottariService');
 const { validateDashaTree } = require('../utils/bookValidators');
 const logger = require('../utils/logger');
@@ -59,7 +60,8 @@ async function buildBook(kundali) {
 
   // Dasha: provider dates for Maha/Antar, calculated Pratyantar split.
   const tree = buildDashaTree(kundali.dashas);
-  const dashaTree = vimshottari.withPratyantars(tree, today);
+  // Full third level: every Antardasha of every Mahadasha, past and future (81 x 9 sub-periods).
+  const dashaTree = vimshottari.withPratyantars(tree, today, tree.length, { includePast: true });
   const current = vimshottari.currentPeriods(tree, today);
   const treeCheck = validateDashaTree(tree);
   const apiNow = providerData.dashaNow.data;
@@ -67,7 +69,13 @@ async function buildBook(kundali) {
     ? apiNow.pratyantar.planet === current.pratyantar.planet : null;
 
   const shadbala = providerData.shadbala.data;
-  const { yogas: extraYogas, doshas: extraDoshas } = interpretation.extendedYogasAndDoshas(planets, lagnaSign);
+  const baseExtras = interpretation.extendedYogasAndDoshas(planets, lagnaSign);
+  const kaalSarpPresent = (kundali.doshas || []).some((d) => /Kaal Sarp/i.test(d.dosha_name) && d.present);
+  const moreExtras = advanced.moreYogasAndDoshas(planets, lagnaSign, { moonNakshatra: kundali.nakshatra, kaalSarpPresent });
+  const dedupe = (list) => { const seen = new Set(); return list.filter((x) => (seen.has(x.key) ? false : seen.add(x.key))); };
+  const extraYogas = dedupe([...baseExtras.yogas, ...moreExtras.yogas]);
+  const extraDoshas = dedupe([...baseExtras.doshas, ...moreExtras.doshas]);
+  const d9 = providerData.charts.data?.D9 || null;
 
   const saturnTransit = transits.data?.transits?.find((t) => t.planet === 'Saturn');
   const sadeSati = saturnTransit
@@ -97,10 +105,20 @@ async function buildBook(kundali) {
       shadbala: providerData.shadbala,
       dashaNow: providerData.dashaNow,
       panchang: providerData.panchang,
+      ascendant: providerData.ascendant,
       bhavaChalit: providerData.bhavaChalit,
     },
     calculated: {
-      dasha: { tree: dashaTree, current },
+      dasha: {
+        tree: dashaTree,
+        current,
+        balance: advanced.dashaBalance(tree, String(kundali.date_of_birth).slice(0, 10)),
+        analysis: advanced.analyseDashas({ tree, planets, lagnaSign, shadbala, today }),
+      },
+      combustion: advanced.computeCombustion(planets),
+      vargottama: advanced.computeVargottama(planets, d9),
+      functionalNature: advanced.functionalNature(lagnaSign),
+      jaimini: advanced.jaiminiKarakas(planets, d9),
       houses: interpretation.analyseHouses(planets, lagnaSign),
       aspects: interpretation.computeAspects(planets),
       conjunctions: interpretation.computeConjunctions(planets),

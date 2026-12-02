@@ -50,6 +50,17 @@ export async function getKundaliBook(id, accessToken, { refresh = false } = {}) 
   return res.data.data;
 }
 
+// Gun Milan between the book's native and a partner. The partner's details
+// are used for this one calculation on the server and are not stored.
+export async function compareBookPartner(id, accessToken, partner) {
+  const res = await apiClient.post(
+    `/kundalis/${id}/book/gun-milan`,
+    { partner },
+    { params: accessToken ? { accessToken } : undefined, timeout: 90000 }
+  );
+  return res.data.data;
+}
+
 export function getPublicPdfUrl(id, accessToken) {
   const base = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1';
   return `${base}/kundalis/${id}/pdf?accessToken=${encodeURIComponent(accessToken)}`;

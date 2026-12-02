@@ -2,9 +2,11 @@ const {
   ZODIAC_SIGNS, NAKSHATRAS, NAKSHATRA_GANA, NAKSHATRA_LORDS, SIGN_VARNA, SIGN_VASHYA,
   NAKSHATRA_YONI, PLANET_FRIENDSHIP, YONI_ENEMIES, YONI_FRIENDS,
 } = require('../constants/gunaMilanTables');
+const { canonicalNakshatra } = require('../utils/nakshatra');
 
 function nakIndex(name) {
-  return NAKSHATRAS.indexOf(name);
+  // Accept the provider's spellings ("Poorvaashaada") as well as our canonical names.
+  return NAKSHATRAS.indexOf(canonicalNakshatra(name));
 }
 
 /**

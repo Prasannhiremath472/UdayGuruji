@@ -1,6 +1,7 @@
 import { translatePlanet, translateSign, translateNakshatra } from '../i18n/astrologyTerms';
 import BookChart from './BookChart';
 import { DataTable, Unavailable } from './BookPage';
+import { buildExtraChapters } from './chaptersExtra';
 import {
   GRAHAS, SIGNS, SIGN_LORDS, VARGA_KEYS, chunk, signNumber, formatDegree, formatUtcOffset, formatTime,
   nameKey, canonicalNakshatra, ordinalEn,
@@ -14,7 +15,7 @@ const AREAS = ['marriage', 'career', 'finance', 'education', 'family', 'health']
  * Every page's content is sized (by chunking) to fit one A4 sheet, so the
  * page count - and therefore the table of contents - is known up front.
  */
-export function buildChapters({ kundali, book, t, lang }) {
+export function buildChapters({ kundali, book, t, lang, match }) {
   const T = (key, opts) => t(`kbook.${key}`, opts);
   const pl = (n) => translatePlanet(n, lang);
   const sg = (n) => translateSign(n, lang);
@@ -40,6 +41,18 @@ export function buildChapters({ kundali, book, t, lang }) {
   const ascSign = signNumber(kundali.lagna);
   const planetsAsChart = planets.map((p) => ({ planet: p.planet, sign: signNumber(p.sign), retrograde: Boolean(p.retrograde) }));
   const lagnaLord = SIGN_LORDS[ascSign - 1];
+  const asc = book?.provider?.ascendant;
+  // New yogas/doshas have names under yogaNames2/doshaNames2 (the first release's under yogaNames/doshaNames).
+  const nameOf = (group, rawKey, fallback) => {
+    const key = nameKey(rawKey);
+    return t(`kbook.${group}.${key}`, { defaultValue: t(`kbook.${group}2.${key}`, { defaultValue: fallback || rawKey }) });
+  };
+  const textOf = (group, rawKey, fallback) => {
+    const key = nameKey(rawKey);
+    return t(`kbook.${group}.${key}`, { defaultValue: t(`kbook.${group}2.${key}`, { defaultValue: fallback || '' }) });
+  };
+  const yogaName = (k, f) => nameOf('yogaNames', k, f);
+  const doshaName = (k, f) => nameOf('doshaNames', k, f);
 
   const chapters = [];
   const add = (id, source, pages, available = true) => chapters.push({ id, source, available, pages });
@@ -77,6 +90,7 @@ export function buildChapters({ kundali, book, t, lang }) {
   // 2. Lagna and Rashi
   const lagnaH = houses[0];
   const rashiLord = SIGN_LORDS[signNumber(kundali.rashi) - 1];
+  const ascData = asc?.status === 'available' ? asc.data : null;
   add('lagna', 'mixed', [
     <>
       <Block title={T('lagna.lagnaTitle')}>
@@ -87,10 +101,23 @@ export function buildChapters({ kundali, book, t, lang }) {
             house: lagnaH?.lordHouse ? H(lagnaH.lordHouse) : '—', lordSign: lagnaH?.lordSign ? sg(lagnaH.lordSign) : '—',
           })}
         </p>
+        {ascData ? (
+          <DataTable
+            className="bk-kv"
+            compact
+            rows={[
+              [T('lagna2.degree'), formatDegree(ascData.degree)],
+              [T('lagna2.nakshatra'), `${nk(ascData.nakshatra)} · ${T('common.pada')} ${ascData.pada}`],
+              [T('lagna2.nakshatraLord'), ascData.nakshatraLord ? pl(ascData.nakshatraLord) : T('common.dash')],
+            ]}
+          />
+        ) : <p className="bk-muted">{T('lagna2.unavailable')}</p>}
+        <p className="bk-p"><strong>{T('lagna2.personality')}:</strong> {T(`lagnaDesc.${kundali.lagna}`, { defaultValue: '' })}</p>
       </Block>
       <Block title={T('lagna.rashiTitle')}>
         <p className="bk-big">{sg(kundali.rashi)}</p>
         <p className="bk-p">{T('lagna.rashiText', { sign: sg(kundali.rashi), lord: pl(rashiLord) })}</p>
+        <p className="bk-p"><strong>{T('lagna2.moonPersonality')}:</strong> {T(`rashiDesc.${kundali.rashi}`, { defaultValue: '' })}</p>
       </Block>
       <Block title={T('lagna.nakTitle')}>
         <p className="bk-big">{nk(kundali.nakshatra)} · {T('common.pada')} {kundali.nakshatra_pada}</p>
@@ -100,16 +127,20 @@ export function buildChapters({ kundali, book, t, lang }) {
   ]);
 
   // 3. Planetary positions
+  const combustSet = new Set((calc.combustion || []).filter((x) => x.combust).map((x) => x.planet));
+  const vargSet = new Set(calc.vargottama || []);
   add('planets', 'mixed', [
     <>
       <p className="bk-p">{T('planets.intro')}</p>
       <DataTable
-        head={[T('common.planet'), T('common.sign'), T('common.degree'), T('common.house'), T('common.nakshatra'), T('common.pada'), T('common.retro'), T('common.dignity')]}
+        head={[T('common.planet'), T('common.sign'), T('common.degree'), T('common.house'), T('common.nakshatra'), T('common.pada'), T('common.retro'), T('common.dignity'), T('functional.combust'), T('functional.vargottamaCol')]}
         rows={planets.map((p) => [
           pl(p.planet), sg(p.sign), formatDegree(p.degree), p.house, nk(p.nakshatra), p.nakshatra_pada,
           p.retrograde ? T('common.retroShort') : '',
           dig(strengthOf(p.planet)?.dignity) || T('common.dash'),
+          combustSet.has(p.planet) ? '✓' : '', vargSet.has(p.planet) ? '✓' : '',
         ])}
+        compact
       />
     </>,
   ]);
@@ -232,13 +263,21 @@ export function buildChapters({ kundali, book, t, lang }) {
 
   // 10. Yogas
   const yogaItems = [
-    ...(kundali.yogas || []).map((y) => ({ key: nameKey(y.yoga_name), name: y.yoga_name, fallback: y.description, planets: null })),
-    ...(calc.extraYogas || []).map((y) => ({ key: nameKey(y.key), name: y.name, fallback: null, planets: y.planets })),
+    ...(kundali.yogas || []).map((y) => ({ key: nameKey(y.yoga_name), name: y.yoga_name, fallback: y.description, planets: null, detail: null })),
+    ...(calc.extraYogas || []).map((y) => ({ key: nameKey(y.key), name: y.name, fallback: null, planets: y.planets, detail: y.detail || null })),
   ];
+  const detailOf = (item) => {
+    if (!item.detail) return null;
+    if (item.key === 'parivartanayoga') return T(`parivartanaKinds.${item.detail}`);
+    if (item.key === 'amalayoga') return T(`amalaFrom.${item.detail}`);
+    if (item.key === 'gandmooldosha') return nk(item.detail);
+    if (item.key === 'kaalsarptype') return `${T(`kaalSarpTypes.${item.detail}`, { defaultValue: item.detail })} ${T('doshaNames2.kaalsarptype')}`;
+    return null;
+  };
   const yogaCard = (y) => (
-    <Block key={y.key} title={t(`kbook.yogaNames.${y.key}`, { defaultValue: y.name })}>
-      <p className="bk-p">{t(`kbook.yogaText.${y.key}`, { defaultValue: y.fallback || '' })}</p>
-      {y.planets ? <p className="bk-muted">{T('yogas.formedBy', { planets: list(y.planets) })}</p> : null}
+    <Block key={y.key + (y.planets ? y.planets.join('') : '')} title={yogaName(y.key, y.name)}>
+      <p className="bk-p">{textOf('yogaText', y.key, y.fallback)}</p>
+      {y.planets ? <p className="bk-muted">{T('yogas.formedBy', { planets: list(y.planets) })}{detailOf(y) ? ` · ${detailOf(y)}` : ''}</p> : null}
     </Block>
   );
   add('yogas', 'software', yogaItems.length
@@ -247,34 +286,28 @@ export function buildChapters({ kundali, book, t, lang }) {
 
   // 11. Doshas
   const doshaItems = [
-    ...(kundali.doshas || []).map((d) => ({ key: nameKey(d.dosha_name), name: d.dosha_name, present: Boolean(d.present), fallback: d.description })),
-    ...(calc.extraDoshas || []).map((d) => ({ key: nameKey(d.key), name: d.name, present: true, fallback: null })),
+    ...(kundali.doshas || []).map((d) => ({ key: nameKey(d.dosha_name), name: d.dosha_name, present: Boolean(d.present), fallback: d.description, detail: null })),
+    ...(calc.extraDoshas || []).map((d) => ({ key: nameKey(d.key), name: d.name, present: true, fallback: null, detail: d.detail || null })),
   ];
   const doshaPresent = doshaItems.filter((d) => d.present);
+  const doshaCard = (d) => (
+    <Block key={d.key} title={doshaName(d.key, d.name)}>
+      <p className="bk-p">{textOf('doshaText', d.key, d.fallback)}</p>
+      {detailOf(d) ? <p className="bk-muted">{detailOf(d)}</p> : null}
+    </Block>
+  );
   add('doshas', 'software', [
     <>
       <p className="bk-p">{T('doshas.intro')}</p>
       <h3 className="bk-h3">{T('doshas.checked')}</h3>
       <DataTable
-        rows={doshaItems.map((d) => [t(`kbook.doshaNames.${d.key}`, { defaultValue: d.name }), d.present ? T('common.present') : T('common.absent')])}
+        rows={doshaItems.map((d) => [doshaName(d.key, d.name), d.present ? T('common.present') : T('common.absent')])}
         compact
       />
       {doshaPresent.length === 0 ? <p className="bk-p">{T('doshas.none')}</p> : null}
-      {doshaPresent.slice(0, 4).map((d) => (
-        <Block key={d.key} title={t(`kbook.doshaNames.${d.key}`, { defaultValue: d.name })}>
-          <p className="bk-p">{t(`kbook.doshaText.${d.key}`, { defaultValue: d.fallback || '' })}</p>
-        </Block>
-      ))}
+      {doshaPresent.slice(0, 2).map(doshaCard)}
     </>,
-    ...(doshaPresent.length > 4 ? [
-      <>
-        {doshaPresent.slice(4).map((d) => (
-          <Block key={d.key} title={t(`kbook.doshaNames.${d.key}`, { defaultValue: d.name })}>
-            <p className="bk-p">{t(`kbook.doshaText.${d.key}`, { defaultValue: d.fallback || '' })}</p>
-          </Block>
-        ))}
-      </>,
-    ] : []),
+    ...chunk(doshaPresent.slice(2), 6).map((g) => <>{g.map(doshaCard)}</>),
   ]);
 
   // 12. Shadbala
@@ -319,9 +352,12 @@ export function buildChapters({ kundali, book, t, lang }) {
   // 13. Vimshottari Dasha
   const tree = calc.dasha?.tree || [];
   const current = calc.dasha?.current;
+  const balance = calc.dasha?.balance;
+  const analysis = calc.dasha?.analysis || [];
+  const fmtShort = (d) => (d ? new Date(`${String(d).slice(0, 10)}T00:00:00`).toLocaleDateString(locale, { day: '2-digit', month: 'short', year: '2-digit' }) : '');
   if (tree.length) {
     const spanDays = (n) => (Date.parse(n.endDate) - Date.parse(n.startDate)) / 86400000;
-    const total = tree.reduce((s, n) => s + spanDays(n), 0);
+    const total = tree.reduce((sum, n) => sum + spanDays(n), 0);
     const dashaPages = [];
     dashaPages.push(
       <>
@@ -333,6 +369,7 @@ export function buildChapters({ kundali, book, t, lang }) {
             {current.pratyantar ? <p className="bk-muted">{fmtDate(current.pratyantar.startDate)} – {fmtDate(current.pratyantar.endDate)}</p> : null}
           </div>
         ) : null}
+        {balance ? <p className="bk-p">{T('dashaPhala.balance', { planet: pl(balance.planet), years: balance.years, months: balance.months, days: balance.days })}</p> : null}
         <h3 className="bk-h3">{T('dasha.timeline')}</h3>
         <div className="bk-timeline">
           {tree.map((m) => (
@@ -346,24 +383,37 @@ export function buildChapters({ kundali, book, t, lang }) {
         <DataTable head={[T('dasha.maha'), T('common.start'), T('common.end')]} rows={tree.map((m) => [pl(m.planet), fmtDate(m.startDate), fmtDate(m.endDate)])} />
       </>
     );
-    chunk(tree, 3).forEach((group) => dashaPages.push(
+    const relOf = (a) => (a ? T(`dashaPhala.relations.${a.relation}`) : T('common.dash'));
+    chunk(tree, 3).forEach((group, gi) => dashaPages.push(
       <>
-        {group.map((m) => (
-          <Block key={m.planet + m.startDate} title={T('dasha.antarTitle', { maha: pl(m.planet) })}>
-            <DataTable head={[T('dasha.antar'), T('common.start'), T('common.end')]} rows={(m.children || []).map((a) => [pl(a.planet), fmtDate(a.startDate), fmtDate(a.endDate)])} compact />
-          </Block>
-        ))}
+        {gi === 0 ? <p className="bk-muted">{T('dashaPhala.antarNote')}</p> : null}
+        {group.map((m) => {
+          const an = analysis.find((x) => x.planet === m.planet && x.startDate === m.startDate);
+          return (
+            <Block key={m.planet + m.startDate} title={T('dasha.antarTitle', { maha: pl(m.planet) })}>
+              <DataTable
+                head={[T('dasha.antar'), T('common.start'), T('common.end'), T('dashaPhala.relation'), T('dashaPhala.fromMaha')]}
+                rows={(m.children || []).map((a, i) => {
+                  const x = an?.antars?.[i];
+                  return [pl(a.planet), fmtDate(a.startDate), fmtDate(a.endDate), relOf(x), x?.fromMaha ? H(x.fromMaha) : T('common.dash')];
+                })}
+                compact
+              />
+            </Block>
+          );
+        })}
       </>
     ));
     const prat = tree.flatMap((m) => (m.children || []).filter((a) => a.children && a.children.length).map((a) => ({ maha: m.planet, antar: a })));
-    chunk(prat, 6).forEach((group, i) => dashaPages.push(
+    chunk(prat, 12).forEach((group, i) => dashaPages.push(
       <>
         {i === 0 ? <p className="bk-muted">{T('dasha.pratyantarNote')}</p> : null}
-        <div className="bk-two-col">
+        <div className="bk-three-col">
           {group.map((g) => (
             <div key={g.maha + g.antar.startDate} className="bk-mini">
-              <h4 className="bk-h4">{T('dasha.pratyantarTitle', { maha: pl(g.maha), antar: pl(g.antar.planet) })}</h4>
-              <DataTable head={[T('dasha.pratyantar'), T('common.start'), T('common.end')]} rows={g.antar.children.map((c) => [pl(c.planet), fmtDate(c.startDate), fmtDate(c.endDate)])} compact />
+              <h4 className="bk-h4">{pl(g.maha)} – {pl(g.antar.planet)}</h4>
+              <p className="bk-tiny">{fmtShort(g.antar.startDate)} – {fmtShort(g.antar.endDate)}</p>
+              <DataTable head={[T('dasha.pratyantar'), T('common.start')]} rows={g.antar.children.map((c2) => [pl(c2.planet), fmtShort(c2.startDate)])} compact className="bk-pt" />
             </div>
           ))}
         </div>
@@ -425,7 +475,43 @@ export function buildChapters({ kundali, book, t, lang }) {
       [T('panchang.hora'), horaTxt],
       [T('panchang.choghadiya'), hit(d.choghadiyaAtBirth)],
     ];
-    add('panchang', 'provider', [<><p className="bk-p">{T('panchang.intro')}</p><DataTable className="bk-kv" rows={rows} /></>]);
+    const tod = d.timesOfDay;
+    const birthStamp = `${String(kundali.date_of_birth).slice(0, 10)} ${formatTime(kundali.time_of_birth)}:00`;
+    const hm = (stamp) => {
+      const text = String(stamp);
+      return text.slice(0, 10) === birthStamp.slice(0, 10) ? text.slice(11, 16) : `${text.slice(8, 10)}/${text.slice(5, 7)} ${text.slice(11, 16)}`;
+    };
+    const periodKeys = ['abhijit', 'amrit_kaal', 'brahma_muhurat', 'rahu_kalam', 'yama_gandam', 'gulika_kalam', 'dur_muhurat', 'varjyam'];
+    const goodKeys = ['abhijit', 'amrit_kaal', 'brahma_muhurat'];
+    const timeRows = [];
+    const inside = [];
+    for (const key of periodKeys) {
+      const v = tod && tod[key];
+      if (!v) continue;
+      const items = v.starts_at ? [v] : Object.values(v);
+      items.forEach((it, idx) => {
+        const label = `${T(`panchang2.${key}`)}${items.length > 1 ? ` ${idx + 1}` : ''}`;
+        timeRows.push([label, hm(it.starts_at), hm(it.ends_at), goodKeys.includes(key) ? T('panchang2.good') : T('panchang2.bad')]);
+        if (it.starts_at <= birthStamp && birthStamp < it.ends_at) inside.push(label);
+      });
+    }
+    const panchangPages = [
+      <>
+        <p className="bk-p">{T('panchang.intro')}</p>
+        <DataTable className="bk-kv" rows={rows} />
+        {!tod ? <p className="bk-muted">{T('panchang2.unavailable')}</p> : null}
+      </>,
+    ];
+    if (tod) {
+      panchangPages.push(
+        <>
+          <h3 className="bk-h3">{T('panchang2.timesTitle')}</h3>
+          <DataTable head={[T('panchang2.name'), T('panchang2.from'), T('panchang2.to'), T('panchang2.kind')]} rows={timeRows} />
+          <p className="bk-callout">{inside.length ? T('panchang2.birthIn', { names: inside.join(', ') }) : T('panchang2.birthNone')}</p>
+        </>
+      );
+    }
+    add('panchang', 'provider', panchangPages);
   } else {
     add('panchang', 'provider', [<><p className="bk-p">{T('panchang.intro')}</p><Unavailable reason={pc?.reason} /></>], false);
   }
@@ -434,6 +520,52 @@ export function buildChapters({ kundali, book, t, lang }) {
   const ka = calc.kootaAttributes;
   const kootas = [['varna', 1], ['vashya', 2], ['tara', 3], ['yoni', 4], ['graha', 5], ['gana', 6], ['bhakoot', 7], ['nadi', 8]];
   const descKey = { varna: 'varnaDesc', vashya: 'vashyaDesc', tara: 'taraDesc', yoni: 'yoniDesc', graha: 'grahaDesc', gana: 'ganaDesc', bhakoot: 'bhakootDesc', nadi: 'nadiDesc' };
+  const kootaKey = { Varna: 'varna', Vashya: 'vashya', Tara: 'tara', Yoni: 'yoni', 'Graha Maitri': 'graha', Gana: 'gana', Bhakoot: 'bhakoot', Nadi: 'nadi' };
+  let gunPartnerPage = null;
+  if (match) {
+    const pv = match.provider;
+    const names = Object.keys(kootaKey);
+    const localOf = (n) => match.local.kootas.find((k) => k.name === n);
+    const scoreOf = (n) => (pv ? pv.kootas[n]?.score : localOf(n)?.score);
+    const total = pv ? pv.totalScore : match.local.totalScore;
+    const verdictKey = total >= 28 ? 'excellent' : total >= 21 ? 'good' : total >= 18 ? 'average' : 'low';
+    const nadiZero = scoreOf('Nadi') === 0;
+    const bhakootZero = scoreOf('Bhakoot') === 0;
+    const rows2 = names.map((n) => {
+      const row = [T(`gunmilan.${kootaKey[n]}`), localOf(n)?.maxScore ?? '', pv ? (pv.kootas[n]?.score ?? T('common.dash')) : T('common.dash')];
+      row.push(localOf(n)?.score ?? T('common.dash'));
+      return row;
+    });
+    rows2.push([T('gunPartner.total'), 36, pv ? pv.totalScore : T('common.dash'), match.local.totalScore]);
+    gunPartnerPage = (
+      <>
+        <h3 className="bk-h3">{T('gunPartner.title')}</h3>
+        <p className="bk-p">{T('gunPartner.role', { native: kundali.full_name, role: T(`gunPartner.${match.nativeRole}`) })}</p>
+        <DataTable
+          head={['', T('common.name'), T('common.dob'), T('common.pob'), T('gunPartner.moon')]}
+          rows={[
+            ['1', kundali.full_name, fmtDate(kundali.date_of_birth), kundali.place_of_birth, `${sg(match.native.moonSign)} · ${nk(match.native.nakshatra)}`],
+            ['2', match.partner.fullName, fmtDate(match.partner.dateOfBirth), match.partner.placeOfBirth, `${sg(match.partner.moonSign)} · ${nk(match.partner.nakshatra)}`],
+          ]}
+          compact
+        />
+        <h3 className="bk-h3">{pv ? T('gunPartner.providerTitle') : T('gunPartner.localTitle')}</h3>
+        <DataTable
+          head={[T('gunPartner.koota'), T('gunPartner.max'), `${T('gunPartner.score')} (API)`, `${T('gunPartner.score')} (${T('gunPartner.localShort')})`]}
+          rows={rows2}
+          compact
+        />
+        <p className="bk-callout"><strong>{T('gunPartner.verdict', { verdict: T(`gunPartner.${verdictKey}`) })}</strong></p>
+        <p className="bk-p">{nadiZero ? T('gunPartner.nadiDosha') : ''} {bhakootZero ? T('gunPartner.bhakootDosha') : ''} {!nadiZero && !bhakootZero ? T('gunPartner.noDosha') : ''}</p>
+        <p className="bk-muted">
+          {pv
+            ? (match.consistent ? T('gunPartner.consistent') : T('gunPartner.inconsistent', { local: match.local.totalScore, provider: pv.totalScore }))
+            : T('gunPartner.providerDown')}
+        </p>
+        <p className="bk-muted">{T('gunPartner.note')}</p>
+      </>
+    );
+  }
   add('gunmilan', 'calculated', [
     <>
       <p className="bk-p">{T('gunmilan.intro')}</p>
@@ -453,8 +585,9 @@ export function buildChapters({ kundali, book, t, lang }) {
       ) : <Unavailable />}
       <h3 className="bk-h3">{T('gunmilan.kootaTitle')}</h3>
       <DataTable head={['#', T('common.name'), T('gunmilan.points'), '']} rows={kootas.map(([k, pts], i) => [i + 1, T(`gunmilan.${k}`), pts, T(`gunmilan.${descKey[k]}`)])} compact />
-      <p className="bk-callout">{T('gunmilan.scoreNA')}</p>
+      {!match ? <p className="bk-callout">{T('gunmilan.scoreNA')}</p> : null}
     </>,
+    ...(match ? [gunPartnerPage] : []),
   ], Boolean(ka));
 
   // 17-22. Life areas (two pages each)
@@ -559,14 +692,15 @@ export function buildChapters({ kundali, book, t, lang }) {
       </>
     ));
   }
-  const doshaKeys = [...new Set((rem?.doshas || []).map((d) => nameKey(d)))];
+  const remedyTextFor = (k) => textOf('remedyDosha', k, '');
+  const doshaKeys = [...new Set((rem?.doshas || []).map((d) => nameKey(d)))].filter((k) => remedyTextFor(k));
   remedyPages.push(
     <>
       <h3 className="bk-h3">{T('remedies.doshaTitle')}</h3>
       {doshaKeys.length === 0 && !(calc.sadeSati?.active) ? <p className="bk-p">{T('common.none')}</p> : null}
       <ul className="bk-list">
         {doshaKeys.map((k) => (
-          <li key={k}><strong>{t(`kbook.doshaNames.${k}`, { defaultValue: k })}:</strong> {t(`kbook.remedyDosha.${k}`, { defaultValue: '' })}</li>
+          <li key={k}><strong>{doshaName(k, k)}:</strong> {remedyTextFor(k)}</li>
         ))}
         {calc.sadeSati?.active ? <li><strong>{T('transits.sadeSati')}:</strong> {T('remedyDosha.sadesati')}</li> : null}
       </ul>
@@ -577,5 +711,15 @@ export function buildChapters({ kundali, book, t, lang }) {
   );
   add('remedies', 'software', remedyPages);
 
-  return chapters;
+  const ctx = {
+    T, t, pl, sg, nk, list, fmtDate, dig, tone, H, Block, kundali, book, calc, strengthOf, yogaName, doshaName,
+  };
+  buildExtraChapters(ctx, add);
+
+  const ORDER = [
+    'glance', 'birth', 'lagna', 'nakshatra', 'planets', 'planetwise', 'functional', 'karakas', 'd1', 'bhava', 'vargas',
+    'houses', 'aspects', 'yogas', 'doshas', 'shadbala', 'dasha', 'dashaphala', 'ashtakavarga', 'panchang', 'gunmilan',
+    ...AREAS, 'transits', 'remedies',
+  ];
+  return ORDER.map((id) => chapters.find((c) => c.id === id)).filter(Boolean);
 }

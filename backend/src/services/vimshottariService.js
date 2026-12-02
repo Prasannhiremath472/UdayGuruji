@@ -55,12 +55,11 @@ function currentPeriods(tree, dateStr) {
 
 /**
  * Attaches calculated Pratyantardashas (level 3) to the Antardashas of the
- * Mahadashas that are running now and next, which keeps the printed book
- * to a sensible length (a full 9x9x9 table would be 729 rows).
+ * Mahadashas that are running now and next (or, with includePast, from the first Mahadasha).
  */
-function withPratyantars(tree, dateStr, mahaCount = 2) {
+function withPratyantars(tree, dateStr, mahaCount = 2, { includePast = false } = {}) {
   const idx = (tree || []).findIndex((m) => m.startDate <= dateStr && dateStr <= m.endDate);
-  const from = idx < 0 ? 0 : idx;
+  const from = includePast || idx < 0 ? 0 : idx;
   return (tree || []).map((maha, i) => {
     if (i < from || i >= from + mahaCount) return maha;
     return {

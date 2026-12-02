@@ -3,7 +3,7 @@ import { useParams, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import '../../book/registerBookI18n';
 import KundaliBook from '../../book/KundaliBook';
-import { getKundaliById, getKundaliBook } from '../../services/kundaliService';
+import { getKundaliById, getKundaliBook, compareBookPartner } from '../../services/kundaliService';
 import '../../book/book.css';
 
 const LANGS = [
@@ -26,6 +26,25 @@ export default function KundaliBookPage() {
 
   const [state, setState] = useState({ status: 'loading', kundali: null, book: null, error: null });
   const [pageCount, setPageCount] = useState(0);
+  const [match, setMatch] = useState(null);
+  const [partnerOpen, setPartnerOpen] = useState(false);
+  const [partnerForm, setPartnerForm] = useState({ fullName: '', dateOfBirth: '', timeOfBirth: '', placeOfBirth: '' });
+  const [partnerState, setPartnerState] = useState({ busy: false, error: null });
+
+  const updatePartner = (field) => (e) => setPartnerForm((f) => ({ ...f, [field]: e.target.value }));
+  const submitPartner = async (e) => {
+    e.preventDefault();
+    setPartnerState({ busy: true, error: null });
+    try {
+      const result = await compareBookPartner(id, accessToken, partnerForm);
+      setMatch(result);
+      setPartnerOpen(false);
+      setPartnerState({ busy: false, error: null });
+    } catch (err) {
+      const detail = err.response?.data?.errors?.[0]?.message || err.response?.data?.message;
+      setPartnerState({ busy: false, error: detail || t('kbook.toolbar2.partnerError') });
+    }
+  };
 
   const load = useCallback(() => {
     let cancelled = false;
@@ -80,9 +99,29 @@ export default function KundaliBookPage() {
         <button type="button" className="bk-print" onClick={() => window.print()}>
           {t('kbook.toolbar.print')}{pageCount ? ` (${t('kbook.toolbar.pages', { n: pageCount })})` : ''}
         </button>
+        {match ? (
+          <button type="button" onClick={() => setMatch(null)}>{t('kbook.toolbar2.partnerRemove')}</button>
+        ) : (
+          <button type="button" className="bk-partner-open" onClick={() => setPartnerOpen((o) => !o)}>{t('kbook.toolbar2.partnerButton')}</button>
+        )}
         <span className="bk-toolbar-hint">{t('kbook.toolbar.hint')}</span>
+        {partnerOpen && !match ? (
+          <form className="bk-partner" onSubmit={submitPartner}>
+            <strong>{t('kbook.toolbar2.partnerTitle')}</strong>
+            <input name="partnerName" required minLength={2} maxLength={150} placeholder={t('kbook.toolbar2.partnerName')} aria-label={t('kbook.toolbar2.partnerName')} value={partnerForm.fullName} onChange={updatePartner('fullName')} />
+            <input name="partnerDob" type="date" required max={new Date().toISOString().slice(0, 10)} aria-label={t('kbook.toolbar2.partnerDob')} value={partnerForm.dateOfBirth} onChange={updatePartner('dateOfBirth')} />
+            <input name="partnerTob" type="time" required aria-label={t('kbook.toolbar2.partnerTob')} value={partnerForm.timeOfBirth} onChange={updatePartner('timeOfBirth')} />
+            <input name="partnerPob" required minLength={2} maxLength={255} placeholder={t('kbook.toolbar2.partnerPob')} aria-label={t('kbook.toolbar2.partnerPob')} value={partnerForm.placeOfBirth} onChange={updatePartner('placeOfBirth')} />
+            <button type="submit" className="bk-print bk-partner-go" disabled={partnerState.busy}>
+              {partnerState.busy ? t('kbook.toolbar2.partnerWorking') : t('kbook.toolbar2.partnerGo')}
+            </button>
+            <button type="button" onClick={() => setPartnerOpen(false)}>{t('kbook.toolbar2.partnerCancel')}</button>
+            <span className="bk-toolbar-hint">{t('kbook.toolbar2.partnerPrivacy')}</span>
+            {partnerState.error ? <span className="bk-toolbar-hint bk-error" role="alert">{partnerState.error}</span> : null}
+          </form>
+        ) : null}
       </div>
-      <KundaliBook kundali={state.kundali} book={state.book} onPageCount={setPageCount} />
+      <KundaliBook kundali={state.kundali} book={state.book} match={match} onPageCount={setPageCount} />
     </>
   );
 }

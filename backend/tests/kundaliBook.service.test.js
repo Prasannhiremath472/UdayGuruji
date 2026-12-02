@@ -49,7 +49,9 @@ describe('buildBook', () => {
     expect(book.calculated.dasha.current).toMatchObject({
       maha: { planet: 'Saturn' }, antar: { planet: 'Saturn' }, pratyantar: { planet: 'Rahu' },
     });
-    expect(book.calculated.dasha.tree.find((m) => m.planet === 'Saturn').children[0].children).toHaveLength(9);
+    // The full third level is present for every Mahadasha, including past ones.
+    expect(book.calculated.dasha.tree.every((m) => m.children.every((a) => a.children.length === 9))).toBe(true);
+    expect(book.calculated.dasha.tree).toHaveLength(9);
     expect(book.calculated.houses).toHaveLength(12);
     expect(book.calculated.houses[0]).toMatchObject({ sign: 'Aquarius', lord: 'Saturn' });
     expect(book.calculated.strengths.find((s) => s.planet === 'Moon').shadbalaPercent).toBeGreaterThan(100);

@@ -83,6 +83,12 @@ export function canonicalNakshatra(name) {
   return scored[0].d <= 3 && scored[1].d - scored[0].d >= 2 ? scored[0].n : name;
 }
 
+/** Vimshottari lord of a (canonical) nakshatra: the nine lords repeat three times. */
+export function nakshatraLord(canonicalName) {
+  const i = NAKSHATRAS.indexOf(canonicalName);
+  return i < 0 ? null : ['Ketu', 'Venus', 'Sun', 'Moon', 'Mars', 'Rahu', 'Jupiter', 'Saturn', 'Mercury'][i % 9];
+}
+
 /** English ordinal: 1 -> "1st", 11 -> "11th". */
 export function ordinalEn(n) {
   const v = Number(n);

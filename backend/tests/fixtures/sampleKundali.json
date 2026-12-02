@@ -18,7 +18,7 @@
   "nakshatra_pada": 4,
   "personality_summary": null,
   "status": "completed",
-  "created_at": "2026-12-02T09:05:28.325Z",
+  "created_at": "2026-12-02T11:12:52.013Z",
   "planets": [
    {
     "id": 1,
@@ -1583,7 +1583,7 @@
    "source": "freeastrologyapi.com",
    "ayanamsha": "lahiri",
    "observationPoint": "topocentric",
-   "generatedAt": "2026-12-02T09:05:28.336Z",
+   "generatedAt": "2026-12-02T11:12:52.016Z",
    "asOf": "2026-12-02",
    "validation": {
     "chartsComplete": true,
@@ -3135,7 +3135,58 @@
       "name": "Shubh",
       "starts_at": "1990-01-01 09:49:00",
       "ends_at": "1990-01-01 11:06:38"
+     },
+     "timesOfDay": {
+      "abhijit": {
+       "starts_at": "1990-01-01 12:03:22.266667",
+       "ends_at": "1990-01-01 12:44:45.733333"
+      },
+      "amrit_kaal": {
+       "starts_at": "1990-01-01 01:23:18.900000",
+       "ends_at": "1990-01-01 03:00:38.300000"
+      },
+      "brahma_muhurat": {
+       "starts_at": "1990-01-01 05:37:38",
+       "ends_at": "1990-01-01 06:25:38"
+      },
+      "rahu_kalam": {
+       "starts_at": "1990-01-01 08:31:14.500000",
+       "ends_at": "1990-01-01 09:48:51"
+      },
+      "yama_gandam": {
+       "starts_at": "1990-01-01 11:06:27.500000",
+       "ends_at": "1990-01-01 12:24:04"
+      },
+      "gulika_kalam": {
+       "starts_at": "1990-01-01 13:41:40.500000",
+       "ends_at": "1990-01-01 14:59:17"
+      },
+      "dur_muhurat": {
+       "1": {
+        "starts_at": "1990-01-01 12:44:45.733333",
+        "ends_at": "1990-01-01 13:26:09.200000"
+       },
+       "2": {
+        "starts_at": "1990-01-01 14:48:56.133333",
+        "ends_at": "1990-01-01 15:30:19.600000"
+       }
+      },
+      "varjyam": {
+       "starts_at": "1989-12-31 15:39:22.500000",
+       "ends_at": "1989-12-31 17:16:41.900000"
+      }
      }
+    }
+   },
+   "ascendant": {
+    "status": "available",
+    "data": {
+     "sign": 11,
+     "signName": "Aquarius",
+     "degree": 2.1313792159303375,
+     "nakshatra": "Dhanishta",
+     "pada": 3,
+     "nakshatraLord": "Mars"
     }
    },
    "bhavaChalit": {
@@ -3160,7 +3211,62 @@
         "endDate": "1983-10-11",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1983-05-14",
+          "endDate": "1983-05-22"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1983-05-22",
+          "endDate": "1983-06-14"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1983-06-14",
+          "endDate": "1983-07-04"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1983-07-04",
+          "endDate": "1983-07-28"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1983-07-28",
+          "endDate": "1983-08-18"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1983-08-18",
+          "endDate": "1983-08-27"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1983-08-27",
+          "endDate": "1983-09-21"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1983-09-21",
+          "endDate": "1983-09-28"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1983-09-28",
+          "endDate": "1983-10-11"
+         }
+        ]
        },
        {
         "planet": "Rahu",
@@ -3168,7 +3274,62 @@
         "endDate": "1984-10-28",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1983-10-11",
+          "endDate": "1983-12-07"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1983-12-07",
+          "endDate": "1984-01-27"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1984-01-27",
+          "endDate": "1984-03-28"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1984-03-28",
+          "endDate": "1984-05-21"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1984-05-21",
+          "endDate": "1984-06-12"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1984-06-12",
+          "endDate": "1984-08-15"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1984-08-15",
+          "endDate": "1984-09-03"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1984-09-03",
+          "endDate": "1984-10-05"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1984-10-05",
+          "endDate": "1984-10-28"
+         }
+        ]
        },
        {
         "planet": "Jupiter",
@@ -3176,7 +3337,62 @@
         "endDate": "1985-10-04",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1984-10-28",
+          "endDate": "1984-12-12"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1984-12-12",
+          "endDate": "1985-02-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1985-02-04",
+          "endDate": "1985-03-24"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1985-03-24",
+          "endDate": "1985-04-13"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1985-04-13",
+          "endDate": "1985-06-09"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1985-06-09",
+          "endDate": "1985-06-26"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1985-06-26",
+          "endDate": "1985-07-24"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1985-07-24",
+          "endDate": "1985-08-13"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1985-08-13",
+          "endDate": "1985-10-04"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -3184,7 +3400,62 @@
         "endDate": "1986-11-13",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1985-10-04",
+          "endDate": "1985-12-07"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1985-12-07",
+          "endDate": "1986-02-02"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1986-02-02",
+          "endDate": "1986-02-26"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1986-02-26",
+          "endDate": "1986-05-04"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1986-05-04",
+          "endDate": "1986-05-24"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1986-05-24",
+          "endDate": "1986-06-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1986-06-27",
+          "endDate": "1986-07-21"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1986-07-21",
+          "endDate": "1986-09-20"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1986-09-20",
+          "endDate": "1986-11-13"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -3192,7 +3463,62 @@
         "endDate": "1987-11-10",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1986-11-13",
+          "endDate": "1987-01-03"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1987-01-03",
+          "endDate": "1987-01-24"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1987-01-24",
+          "endDate": "1987-03-25"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1987-03-25",
+          "endDate": "1987-04-12"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1987-04-12",
+          "endDate": "1987-05-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1987-05-13",
+          "endDate": "1987-06-03"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1987-06-03",
+          "endDate": "1987-07-27"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1987-07-27",
+          "endDate": "1987-09-13"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1987-09-13",
+          "endDate": "1987-11-10"
+         }
+        ]
        },
        {
         "planet": "Ketu",
@@ -3200,7 +3526,62 @@
         "endDate": "1988-04-07",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1987-11-10",
+          "endDate": "1987-11-18"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1987-11-18",
+          "endDate": "1987-12-13"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1987-12-13",
+          "endDate": "1987-12-20"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1987-12-20",
+          "endDate": "1988-01-02"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1988-01-02",
+          "endDate": "1988-01-11"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1988-01-11",
+          "endDate": "1988-02-02"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1988-02-02",
+          "endDate": "1988-02-22"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1988-02-22",
+          "endDate": "1988-03-16"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1988-03-16",
+          "endDate": "1988-04-07"
+         }
+        ]
        },
        {
         "planet": "Venus",
@@ -3208,7 +3589,62 @@
         "endDate": "1989-06-07",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1988-04-07",
+          "endDate": "1988-06-17"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1988-06-17",
+          "endDate": "1988-07-08"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1988-07-08",
+          "endDate": "1988-08-12"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1988-08-12",
+          "endDate": "1988-09-06"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1988-09-06",
+          "endDate": "1988-11-09"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1988-11-09",
+          "endDate": "1989-01-05"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1989-01-05",
+          "endDate": "1989-03-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1989-03-13",
+          "endDate": "1989-05-13"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1989-05-13",
+          "endDate": "1989-06-07"
+         }
+        ]
        },
        {
         "planet": "Sun",
@@ -3216,7 +3652,62 @@
         "endDate": "1989-10-13",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1989-06-07",
+          "endDate": "1989-06-13"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1989-06-13",
+          "endDate": "1989-06-24"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1989-06-24",
+          "endDate": "1989-07-01"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1989-07-01",
+          "endDate": "1989-07-20"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1989-07-20",
+          "endDate": "1989-08-06"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1989-08-06",
+          "endDate": "1989-08-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1989-08-27",
+          "endDate": "1989-09-14"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1989-09-14",
+          "endDate": "1989-09-21"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1989-09-21",
+          "endDate": "1989-10-13"
+         }
+        ]
        },
        {
         "planet": "Moon",
@@ -3224,7 +3715,62 @@
         "endDate": "1990-05-14",
         "level": 2,
         "parentId": 1,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1989-10-13",
+          "endDate": "1989-10-30"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1989-10-30",
+          "endDate": "1989-11-12"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1989-11-12",
+          "endDate": "1989-12-14"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1989-12-14",
+          "endDate": "1990-01-11"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1990-01-11",
+          "endDate": "1990-02-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1990-02-14",
+          "endDate": "1990-03-16"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1990-03-16",
+          "endDate": "1990-03-28"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1990-03-28",
+          "endDate": "1990-05-03"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1990-05-03",
+          "endDate": "1990-05-14"
+         }
+        ]
        }
       ]
      },
@@ -3241,7 +3787,62 @@
         "endDate": "1993-01-24",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1990-05-14",
+          "endDate": "1990-10-08"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1990-10-08",
+          "endDate": "1991-02-17"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1991-02-17",
+          "endDate": "1991-07-23"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1991-07-23",
+          "endDate": "1991-12-10"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1991-12-10",
+          "endDate": "1992-02-05"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1992-02-05",
+          "endDate": "1992-07-19"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1992-07-19",
+          "endDate": "1992-09-06"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1992-09-06",
+          "endDate": "1992-11-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1992-11-27",
+          "endDate": "1993-01-24"
+         }
+        ]
        },
        {
         "planet": "Jupiter",
@@ -3249,7 +3850,62 @@
         "endDate": "1995-06-20",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1993-01-24",
+          "endDate": "1993-05-20"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1993-05-20",
+          "endDate": "1993-10-06"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1993-10-06",
+          "endDate": "1994-02-08"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1994-02-08",
+          "endDate": "1994-03-31"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1994-03-31",
+          "endDate": "1994-08-24"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1994-08-24",
+          "endDate": "1994-10-07"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1994-10-07",
+          "endDate": "1994-12-19"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1994-12-19",
+          "endDate": "1995-02-08"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1995-02-08",
+          "endDate": "1995-06-20"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -3257,7 +3913,62 @@
         "endDate": "1998-04-26",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "1995-06-20",
+          "endDate": "1995-12-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1995-12-01",
+          "endDate": "1996-04-27"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1996-04-27",
+          "endDate": "1996-06-27"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1996-06-27",
+          "endDate": "1996-12-17"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1996-12-17",
+          "endDate": "1997-02-07"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1997-02-07",
+          "endDate": "1997-05-05"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1997-05-05",
+          "endDate": "1997-07-05"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1997-07-05",
+          "endDate": "1997-12-08"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "1997-12-08",
+          "endDate": "1998-04-26"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -3265,7 +3976,62 @@
         "endDate": "2000-11-12",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "1998-04-26",
+          "endDate": "1998-09-04"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "1998-09-04",
+          "endDate": "1998-10-29"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "1998-10-29",
+          "endDate": "1999-04-02"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "1999-04-02",
+          "endDate": "1999-05-18"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "1999-05-18",
+          "endDate": "1999-08-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "1999-08-04",
+          "endDate": "1999-09-27"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "1999-09-27",
+          "endDate": "2000-02-14"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2000-02-14",
+          "endDate": "2000-06-17"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2000-06-17",
+          "endDate": "2000-11-12"
+         }
+        ]
        },
        {
         "planet": "Ketu",
@@ -3273,7 +4039,62 @@
         "endDate": "2001-12-01",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2000-11-12",
+          "endDate": "2000-12-04"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2000-12-04",
+          "endDate": "2001-02-06"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2001-02-06",
+          "endDate": "2001-02-25"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2001-02-25",
+          "endDate": "2001-03-29"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2001-03-29",
+          "endDate": "2001-04-21"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2001-04-21",
+          "endDate": "2001-06-17"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2001-06-17",
+          "endDate": "2001-08-07"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2001-08-07",
+          "endDate": "2001-10-07"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2001-10-07",
+          "endDate": "2001-12-01"
+         }
+        ]
        },
        {
         "planet": "Venus",
@@ -3281,7 +4102,62 @@
         "endDate": "2004-12-01",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2001-12-01",
+          "endDate": "2002-06-01"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2002-06-01",
+          "endDate": "2002-07-26"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2002-07-26",
+          "endDate": "2002-10-25"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2002-10-25",
+          "endDate": "2002-12-28"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2002-12-28",
+          "endDate": "2003-06-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2003-06-11",
+          "endDate": "2003-11-04"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2003-11-04",
+          "endDate": "2004-04-25"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2004-04-25",
+          "endDate": "2004-09-28"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2004-09-28",
+          "endDate": "2004-12-01"
+         }
+        ]
        },
        {
         "planet": "Sun",
@@ -3289,7 +4165,62 @@
         "endDate": "2005-10-25",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2004-12-01",
+          "endDate": "2004-12-17"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2004-12-17",
+          "endDate": "2005-01-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2005-01-13",
+          "endDate": "2005-02-01"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2005-02-01",
+          "endDate": "2005-03-23"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2005-03-23",
+          "endDate": "2005-05-05"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2005-05-05",
+          "endDate": "2005-06-26"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2005-06-26",
+          "endDate": "2005-08-12"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2005-08-12",
+          "endDate": "2005-08-31"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2005-08-31",
+          "endDate": "2005-10-25"
+         }
+        ]
        },
        {
         "planet": "Moon",
@@ -3297,7 +4228,62 @@
         "endDate": "2007-04-26",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2005-10-25",
+          "endDate": "2005-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2005-12-09",
+          "endDate": "2006-01-10"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2006-01-10",
+          "endDate": "2006-04-02"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2006-04-02",
+          "endDate": "2006-06-14"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2006-06-14",
+          "endDate": "2006-09-09"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2006-09-09",
+          "endDate": "2006-11-26"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2006-11-26",
+          "endDate": "2006-12-28"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2006-12-28",
+          "endDate": "2007-03-29"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2007-03-29",
+          "endDate": "2007-04-26"
+         }
+        ]
        },
        {
         "planet": "Mars",
@@ -3305,7 +4291,62 @@
         "endDate": "2008-05-14",
         "level": 2,
         "parentId": 11,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2007-04-26",
+          "endDate": "2007-05-18"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2007-05-18",
+          "endDate": "2007-07-15"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2007-07-15",
+          "endDate": "2007-09-04"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2007-09-04",
+          "endDate": "2007-11-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2007-11-04",
+          "endDate": "2007-12-28"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2007-12-28",
+          "endDate": "2008-01-19"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2008-01-19",
+          "endDate": "2008-03-23"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2008-03-23",
+          "endDate": "2008-04-12"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2008-04-12",
+          "endDate": "2008-05-14"
+         }
+        ]
        }
       ]
      },
@@ -3322,7 +4363,62 @@
         "endDate": "2010-07-02",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2008-05-14",
+          "endDate": "2008-08-25"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2008-08-25",
+          "endDate": "2008-12-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2008-12-27",
+          "endDate": "2009-04-16"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2009-04-16",
+          "endDate": "2009-06-01"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2009-06-01",
+          "endDate": "2009-10-08"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2009-10-08",
+          "endDate": "2009-11-16"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2009-11-16",
+          "endDate": "2010-01-20"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2010-01-20",
+          "endDate": "2010-03-07"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2010-03-07",
+          "endDate": "2010-07-02"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -3330,7 +4426,62 @@
         "endDate": "2013-01-12",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2010-07-02",
+          "endDate": "2010-11-25"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2010-11-25",
+          "endDate": "2011-04-05"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2011-04-05",
+          "endDate": "2011-05-29"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2011-05-29",
+          "endDate": "2011-10-30"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2011-10-30",
+          "endDate": "2011-12-15"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2011-12-15",
+          "endDate": "2012-03-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2012-03-01",
+          "endDate": "2012-04-24"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2012-04-24",
+          "endDate": "2012-09-10"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2012-09-10",
+          "endDate": "2013-01-12"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -3338,7 +4489,62 @@
         "endDate": "2015-04-20",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2013-01-12",
+          "endDate": "2013-05-09"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2013-05-09",
+          "endDate": "2013-06-26"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2013-06-26",
+          "endDate": "2013-11-11"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2013-11-11",
+          "endDate": "2013-12-23"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2013-12-23",
+          "endDate": "2014-03-02"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2014-03-02",
+          "endDate": "2014-04-19"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2014-04-19",
+          "endDate": "2014-08-21"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2014-08-21",
+          "endDate": "2014-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2014-12-09",
+          "endDate": "2015-04-20"
+         }
+        ]
        },
        {
         "planet": "Ketu",
@@ -3346,7 +4552,62 @@
         "endDate": "2016-03-26",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2015-04-20",
+          "endDate": "2015-05-09"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2015-05-09",
+          "endDate": "2015-07-05"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2015-07-05",
+          "endDate": "2015-07-22"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2015-07-22",
+          "endDate": "2015-08-20"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2015-08-20",
+          "endDate": "2015-09-09"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2015-09-09",
+          "endDate": "2015-10-30"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2015-10-30",
+          "endDate": "2015-12-14"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2015-12-14",
+          "endDate": "2016-02-06"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2016-02-06",
+          "endDate": "2016-03-26"
+         }
+        ]
        },
        {
         "planet": "Venus",
@@ -3354,7 +4615,62 @@
         "endDate": "2018-11-25",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2016-03-26",
+          "endDate": "2016-09-04"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2016-09-04",
+          "endDate": "2016-10-23"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2016-10-23",
+          "endDate": "2017-01-12"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2017-01-12",
+          "endDate": "2017-03-10"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2017-03-10",
+          "endDate": "2017-08-03"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2017-08-03",
+          "endDate": "2017-12-10"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2017-12-10",
+          "endDate": "2018-05-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2018-05-14",
+          "endDate": "2018-09-29"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2018-09-29",
+          "endDate": "2018-11-25"
+         }
+        ]
        },
        {
         "planet": "Sun",
@@ -3362,7 +4678,62 @@
         "endDate": "2019-09-13",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2018-11-25",
+          "endDate": "2018-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2018-12-09",
+          "endDate": "2019-01-02"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2019-01-02",
+          "endDate": "2019-01-19"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2019-01-19",
+          "endDate": "2019-03-04"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2019-03-04",
+          "endDate": "2019-04-12"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2019-04-12",
+          "endDate": "2019-05-28"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2019-05-28",
+          "endDate": "2019-07-09"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2019-07-09",
+          "endDate": "2019-07-26"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2019-07-26",
+          "endDate": "2019-09-13"
+         }
+        ]
        },
        {
         "planet": "Moon",
@@ -3370,7 +4741,62 @@
         "endDate": "2021-01-12",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2019-09-13",
+          "endDate": "2019-10-23"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2019-10-23",
+          "endDate": "2019-11-20"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2019-11-20",
+          "endDate": "2020-02-02"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2020-02-02",
+          "endDate": "2020-04-06"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2020-04-06",
+          "endDate": "2020-06-23"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2020-06-23",
+          "endDate": "2020-08-31"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2020-08-31",
+          "endDate": "2020-09-28"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2020-09-28",
+          "endDate": "2020-12-18"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2020-12-18",
+          "endDate": "2021-01-12"
+         }
+        ]
        },
        {
         "planet": "Mars",
@@ -3378,7 +4804,62 @@
         "endDate": "2021-12-19",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2021-01-12",
+          "endDate": "2021-01-31"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2021-01-31",
+          "endDate": "2021-03-24"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2021-03-24",
+          "endDate": "2021-05-08"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2021-05-08",
+          "endDate": "2021-07-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2021-07-01",
+          "endDate": "2021-08-18"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2021-08-18",
+          "endDate": "2021-09-07"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2021-09-07",
+          "endDate": "2021-11-03"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2021-11-03",
+          "endDate": "2021-11-20"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2021-11-20",
+          "endDate": "2021-12-19"
+         }
+        ]
        },
        {
         "planet": "Rahu",
@@ -3386,7 +4867,62 @@
         "endDate": "2024-05-14",
         "level": 2,
         "parentId": 21,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2021-12-19",
+          "endDate": "2022-04-29"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2022-04-29",
+          "endDate": "2022-08-24"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2022-08-24",
+          "endDate": "2023-01-10"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2023-01-10",
+          "endDate": "2023-05-14"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2023-05-14",
+          "endDate": "2023-07-04"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2023-07-04",
+          "endDate": "2023-11-27"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2023-11-27",
+          "endDate": "2024-01-10"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2024-01-10",
+          "endDate": "2024-03-23"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2024-03-23",
+          "endDate": "2024-05-14"
+         }
+        ]
        }
       ]
      },
@@ -4555,7 +6091,62 @@
         "endDate": "2060-10-10",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2060-05-14",
+          "endDate": "2060-05-22"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2060-05-22",
+          "endDate": "2060-06-16"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2060-06-16",
+          "endDate": "2060-06-23"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2060-06-23",
+          "endDate": "2060-07-06"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2060-07-06",
+          "endDate": "2060-07-15"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2060-07-15",
+          "endDate": "2060-08-06"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2060-08-06",
+          "endDate": "2060-08-26"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2060-08-26",
+          "endDate": "2060-09-18"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2060-09-18",
+          "endDate": "2060-10-10"
+         }
+        ]
        },
        {
         "planet": "Venus",
@@ -4563,7 +6154,62 @@
         "endDate": "2061-12-10",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2060-10-10",
+          "endDate": "2060-12-20"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2060-12-20",
+          "endDate": "2061-01-10"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2061-01-10",
+          "endDate": "2061-02-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2061-02-14",
+          "endDate": "2061-03-11"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2061-03-11",
+          "endDate": "2061-05-14"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2061-05-14",
+          "endDate": "2061-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2061-07-10",
+          "endDate": "2061-09-15"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2061-09-15",
+          "endDate": "2061-11-15"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2061-11-15",
+          "endDate": "2061-12-10"
+         }
+        ]
        },
        {
         "planet": "Sun",
@@ -4571,7 +6217,62 @@
         "endDate": "2062-04-17",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2061-12-10",
+          "endDate": "2061-12-16"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2061-12-16",
+          "endDate": "2061-12-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2061-12-27",
+          "endDate": "2062-01-03"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2062-01-03",
+          "endDate": "2062-01-22"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2062-01-22",
+          "endDate": "2062-02-08"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2062-02-08",
+          "endDate": "2062-03-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2062-03-01",
+          "endDate": "2062-03-19"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2062-03-19",
+          "endDate": "2062-03-26"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2062-03-26",
+          "endDate": "2062-04-17"
+         }
+        ]
        },
        {
         "planet": "Moon",
@@ -4579,7 +6280,62 @@
         "endDate": "2062-11-16",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2062-04-17",
+          "endDate": "2062-05-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2062-05-04",
+          "endDate": "2062-05-17"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2062-05-17",
+          "endDate": "2062-06-18"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2062-06-18",
+          "endDate": "2062-07-16"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2062-07-16",
+          "endDate": "2062-08-19"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2062-08-19",
+          "endDate": "2062-09-18"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2062-09-18",
+          "endDate": "2062-09-30"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2062-09-30",
+          "endDate": "2062-11-05"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2062-11-05",
+          "endDate": "2062-11-16"
+         }
+        ]
        },
        {
         "planet": "Mars",
@@ -4587,7 +6343,62 @@
         "endDate": "2063-04-15",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2062-11-16",
+          "endDate": "2062-11-24"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2062-11-24",
+          "endDate": "2062-12-17"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2062-12-17",
+          "endDate": "2063-01-06"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2063-01-06",
+          "endDate": "2063-01-30"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2063-01-30",
+          "endDate": "2063-02-20"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2063-02-20",
+          "endDate": "2063-03-01"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2063-03-01",
+          "endDate": "2063-03-26"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2063-03-26",
+          "endDate": "2063-04-02"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2063-04-02",
+          "endDate": "2063-04-15"
+         }
+        ]
        },
        {
         "planet": "Rahu",
@@ -4595,7 +6406,62 @@
         "endDate": "2064-05-02",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2063-04-15",
+          "endDate": "2063-06-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2063-06-11",
+          "endDate": "2063-08-01"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2063-08-01",
+          "endDate": "2063-10-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2063-10-01",
+          "endDate": "2063-11-24"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2063-11-24",
+          "endDate": "2063-12-16"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2063-12-16",
+          "endDate": "2064-02-18"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2064-02-18",
+          "endDate": "2064-03-08"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2064-03-08",
+          "endDate": "2064-04-09"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2064-04-09",
+          "endDate": "2064-05-02"
+         }
+        ]
        },
        {
         "planet": "Jupiter",
@@ -4603,7 +6469,62 @@
         "endDate": "2065-04-08",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2064-05-02",
+          "endDate": "2064-06-16"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2064-06-16",
+          "endDate": "2064-08-09"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2064-08-09",
+          "endDate": "2064-09-26"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2064-09-26",
+          "endDate": "2064-10-16"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2064-10-16",
+          "endDate": "2064-12-12"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2064-12-12",
+          "endDate": "2064-12-29"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2064-12-29",
+          "endDate": "2065-01-26"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2065-01-26",
+          "endDate": "2065-02-15"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2065-02-15",
+          "endDate": "2065-04-08"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -4611,7 +6532,62 @@
         "endDate": "2066-05-18",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2065-04-08",
+          "endDate": "2065-06-11"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2065-06-11",
+          "endDate": "2065-08-07"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2065-08-07",
+          "endDate": "2065-08-31"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2065-08-31",
+          "endDate": "2065-11-06"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2065-11-06",
+          "endDate": "2065-11-26"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2065-11-26",
+          "endDate": "2065-12-30"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2065-12-30",
+          "endDate": "2066-01-23"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2066-01-23",
+          "endDate": "2066-03-25"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2066-03-25",
+          "endDate": "2066-05-18"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -4619,7 +6595,62 @@
         "endDate": "2067-05-15",
         "level": 2,
         "parentId": 51,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2066-05-18",
+          "endDate": "2066-07-08"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2066-07-08",
+          "endDate": "2066-07-29"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2066-07-29",
+          "endDate": "2066-09-27"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2066-09-27",
+          "endDate": "2066-10-15"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2066-10-15",
+          "endDate": "2066-11-15"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2066-11-15",
+          "endDate": "2066-12-06"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2066-12-06",
+          "endDate": "2067-01-29"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2067-01-29",
+          "endDate": "2067-03-18"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2067-03-18",
+          "endDate": "2067-05-15"
+         }
+        ]
        }
       ]
      },
@@ -4636,7 +6667,62 @@
         "endDate": "2070-09-14",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2067-05-15",
+          "endDate": "2067-12-04"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2067-12-04",
+          "endDate": "2068-02-02"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2068-02-02",
+          "endDate": "2068-05-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2068-05-14",
+          "endDate": "2068-07-24"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2068-07-24",
+          "endDate": "2069-01-23"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2069-01-23",
+          "endDate": "2069-07-04"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2069-07-04",
+          "endDate": "2070-01-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2070-01-13",
+          "endDate": "2070-07-04"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2070-07-04",
+          "endDate": "2070-09-14"
+         }
+        ]
        },
        {
         "planet": "Sun",
@@ -4644,7 +6730,62 @@
         "endDate": "2071-09-14",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2070-09-14",
+          "endDate": "2070-10-02"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2070-10-02",
+          "endDate": "2070-11-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2070-11-01",
+          "endDate": "2070-11-22"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2070-11-22",
+          "endDate": "2071-01-16"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2071-01-16",
+          "endDate": "2071-03-06"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2071-03-06",
+          "endDate": "2071-05-03"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2071-05-03",
+          "endDate": "2071-06-23"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2071-06-23",
+          "endDate": "2071-07-15"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2071-07-15",
+          "endDate": "2071-09-14"
+         }
+        ]
        },
        {
         "planet": "Moon",
@@ -4652,7 +6793,62 @@
         "endDate": "2073-05-15",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2071-09-14",
+          "endDate": "2071-11-03"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2071-11-03",
+          "endDate": "2071-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2071-12-09",
+          "endDate": "2072-03-09"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2072-03-09",
+          "endDate": "2072-05-29"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2072-05-29",
+          "endDate": "2072-09-03"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2072-09-03",
+          "endDate": "2072-11-28"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2072-11-28",
+          "endDate": "2073-01-03"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2073-01-03",
+          "endDate": "2073-04-14"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2073-04-14",
+          "endDate": "2073-05-15"
+         }
+        ]
        },
        {
         "planet": "Mars",
@@ -4660,7 +6856,62 @@
         "endDate": "2074-07-15",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2073-05-15",
+          "endDate": "2073-06-08"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2073-06-08",
+          "endDate": "2073-08-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2073-08-11",
+          "endDate": "2073-10-07"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2073-10-07",
+          "endDate": "2073-12-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2073-12-14",
+          "endDate": "2074-02-12"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2074-02-12",
+          "endDate": "2074-03-09"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2074-03-09",
+          "endDate": "2074-05-19"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2074-05-19",
+          "endDate": "2074-06-09"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2074-06-09",
+          "endDate": "2074-07-15"
+         }
+        ]
        },
        {
         "planet": "Rahu",
@@ -4668,7 +6919,62 @@
         "endDate": "2077-07-14",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2074-07-15",
+          "endDate": "2074-12-26"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2074-12-26",
+          "endDate": "2075-05-21"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2075-05-21",
+          "endDate": "2075-11-10"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2075-11-10",
+          "endDate": "2076-04-13"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2076-04-13",
+          "endDate": "2076-06-16"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2076-06-16",
+          "endDate": "2076-12-16"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2076-12-16",
+          "endDate": "2077-02-08"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2077-02-08",
+          "endDate": "2077-05-11"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2077-05-11",
+          "endDate": "2077-07-14"
+         }
+        ]
        },
        {
         "planet": "Jupiter",
@@ -4676,7 +6982,62 @@
         "endDate": "2080-03-14",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2077-07-14",
+          "endDate": "2077-11-20"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2077-11-20",
+          "endDate": "2078-04-24"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2078-04-24",
+          "endDate": "2078-09-09"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2078-09-09",
+          "endDate": "2078-11-04"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2078-11-04",
+          "endDate": "2079-04-16"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2079-04-16",
+          "endDate": "2079-06-03"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2079-06-03",
+          "endDate": "2079-08-24"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2079-08-24",
+          "endDate": "2079-10-19"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2079-10-19",
+          "endDate": "2080-03-14"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -4684,7 +7045,62 @@
         "endDate": "2083-05-15",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2080-03-14",
+          "endDate": "2080-09-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2080-09-13",
+          "endDate": "2081-02-24"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2081-02-24",
+          "endDate": "2081-05-02"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2081-05-02",
+          "endDate": "2081-11-11"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2081-11-11",
+          "endDate": "2082-01-08"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2082-01-08",
+          "endDate": "2082-04-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2082-04-14",
+          "endDate": "2082-06-21"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2082-06-21",
+          "endDate": "2082-12-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2082-12-11",
+          "endDate": "2083-05-15"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -4692,7 +7108,62 @@
         "endDate": "2086-03-15",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2083-05-15",
+          "endDate": "2083-10-08"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2083-10-08",
+          "endDate": "2083-12-08"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2083-12-08",
+          "endDate": "2084-05-28"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2084-05-28",
+          "endDate": "2084-07-19"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2084-07-19",
+          "endDate": "2084-10-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2084-10-13",
+          "endDate": "2084-12-12"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2084-12-12",
+          "endDate": "2085-05-17"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2085-05-17",
+          "endDate": "2085-10-02"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2085-10-02",
+          "endDate": "2086-03-15"
+         }
+        ]
        },
        {
         "planet": "Ketu",
@@ -4700,7 +7171,62 @@
         "endDate": "2087-05-15",
         "level": 2,
         "parentId": 61,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2086-03-15",
+          "endDate": "2086-04-08"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2086-04-08",
+          "endDate": "2086-06-18"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2086-06-18",
+          "endDate": "2086-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2086-07-10",
+          "endDate": "2086-08-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2086-08-14",
+          "endDate": "2086-09-08"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2086-09-08",
+          "endDate": "2086-11-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2086-11-11",
+          "endDate": "2087-01-07"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2087-01-07",
+          "endDate": "2087-03-15"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2087-03-15",
+          "endDate": "2087-05-15"
+         }
+        ]
        }
       ]
      },
@@ -4717,7 +7243,62 @@
         "endDate": "2087-09-02",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2087-05-15",
+          "endDate": "2087-05-20"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2087-05-20",
+          "endDate": "2087-05-29"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2087-05-29",
+          "endDate": "2087-06-05"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2087-06-05",
+          "endDate": "2087-06-21"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2087-06-21",
+          "endDate": "2087-07-06"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2087-07-06",
+          "endDate": "2087-07-23"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2087-07-23",
+          "endDate": "2087-08-08"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2087-08-08",
+          "endDate": "2087-08-14"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2087-08-14",
+          "endDate": "2087-09-02"
+         }
+        ]
        },
        {
         "planet": "Moon",
@@ -4725,7 +7306,62 @@
         "endDate": "2088-03-02",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2087-09-02",
+          "endDate": "2087-09-17"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2087-09-17",
+          "endDate": "2087-09-27"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2087-09-27",
+          "endDate": "2087-10-25"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2087-10-25",
+          "endDate": "2087-11-18"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2087-11-18",
+          "endDate": "2087-12-17"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2087-12-17",
+          "endDate": "2088-01-11"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2088-01-11",
+          "endDate": "2088-01-22"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2088-01-22",
+          "endDate": "2088-02-21"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2088-02-21",
+          "endDate": "2088-03-02"
+         }
+        ]
        },
        {
         "planet": "Mars",
@@ -4733,7 +7369,62 @@
         "endDate": "2088-07-08",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2088-03-02",
+          "endDate": "2088-03-09"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2088-03-09",
+          "endDate": "2088-03-28"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2088-03-28",
+          "endDate": "2088-04-14"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2088-04-14",
+          "endDate": "2088-05-05"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2088-05-05",
+          "endDate": "2088-05-23"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2088-05-23",
+          "endDate": "2088-05-30"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2088-05-30",
+          "endDate": "2088-06-20"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2088-06-20",
+          "endDate": "2088-06-27"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2088-06-27",
+          "endDate": "2088-07-08"
+         }
+        ]
        },
        {
         "planet": "Rahu",
@@ -4741,7 +7432,62 @@
         "endDate": "2089-06-02",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2088-07-08",
+          "endDate": "2088-08-26"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2088-08-26",
+          "endDate": "2088-10-09"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2088-10-09",
+          "endDate": "2088-11-30"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2088-11-30",
+          "endDate": "2089-01-15"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2089-01-15",
+          "endDate": "2089-02-04"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2089-02-04",
+          "endDate": "2089-03-30"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2089-03-30",
+          "endDate": "2089-04-16"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2089-04-16",
+          "endDate": "2089-05-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2089-05-13",
+          "endDate": "2089-06-02"
+         }
+        ]
        },
        {
         "planet": "Jupiter",
@@ -4749,7 +7495,62 @@
         "endDate": "2090-03-21",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2089-06-02",
+          "endDate": "2089-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2089-07-10",
+          "endDate": "2089-08-26"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2089-08-26",
+          "endDate": "2089-10-06"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2089-10-06",
+          "endDate": "2089-10-23"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2089-10-23",
+          "endDate": "2089-12-11"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2089-12-11",
+          "endDate": "2089-12-25"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2089-12-25",
+          "endDate": "2090-01-19"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2090-01-19",
+          "endDate": "2090-02-05"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2090-02-05",
+          "endDate": "2090-03-21"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -4757,7 +7558,62 @@
         "endDate": "2091-03-03",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2090-03-21",
+          "endDate": "2090-05-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2090-05-14",
+          "endDate": "2090-07-03"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2090-07-03",
+          "endDate": "2090-07-23"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2090-07-23",
+          "endDate": "2090-09-19"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2090-09-19",
+          "endDate": "2090-10-06"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2090-10-06",
+          "endDate": "2090-11-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2090-11-04",
+          "endDate": "2090-11-24"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2090-11-24",
+          "endDate": "2091-01-15"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2091-01-15",
+          "endDate": "2091-03-03"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -4765,7 +7621,62 @@
         "endDate": "2092-01-08",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2091-03-03",
+          "endDate": "2091-04-16"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2091-04-16",
+          "endDate": "2091-05-04"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2091-05-04",
+          "endDate": "2091-06-25"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2091-06-25",
+          "endDate": "2091-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2091-07-10",
+          "endDate": "2091-08-05"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2091-08-05",
+          "endDate": "2091-08-23"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2091-08-23",
+          "endDate": "2091-10-09"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2091-10-09",
+          "endDate": "2091-11-19"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2091-11-19",
+          "endDate": "2092-01-08"
+         }
+        ]
        },
        {
         "planet": "Ketu",
@@ -4773,7 +7684,62 @@
         "endDate": "2092-05-14",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2092-01-08",
+          "endDate": "2092-01-15"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2092-01-15",
+          "endDate": "2092-02-05"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2092-02-05",
+          "endDate": "2092-02-11"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2092-02-11",
+          "endDate": "2092-02-22"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2092-02-22",
+          "endDate": "2092-02-29"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2092-02-29",
+          "endDate": "2092-03-19"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2092-03-19",
+          "endDate": "2092-04-05"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2092-04-05",
+          "endDate": "2092-04-26"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2092-04-26",
+          "endDate": "2092-05-14"
+         }
+        ]
        },
        {
         "planet": "Venus",
@@ -4781,7 +7747,62 @@
         "endDate": "2093-05-15",
         "level": 2,
         "parentId": 71,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2092-05-14",
+          "endDate": "2092-07-14"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2092-07-14",
+          "endDate": "2092-08-01"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2092-08-01",
+          "endDate": "2092-08-31"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2092-08-31",
+          "endDate": "2092-09-22"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2092-09-22",
+          "endDate": "2092-11-16"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2092-11-16",
+          "endDate": "2093-01-03"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2093-01-03",
+          "endDate": "2093-03-02"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2093-03-02",
+          "endDate": "2093-04-23"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2093-04-23",
+          "endDate": "2093-05-15"
+         }
+        ]
        }
       ]
      },
@@ -4798,7 +7819,62 @@
         "endDate": "2094-03-15",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2093-05-15",
+          "endDate": "2093-06-09"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2093-06-09",
+          "endDate": "2093-06-27"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2093-06-27",
+          "endDate": "2093-08-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2093-08-11",
+          "endDate": "2093-09-21"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2093-09-21",
+          "endDate": "2093-11-08"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2093-11-08",
+          "endDate": "2093-12-21"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2093-12-21",
+          "endDate": "2094-01-08"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2094-01-08",
+          "endDate": "2094-02-27"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2094-02-27",
+          "endDate": "2094-03-15"
+         }
+        ]
        },
        {
         "planet": "Mars",
@@ -4806,7 +7882,62 @@
         "endDate": "2094-10-14",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2094-03-15",
+          "endDate": "2094-03-27"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2094-03-27",
+          "endDate": "2094-04-28"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2094-04-28",
+          "endDate": "2094-05-26"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2094-05-26",
+          "endDate": "2094-06-29"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2094-06-29",
+          "endDate": "2094-07-29"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2094-07-29",
+          "endDate": "2094-08-11"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2094-08-11",
+          "endDate": "2094-09-15"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2094-09-15",
+          "endDate": "2094-09-26"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2094-09-26",
+          "endDate": "2094-10-14"
+         }
+        ]
        },
        {
         "planet": "Rahu",
@@ -4814,7 +7945,62 @@
         "endDate": "2096-04-14",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2094-10-14",
+          "endDate": "2095-01-04"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2095-01-04",
+          "endDate": "2095-03-18"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2095-03-18",
+          "endDate": "2095-06-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2095-06-13",
+          "endDate": "2095-08-29"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2095-08-29",
+          "endDate": "2095-09-30"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2095-09-30",
+          "endDate": "2095-12-30"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2095-12-30",
+          "endDate": "2096-01-27"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2096-01-27",
+          "endDate": "2096-03-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2096-03-13",
+          "endDate": "2096-04-14"
+         }
+        ]
        },
        {
         "planet": "Jupiter",
@@ -4822,7 +8008,62 @@
         "endDate": "2097-08-14",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2096-04-14",
+          "endDate": "2096-06-17"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2096-06-17",
+          "endDate": "2096-09-03"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2096-09-03",
+          "endDate": "2096-11-11"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2096-11-11",
+          "endDate": "2096-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2096-12-09",
+          "endDate": "2097-02-28"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2097-02-28",
+          "endDate": "2097-03-24"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2097-03-24",
+          "endDate": "2097-05-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2097-05-04",
+          "endDate": "2097-06-01"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2097-06-01",
+          "endDate": "2097-08-14"
+         }
+        ]
        },
        {
         "planet": "Saturn",
@@ -4830,7 +8071,62 @@
         "endDate": "2099-03-15",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2097-08-14",
+          "endDate": "2097-11-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2097-11-13",
+          "endDate": "2098-02-03"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2098-02-03",
+          "endDate": "2098-03-09"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2098-03-09",
+          "endDate": "2098-06-13"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2098-06-13",
+          "endDate": "2098-07-12"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2098-07-12",
+          "endDate": "2098-08-29"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2098-08-29",
+          "endDate": "2098-10-02"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2098-10-02",
+          "endDate": "2098-12-27"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2098-12-27",
+          "endDate": "2099-03-15"
+         }
+        ]
        },
        {
         "planet": "Mercury",
@@ -4838,7 +8134,62 @@
         "endDate": "2100-08-15",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2099-03-15",
+          "endDate": "2099-05-27"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2099-05-27",
+          "endDate": "2099-06-26"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2099-06-26",
+          "endDate": "2099-09-20"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2099-09-20",
+          "endDate": "2099-10-16"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2099-10-16",
+          "endDate": "2099-11-29"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2099-11-29",
+          "endDate": "2099-12-29"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2099-12-29",
+          "endDate": "2100-03-16"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2100-03-16",
+          "endDate": "2100-05-24"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2100-05-24",
+          "endDate": "2100-08-15"
+         }
+        ]
        },
        {
         "planet": "Ketu",
@@ -4846,7 +8197,62 @@
         "endDate": "2101-03-16",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2100-08-15",
+          "endDate": "2100-08-27"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2100-08-27",
+          "endDate": "2100-10-01"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2100-10-01",
+          "endDate": "2100-10-12"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2100-10-12",
+          "endDate": "2100-10-30"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2100-10-30",
+          "endDate": "2100-11-11"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2100-11-11",
+          "endDate": "2100-12-13"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2100-12-13",
+          "endDate": "2101-01-11"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2101-01-11",
+          "endDate": "2101-02-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2101-02-13",
+          "endDate": "2101-03-16"
+         }
+        ]
        },
        {
         "planet": "Venus",
@@ -4854,7 +8260,62 @@
         "endDate": "2102-11-15",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2101-03-16",
+          "endDate": "2101-06-25"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2101-06-25",
+          "endDate": "2101-07-25"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2101-07-25",
+          "endDate": "2101-09-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2101-09-14",
+          "endDate": "2101-10-20"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2101-10-20",
+          "endDate": "2102-01-19"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2102-01-19",
+          "endDate": "2102-04-10"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2102-04-10",
+          "endDate": "2102-07-16"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2102-07-16",
+          "endDate": "2102-10-10"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2102-10-10",
+          "endDate": "2102-11-15"
+         }
+        ]
        },
        {
         "planet": "Sun",
@@ -4862,7 +8323,62 @@
         "endDate": "2103-05-16",
         "level": 2,
         "parentId": 81,
-        "children": []
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2102-11-15",
+          "endDate": "2102-11-24"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2102-11-24",
+          "endDate": "2102-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2102-12-09",
+          "endDate": "2102-12-19"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2102-12-19",
+          "endDate": "2103-01-16"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2103-01-16",
+          "endDate": "2103-02-09"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2103-02-09",
+          "endDate": "2103-03-10"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2103-03-10",
+          "endDate": "2103-04-05"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2103-04-05",
+          "endDate": "2103-04-15"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2103-04-15",
+          "endDate": "2103-05-16"
+         }
+        ]
        }
       ]
      }
@@ -4884,6 +8400,1039 @@
       "startDate": "2026-07-10",
       "endDate": "2026-12-22"
      }
+    },
+    "balance": {
+     "planet": "Mars",
+     "years": 0,
+     "months": 4,
+     "days": 13
+    },
+    "analysis": [
+     {
+      "planet": "Mars",
+      "startDate": "1983-05-14",
+      "endDate": "1990-05-14",
+      "isCurrent": false,
+      "owned": [
+       3,
+       10
+      ],
+      "dispositor": null,
+      "house": 10,
+      "sign": "Scorpio",
+      "dignity": "own",
+      "tone": "positive",
+      "nature": "malefic",
+      "shadbalaPercent": 127.551,
+      "antars": [
+       {
+        "planet": "Mars",
+        "startDate": "1983-05-14",
+        "endDate": "1983-10-11",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "1983-10-11",
+        "endDate": "1984-10-28",
+        "relation": "enemy",
+        "fromMaha": 3,
+        "tone": "neutral",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "1984-10-28",
+        "endDate": "1985-10-04",
+        "relation": "friend",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "1985-10-04",
+        "endDate": "1986-11-13",
+        "relation": "neutral",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "1986-11-13",
+        "endDate": "1987-11-10",
+        "relation": "enemy",
+        "fromMaha": 3,
+        "tone": "neutral",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "1987-11-10",
+        "endDate": "1988-04-07",
+        "relation": "enemy",
+        "fromMaha": 9,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "1988-04-07",
+        "endDate": "1989-06-07",
+        "relation": "neutral",
+        "fromMaha": 3,
+        "tone": "neutral",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "1989-06-07",
+        "endDate": "1989-10-13",
+        "relation": "friend",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "1989-10-13",
+        "endDate": "1990-05-14",
+        "relation": "friend",
+        "fromMaha": 4,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Rahu",
+      "startDate": "1990-05-14",
+      "endDate": "2008-05-14",
+      "isCurrent": false,
+      "owned": [],
+      "dispositor": "Saturn",
+      "house": 12,
+      "sign": "Capricorn",
+      "dignity": null,
+      "tone": "challenging",
+      "nature": "neutral",
+      "shadbalaPercent": null,
+      "antars": [
+       {
+        "planet": "Rahu",
+        "startDate": "1990-05-14",
+        "endDate": "1993-01-24",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "1993-01-24",
+        "endDate": "1995-06-20",
+        "relation": "neutral",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "1995-06-20",
+        "endDate": "1998-04-26",
+        "relation": "friend",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "1998-04-26",
+        "endDate": "2000-11-12",
+        "relation": "friend",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2000-11-12",
+        "endDate": "2001-12-01",
+        "relation": "neutral",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2001-12-01",
+        "endDate": "2004-12-01",
+        "relation": "friend",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2004-12-01",
+        "endDate": "2005-10-25",
+        "relation": "enemy",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2005-10-25",
+        "endDate": "2007-04-26",
+        "relation": "enemy",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2007-04-26",
+        "endDate": "2008-05-14",
+        "relation": "enemy",
+        "fromMaha": 11,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Jupiter",
+      "startDate": "2008-05-14",
+      "endDate": "2024-05-14",
+      "isCurrent": false,
+      "owned": [
+       2,
+       11
+      ],
+      "dispositor": null,
+      "house": 5,
+      "sign": "Gemini",
+      "dignity": "neutral",
+      "tone": "positive",
+      "nature": "malefic",
+      "shadbalaPercent": 119.704,
+      "antars": [
+       {
+        "planet": "Jupiter",
+        "startDate": "2008-05-14",
+        "endDate": "2010-07-02",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2010-07-02",
+        "endDate": "2013-01-12",
+        "relation": "neutral",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2013-01-12",
+        "endDate": "2015-04-20",
+        "relation": "enemy",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2015-04-20",
+        "endDate": "2016-03-26",
+        "relation": "neutral",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2016-03-26",
+        "endDate": "2018-11-25",
+        "relation": "enemy",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2018-11-25",
+        "endDate": "2019-09-13",
+        "relation": "friend",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2019-09-13",
+        "endDate": "2021-01-12",
+        "relation": "friend",
+        "fromMaha": 9,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2021-01-12",
+        "endDate": "2021-12-19",
+        "relation": "friend",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2021-12-19",
+        "endDate": "2024-05-14",
+        "relation": "neutral",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Saturn",
+      "startDate": "2024-05-14",
+      "endDate": "2043-05-15",
+      "isCurrent": true,
+      "owned": [
+       1,
+       12
+      ],
+      "dispositor": null,
+      "house": 11,
+      "sign": "Sagittarius",
+      "dignity": "neutral",
+      "tone": "positive",
+      "nature": "benefic",
+      "shadbalaPercent": 113.941,
+      "antars": [
+       {
+        "planet": "Saturn",
+        "startDate": "2024-05-14",
+        "endDate": "2027-05-18",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": true
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2027-05-18",
+        "endDate": "2030-01-25",
+        "relation": "friend",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2030-01-25",
+        "endDate": "2031-03-06",
+        "relation": "friend",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2031-03-06",
+        "endDate": "2034-05-05",
+        "relation": "friend",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2034-05-05",
+        "endDate": "2035-04-17",
+        "relation": "enemy",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2035-04-17",
+        "endDate": "2036-11-16",
+        "relation": "enemy",
+        "fromMaha": 3,
+        "tone": "neutral",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2036-11-16",
+        "endDate": "2037-12-26",
+        "relation": "enemy",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2037-12-26",
+        "endDate": "2040-11-01",
+        "relation": "friend",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2040-11-01",
+        "endDate": "2043-05-15",
+        "relation": "neutral",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Mercury",
+      "startDate": "2043-05-15",
+      "endDate": "2060-05-14",
+      "isCurrent": false,
+      "owned": [
+       5,
+       8
+      ],
+      "dispositor": null,
+      "house": 12,
+      "sign": "Capricorn",
+      "dignity": "neutral",
+      "tone": "challenging",
+      "nature": "benefic",
+      "shadbalaPercent": 105.008,
+      "antars": [
+       {
+        "planet": "Mercury",
+        "startDate": "2043-05-15",
+        "endDate": "2045-10-10",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2045-10-10",
+        "endDate": "2046-10-08",
+        "relation": "friend",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2046-10-08",
+        "endDate": "2049-08-08",
+        "relation": "friend",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2049-08-08",
+        "endDate": "2050-06-14",
+        "relation": "friend",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2050-06-14",
+        "endDate": "2051-11-14",
+        "relation": "enemy",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2051-11-14",
+        "endDate": "2052-11-10",
+        "relation": "neutral",
+        "fromMaha": 11,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2052-11-10",
+        "endDate": "2055-05-30",
+        "relation": "friend",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2055-05-30",
+        "endDate": "2057-09-04",
+        "relation": "neutral",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2057-09-04",
+        "endDate": "2060-05-14",
+        "relation": "neutral",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Ketu",
+      "startDate": "2060-05-14",
+      "endDate": "2067-05-15",
+      "isCurrent": false,
+      "owned": [],
+      "dispositor": "Moon",
+      "house": 6,
+      "sign": "Cancer",
+      "dignity": null,
+      "tone": "challenging",
+      "nature": "neutral",
+      "shadbalaPercent": null,
+      "antars": [
+       {
+        "planet": "Ketu",
+        "startDate": "2060-05-14",
+        "endDate": "2060-10-10",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2060-10-10",
+        "endDate": "2061-12-10",
+        "relation": "friend",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2061-12-10",
+        "endDate": "2062-04-17",
+        "relation": "enemy",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2062-04-17",
+        "endDate": "2062-11-16",
+        "relation": "enemy",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2062-11-16",
+        "endDate": "2063-04-15",
+        "relation": "enemy",
+        "fromMaha": 5,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2063-04-15",
+        "endDate": "2064-05-02",
+        "relation": "neutral",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2064-05-02",
+        "endDate": "2065-04-08",
+        "relation": "neutral",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2065-04-08",
+        "endDate": "2066-05-18",
+        "relation": "friend",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2066-05-18",
+        "endDate": "2067-05-15",
+        "relation": "friend",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Venus",
+      "startDate": "2067-05-15",
+      "endDate": "2087-05-15",
+      "isCurrent": false,
+      "owned": [
+       4,
+       9
+      ],
+      "dispositor": null,
+      "house": 12,
+      "sign": "Capricorn",
+      "dignity": "neutral",
+      "tone": "challenging",
+      "nature": "yogakaraka",
+      "shadbalaPercent": 111.285,
+      "antars": [
+       {
+        "planet": "Venus",
+        "startDate": "2067-05-15",
+        "endDate": "2070-09-14",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2070-09-14",
+        "endDate": "2071-09-14",
+        "relation": "enemy",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2071-09-14",
+        "endDate": "2073-05-15",
+        "relation": "enemy",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2073-05-15",
+        "endDate": "2074-07-15",
+        "relation": "neutral",
+        "fromMaha": 11,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2074-07-15",
+        "endDate": "2077-07-14",
+        "relation": "friend",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2077-07-14",
+        "endDate": "2080-03-14",
+        "relation": "neutral",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2080-03-14",
+        "endDate": "2083-05-15",
+        "relation": "friend",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2083-05-15",
+        "endDate": "2086-03-15",
+        "relation": "friend",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2086-03-15",
+        "endDate": "2087-05-15",
+        "relation": "friend",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Sun",
+      "startDate": "2087-05-15",
+      "endDate": "2093-05-15",
+      "isCurrent": false,
+      "owned": [
+       7
+      ],
+      "dispositor": null,
+      "house": 11,
+      "sign": "Sagittarius",
+      "dignity": "neutral",
+      "tone": "positive",
+      "nature": "neutral",
+      "shadbalaPercent": 116.902,
+      "antars": [
+       {
+        "planet": "Sun",
+        "startDate": "2087-05-15",
+        "endDate": "2087-09-02",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2087-09-02",
+        "endDate": "2088-03-02",
+        "relation": "friend",
+        "fromMaha": 3,
+        "tone": "neutral",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2088-03-02",
+        "endDate": "2088-07-08",
+        "relation": "friend",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2088-07-08",
+        "endDate": "2089-06-02",
+        "relation": "enemy",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2089-06-02",
+        "endDate": "2090-03-21",
+        "relation": "friend",
+        "fromMaha": 7,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2090-03-21",
+        "endDate": "2091-03-03",
+        "relation": "enemy",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2091-03-03",
+        "endDate": "2092-01-08",
+        "relation": "neutral",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2092-01-08",
+        "endDate": "2092-05-14",
+        "relation": "enemy",
+        "fromMaha": 8,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2092-05-14",
+        "endDate": "2093-05-15",
+        "relation": "enemy",
+        "fromMaha": 2,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     },
+     {
+      "planet": "Moon",
+      "startDate": "2093-05-15",
+      "endDate": "2103-05-16",
+      "isCurrent": false,
+      "owned": [
+       6
+      ],
+      "dispositor": null,
+      "house": 1,
+      "sign": "Aquarius",
+      "dignity": "neutral",
+      "tone": "positive",
+      "nature": "malefic",
+      "shadbalaPercent": 138.519,
+      "antars": [
+       {
+        "planet": "Moon",
+        "startDate": "2093-05-15",
+        "endDate": "2094-03-15",
+        "relation": "self",
+        "fromMaha": 1,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2094-03-15",
+        "endDate": "2094-10-14",
+        "relation": "neutral",
+        "fromMaha": 10,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2094-10-14",
+        "endDate": "2096-04-14",
+        "relation": "enemy",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2096-04-14",
+        "endDate": "2097-08-14",
+        "relation": "neutral",
+        "fromMaha": 5,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2097-08-14",
+        "endDate": "2099-03-15",
+        "relation": "neutral",
+        "fromMaha": 11,
+        "tone": "positive",
+        "isCurrent": false
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2099-03-15",
+        "endDate": "2100-08-15",
+        "relation": "friend",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2100-08-15",
+        "endDate": "2101-03-16",
+        "relation": "enemy",
+        "fromMaha": 6,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2101-03-16",
+        "endDate": "2102-11-15",
+        "relation": "neutral",
+        "fromMaha": 12,
+        "tone": "challenging",
+        "isCurrent": false
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2102-11-15",
+        "endDate": "2103-05-16",
+        "relation": "friend",
+        "fromMaha": 11,
+        "tone": "positive",
+        "isCurrent": false
+       }
+      ]
+     }
+    ]
+   },
+   "combustion": [
+    {
+     "planet": "Moon",
+     "separation": 49.19,
+     "orb": 12,
+     "combust": false
+    },
+    {
+     "planet": "Mars",
+     "separation": 30.71,
+     "orb": 17,
+     "combust": false
+    },
+    {
+     "planet": "Mercury",
+     "separation": 15.25,
+     "orb": 12,
+     "combust": false
+    },
+    {
+     "planet": "Jupiter",
+     "separation": 174.67,
+     "orb": 11,
+     "combust": false
+    },
+    {
+     "planet": "Venus",
+     "separation": 25.76,
+     "orb": 8,
+     "combust": false
+    },
+    {
+     "planet": "Saturn",
+     "separation": 5.13,
+     "orb": 15,
+     "combust": true
+    }
+   ],
+   "vargottama": [
+    "Mars",
+    "Mercury"
+   ],
+   "functionalNature": {
+    "lagnaLord": "Saturn",
+    "eighthLord": "Mercury",
+    "ownedHouses": {
+     "Saturn": [
+      1,
+      12
+     ],
+     "Jupiter": [
+      2,
+      11
+     ],
+     "Mars": [
+      3,
+      10
+     ],
+     "Venus": [
+      4,
+      9
+     ],
+     "Mercury": [
+      5,
+      8
+     ],
+     "Moon": [
+      6
+     ],
+     "Sun": [
+      7
+     ]
+    },
+    "yogakaraka": [
+     "Venus"
+    ],
+    "benefics": [
+     "Saturn",
+     "Mercury"
+    ],
+    "malefics": [
+     "Jupiter",
+     "Mars",
+     "Moon"
+    ],
+    "marakas": [
+     "Jupiter",
+     "Sun"
+    ]
+   },
+   "jaimini": {
+    "karakas": [
+     {
+      "karaka": "Atmakaraka",
+      "planet": "Saturn",
+      "degree": 21.90725921294859
+     },
+     {
+      "karaka": "Amatyakaraka",
+      "planet": "Sun",
+      "degree": 16.78172161630272
+     },
+     {
+      "karaka": "Bhratrukaraka",
+      "planet": "Mars",
+      "degree": 16.076180880077345
+     },
+     {
+      "karaka": "Matrukaraka",
+      "planet": "Venus",
+      "degree": 12.542686682062879
+     },
+     {
+      "karaka": "Putrakaraka",
+      "planet": "Jupiter",
+      "degree": 11.452088466272542
+     },
+     {
+      "karaka": "Gnatikaraka",
+      "planet": "Moon",
+      "degree": 5.971003011203152
+     },
+     {
+      "karaka": "Darakaraka",
+      "planet": "Mercury",
+      "degree": 2.03439507605799
+     }
+    ],
+    "karakamsa": {
+     "sign": "Libra",
+     "planet": "Saturn"
     }
    },
    "houses": [
@@ -5388,6 +9937,16 @@
       "Venus"
      ],
      "houses": []
+    },
+    {
+     "key": "ubhayachariYoga",
+     "name": "Ubhayachari Yoga",
+     "planets": [
+      "Mercury",
+      "Venus",
+      "Mars"
+     ],
+     "houses": []
     }
    ],
    "extraDoshas": [],
@@ -5402,7 +9961,7 @@
    "transits": {
     "status": "available",
     "data": {
-     "generatedAt": "2026-12-02T09:05:28.396Z",
+     "generatedAt": "2026-12-02T11:12:52.090Z",
      "transits": [
       {
        "planet": "Sun",
@@ -6130,5 +10689,108 @@
     ]
    }
   }
+ },
+ "partnerMatch": {
+  "nativeRole": "groom",
+  "native": {
+   "moonSign": "Aquarius",
+   "nakshatra": "Dhanishta"
+  },
+  "partner": {
+   "fullName": "Sample Partner",
+   "dateOfBirth": "1992-06-15",
+   "timeOfBirth": "08:30",
+   "placeOfBirth": "Mumbai, India",
+   "moonSign": "Scorpio",
+   "nakshatra": "Jyeshtha"
+  },
+  "local": {
+   "totalScore": 27,
+   "maxScore": 36,
+   "verdict": "Good match",
+   "kootas": [
+    {
+     "name": "Varna",
+     "score": 1,
+     "maxScore": 1
+    },
+    {
+     "name": "Vashya",
+     "score": 0.5,
+     "maxScore": 2
+    },
+    {
+     "name": "Tara",
+     "score": 1.5,
+     "maxScore": 3
+    },
+    {
+     "name": "Yoni",
+     "score": 2,
+     "maxScore": 4
+    },
+    {
+     "name": "Graha Maitri",
+     "score": 1,
+     "maxScore": 5
+    },
+    {
+     "name": "Gana",
+     "score": 6,
+     "maxScore": 6
+    },
+    {
+     "name": "Bhakoot",
+     "score": 7,
+     "maxScore": 7
+    },
+    {
+     "name": "Nadi",
+     "score": 8,
+     "maxScore": 8
+    }
+   ],
+   "hasNadiDosha": false,
+   "hasBhakootDosha": false
+  },
+  "provider": {
+   "totalScore": 25,
+   "outOf": 36,
+   "kootas": {
+    "Varna": {
+     "score": 0,
+     "outOf": 1
+    },
+    "Vashya": {
+     "score": 1,
+     "outOf": 2
+    },
+    "Tara": {
+     "score": 1.5,
+     "outOf": 3
+    },
+    "Yoni": {
+     "score": 1,
+     "outOf": 4
+    },
+    "Graha Maitri": {
+     "score": 0.5,
+     "outOf": 5
+    },
+    "Gana": {
+     "score": 6,
+     "outOf": 6
+    },
+    "Bhakoot": {
+     "score": 7,
+     "outOf": 7
+    },
+    "Nadi": {
+     "score": 8,
+     "outOf": 8
+    }
+   }
+  },
+  "consistent": false
  }
 }

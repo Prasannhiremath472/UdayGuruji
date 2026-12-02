@@ -174,6 +174,31 @@ async function fetchDashaOnDate(payload, event) {
   }
 }
 
+/** Lagna details (degree, nakshatra, pada) from /planets/extended's Ascendant entry. */
+async function fetchAscendant(payload) {
+  try {
+    const response = await callEndpoint('/planets/extended', payload);
+    const a = response.output && response.output.Ascendant;
+    if (!a || !(a.current_sign >= 1 && a.current_sign <= 12) || !Number.isFinite(Number(a.normDegree))) {
+      return unavailable('invalid response: Ascendant missing');
+    }
+    return {
+      status: 'available',
+      data: {
+        sign: a.current_sign,
+        signName: SIGNS[a.current_sign - 1],
+        degree: Number(a.normDegree),
+        nakshatra: a.nakshatra_name,
+        pada: a.nakshatra_pada,
+        nakshatraLord: a.nakshatra_vimsottari_lord,
+      },
+    };
+  } catch (err) {
+    logger.error(`Book ascendant unavailable: ${err.message}`);
+    return unavailable(err.message);
+  }
+}
+
 const pad = (n) => String(n).padStart(2, '0');
 
 /** The period (hora / choghadiya) whose [start, end) contains the birth time. */
@@ -192,13 +217,17 @@ async function fetchPanchang(payload, birth) {
     }
   };
 
-  const [base, lunarMonth, ritu, samvat, aayanam, hora, choghadiya] = await Promise.all([
+  const [base, lunarMonth, ritu, samvat, aayanam, hora, choghadiya, inauspicious] = await Promise.all([
     panchangProvider.getFullPanchang(payload).catch((err) => {
       logger.error(`Book panchang base unavailable: ${err.message}`);
       return null;
     }),
     safe('/lunarmonthinfo'), safe('/rituinfo'), safe('/samvatinfo'), safe('/aayanam'),
     safe('/hora-timings'), safe('/choghadiya-timings'),
+    panchangProvider.getGoodBadTimes(payload).catch((err) => {
+      logger.error(`Book good/bad times unavailable: ${err.message}`);
+      return null;
+    }),
   ]);
 
   const data = {
@@ -209,6 +238,8 @@ async function fetchPanchang(payload, birth) {
     aayanam: aayanam?.aayanam || null,
     horaAtBirth: findPeriodAtBirth(hora, birth),
     choghadiyaAtBirth: findPeriodAtBirth(choghadiya, birth),
+    // Abhijit, Amrit Kaal, Brahma Muhurat, Rahu Kalam, Yama Gandam, Gulika Kalam, Dur Muhurat, Varjyam.
+    timesOfDay: inauspicious && Object.keys(inauspicious).length ? inauspicious : null,
   };
   const parts = [data.base, data.lunarMonth, data.ritu, data.samvat, data.aayanam];
   const status = !base ? 'unavailable' : parts.every(Boolean) ? 'available' : 'partial';
@@ -233,11 +264,12 @@ async function fetchBookData(birth, now = new Date()) {
     hours: now.getUTCHours(), minutes: now.getUTCMinutes(),
   };
 
-  const [charts, shadbala, dashaNow, panchang] = await Promise.all([
+  const [charts, shadbala, dashaNow, panchang, ascendant] = await Promise.all([
     fetchCharts(payload),
     fetchShadbala(payload),
     fetchDashaOnDate(payload, event),
     fetchPanchang(payload, birth),
+    fetchAscendant(payload),
   ]);
 
   return {
@@ -251,6 +283,7 @@ async function fetchBookData(birth, now = new Date()) {
     shadbala,
     dashaNow,
     panchang,
+    ascendant,
     bhavaChalit: unavailable('The astrology provider does not offer a Bhava Chalit chart'),
   };
 }

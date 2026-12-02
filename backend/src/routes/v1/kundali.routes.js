@@ -6,6 +6,7 @@ const { requireAuth, requireRole } = require('../../middleware/authMiddleware');
 const optionalAuth = require('../../middleware/optionalAuth');
 const { requireCustomerAuth, optionalCustomerAuth } = require('../../middleware/customerAuthMiddleware');
 const { kundaliGenerationLimiter } = require('../../middleware/rateLimiter');
+const { personValidator } = require('../../validators/matchingValidator');
 
 const router = express.Router();
 
@@ -16,6 +17,7 @@ router.get('/', requireAuth, requireRole('admin', 'staff'), searchValidator, val
 router.get('/:id', optionalAuth, idParamValidator, validate, kundaliController.getById);
 router.get('/:id/pdf', optionalAuth, idParamValidator, validate, kundaliController.downloadPdf);
 router.get('/:id/book', optionalAuth, idParamValidator, validate, kundaliController.getBook);
+router.post('/:id/book/gun-milan', kundaliGenerationLimiter, optionalAuth, idParamValidator, personValidator('partner'), validate, kundaliController.compareBookPartner);
 router.get('/:id/transits', kundaliGenerationLimiter, optionalAuth, idParamValidator, validate, kundaliController.getTransits);
 router.delete('/:id', requireAuth, requireRole('admin'), idParamValidator, validate, kundaliController.remove);
 

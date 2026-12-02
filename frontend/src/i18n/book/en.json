@@ -97,7 +97,12 @@
     "family": "Family and Relationships",
     "health": "Health (Traditional Astrology)",
     "transits": "Planetary Transits",
-    "remedies": "Remedies and Recommendations"
+    "remedies": "Remedies and Recommendations",
+    "glance": "Kundali at a Glance",
+    "nakshatra": "Janma Nakshatra Profile",
+    "functional": "Functional Nature of Planets",
+    "karakas": "Jaimini Karakas",
+    "dashaphala": "Dasha Phala: Effects of the Planetary Periods"
   },
   "birth": {
     "intro": "The birth details below are the basis of every calculation in this book. Please check them carefully: even a small error in time or place can change the Lagna and the divisional charts.",
@@ -343,9 +348,18 @@
     "other": "Other"
   },
   "houseName": {
-    "1": "Tanu Bhava", "2": "Dhana Bhava", "3": "Sahaja Bhava", "4": "Sukha Bhava",
-    "5": "Putra Bhava", "6": "Shatru Bhava", "7": "Kalatra Bhava", "8": "Ayu Bhava",
-    "9": "Dharma Bhava", "10": "Karma Bhava", "11": "Labha Bhava", "12": "Vyaya Bhava"
+    "1": "Tanu Bhava",
+    "2": "Dhana Bhava",
+    "3": "Sahaja Bhava",
+    "4": "Sukha Bhava",
+    "5": "Putra Bhava",
+    "6": "Shatru Bhava",
+    "7": "Kalatra Bhava",
+    "8": "Ayu Bhava",
+    "9": "Dharma Bhava",
+    "10": "Karma Bhava",
+    "11": "Labha Bhava",
+    "12": "Vyaya Bhava"
   },
   "houseThemes": {
     "1": "self, body, personality and vitality",
@@ -373,37 +387,112 @@
     "Ketu": "detachment, spirituality and past karma"
   },
   "abbr": {
-    "Sun": "Su", "Moon": "Mo", "Mars": "Ma", "Mercury": "Me", "Jupiter": "Ju",
-    "Venus": "Ve", "Saturn": "Sa", "Rahu": "Ra", "Ketu": "Ke", "Asc": "Asc"
+    "Sun": "Su",
+    "Moon": "Mo",
+    "Mars": "Ma",
+    "Mercury": "Me",
+    "Jupiter": "Ju",
+    "Venus": "Ve",
+    "Saturn": "Sa",
+    "Rahu": "Ra",
+    "Ketu": "Ke",
+    "Asc": "Asc"
   },
   "varga": {
-    "D2": { "name": "Hora", "purpose": "wealth and resources" },
-    "D3": { "name": "Drekkana", "purpose": "siblings and courage" },
-    "D4": { "name": "Chaturthamsa", "purpose": "property and fortune" },
-    "D5": { "name": "Panchamsa", "purpose": "fame, power and spiritual merit" },
-    "D6": { "name": "Shashthamsa", "purpose": "health, enemies and obstacles" },
-    "D7": { "name": "Saptamsa", "purpose": "children and progeny" },
-    "D8": { "name": "Ashtamsa", "purpose": "longevity and sudden events" },
-    "D9": { "name": "Navamsa", "purpose": "marriage, dharma and inner strength" },
-    "D10": { "name": "Dasamsa", "purpose": "career and public achievement" },
-    "D11": { "name": "Rudramsa", "purpose": "gains, losses and endings" },
-    "D12": { "name": "Dwadasamsa", "purpose": "parents and ancestry" },
-    "D16": { "name": "Shodasamsa", "purpose": "vehicles and comforts" },
-    "D20": { "name": "Vimsamsa", "purpose": "spiritual practice and devotion" },
-    "D24": { "name": "Siddhamsa", "purpose": "education and learning" },
-    "D27": { "name": "Nakshatramsa", "purpose": "innate strengths and weaknesses" },
-    "D30": { "name": "Trimsamsa", "purpose": "misfortunes and character" },
-    "D40": { "name": "Khavedamsa", "purpose": "maternal lineage and auspicious effects" },
-    "D45": { "name": "Akshavedamsa", "purpose": "paternal lineage and conduct" },
-    "D60": { "name": "Shashtyamsa", "purpose": "past-life karma and overall destiny" }
+    "D2": {
+      "name": "Hora",
+      "purpose": "wealth and resources"
+    },
+    "D3": {
+      "name": "Drekkana",
+      "purpose": "siblings and courage"
+    },
+    "D4": {
+      "name": "Chaturthamsa",
+      "purpose": "property and fortune"
+    },
+    "D5": {
+      "name": "Panchamsa",
+      "purpose": "fame, power and spiritual merit"
+    },
+    "D6": {
+      "name": "Shashthamsa",
+      "purpose": "health, enemies and obstacles"
+    },
+    "D7": {
+      "name": "Saptamsa",
+      "purpose": "children and progeny"
+    },
+    "D8": {
+      "name": "Ashtamsa",
+      "purpose": "longevity and sudden events"
+    },
+    "D9": {
+      "name": "Navamsa",
+      "purpose": "marriage, dharma and inner strength"
+    },
+    "D10": {
+      "name": "Dasamsa",
+      "purpose": "career and public achievement"
+    },
+    "D11": {
+      "name": "Rudramsa",
+      "purpose": "gains, losses and endings"
+    },
+    "D12": {
+      "name": "Dwadasamsa",
+      "purpose": "parents and ancestry"
+    },
+    "D16": {
+      "name": "Shodasamsa",
+      "purpose": "vehicles and comforts"
+    },
+    "D20": {
+      "name": "Vimsamsa",
+      "purpose": "spiritual practice and devotion"
+    },
+    "D24": {
+      "name": "Siddhamsa",
+      "purpose": "education and learning"
+    },
+    "D27": {
+      "name": "Nakshatramsa",
+      "purpose": "innate strengths and weaknesses"
+    },
+    "D30": {
+      "name": "Trimsamsa",
+      "purpose": "misfortunes and character"
+    },
+    "D40": {
+      "name": "Khavedamsa",
+      "purpose": "maternal lineage and auspicious effects"
+    },
+    "D45": {
+      "name": "Akshavedamsa",
+      "purpose": "paternal lineage and conduct"
+    },
+    "D60": {
+      "name": "Shashtyamsa",
+      "purpose": "past-life karma and overall destiny"
+    }
   },
   "yogaNames": {
-    "gajakesariyoga": "Gajakesari Yoga", "budhadityayoga": "Budhaditya Yoga",
-    "chandramangalyoga": "Chandra-Mangal Yoga", "chandravenusyoga": "Chandra-Venus Yoga",
-    "amavasyayoga": "Amavasya Yoga", "ruchakayoga": "Ruchaka Yoga", "bhadrayoga": "Bhadra Yoga",
-    "hamsayoga": "Hamsa Yoga", "malavyayoga": "Malavya Yoga", "shashayoga": "Shasha Yoga",
-    "rajayoga": "Raja Yoga", "dhanayoga": "Dhana Yoga", "viparitarajayoga": "Viparita Raja Yoga",
-    "sunaphayoga": "Sunapha Yoga", "anaphayoga": "Anapha Yoga", "durudharayoga": "Durudhara Yoga"
+    "gajakesariyoga": "Gajakesari Yoga",
+    "budhadityayoga": "Budhaditya Yoga",
+    "chandramangalyoga": "Chandra-Mangal Yoga",
+    "chandravenusyoga": "Chandra-Venus Yoga",
+    "amavasyayoga": "Amavasya Yoga",
+    "ruchakayoga": "Ruchaka Yoga",
+    "bhadrayoga": "Bhadra Yoga",
+    "hamsayoga": "Hamsa Yoga",
+    "malavyayoga": "Malavya Yoga",
+    "shashayoga": "Shasha Yoga",
+    "rajayoga": "Raja Yoga",
+    "dhanayoga": "Dhana Yoga",
+    "viparitarajayoga": "Viparita Raja Yoga",
+    "sunaphayoga": "Sunapha Yoga",
+    "anaphayoga": "Anapha Yoga",
+    "durudharayoga": "Durudhara Yoga"
   },
   "yogaText": {
     "gajakesariyoga": "Jupiter is in a kendra (1st, 4th, 7th or 10th) from the Moon. Traditionally linked with intelligence, good reputation and lasting prosperity.",
@@ -424,9 +513,14 @@
     "durudharayoga": "Planets are on both sides of the Moon (2nd and 12th from it). Traditionally linked with comfort, resources and generosity."
   },
   "doshaNames": {
-    "mangaldosha": "Mangal Dosha (Manglik)", "kaalsarpdosha": "Kaal Sarp Dosha", "grahandosha": "Grahan Dosha",
-    "guruchandaldosha": "Guru Chandal Dosha", "shrapitdosha": "Shrapit Dosha", "angarakdosha": "Angarak Dosha",
-    "vishdosha": "Vish Dosha", "kemadrumadosha": "Kemadruma Dosha"
+    "mangaldosha": "Mangal Dosha (Manglik)",
+    "kaalsarpdosha": "Kaal Sarp Dosha",
+    "grahandosha": "Grahan Dosha",
+    "guruchandaldosha": "Guru Chandal Dosha",
+    "shrapitdosha": "Shrapit Dosha",
+    "angarakdosha": "Angarak Dosha",
+    "vishdosha": "Vish Dosha",
+    "kemadrumadosha": "Kemadruma Dosha"
   },
   "doshaText": {
     "mangaldosha": "Mars is in the 1st, 2nd, 4th, 7th, 8th or 12th house from the Lagna. Traditionally considered for marriage compatibility; matching with a partner's chart is customary.",
@@ -439,15 +533,96 @@
     "kemadrumadosha": "The Moon has no planet beside it or in the 2nd and 12th from it, and none in a kendra from it. Traditionally associated with periods of isolation or instability, often relieved by other supportive yogas."
   },
   "remedyPlanet": {
-    "Sun": { "deity": "Lord Surya", "day": "Sunday", "mantra": "Om Hraam Hreem Hraum Sah Suryaya Namah", "gem": "Ruby (Manik)", "metal": "Gold or copper", "colour": "Red, saffron", "charity": "Wheat, jaggery, copper items", "fast": "Sundays" },
-    "Moon": { "deity": "Lord Shiva, Goddess Parvati", "day": "Monday", "mantra": "Om Shraam Shreem Shraum Sah Chandramase Namah", "gem": "Pearl (Moti)", "metal": "Silver", "colour": "White", "charity": "Rice, milk, white cloth", "fast": "Mondays" },
-    "Mars": { "deity": "Lord Hanuman, Lord Kartikeya", "day": "Tuesday", "mantra": "Om Kraam Kreem Kraum Sah Bhaumaya Namah", "gem": "Red coral (Moonga)", "metal": "Copper", "colour": "Red", "charity": "Red lentils, jaggery", "fast": "Tuesdays" },
-    "Mercury": { "deity": "Lord Vishnu, Lord Ganesha", "day": "Wednesday", "mantra": "Om Braam Breem Braum Sah Budhaya Namah", "gem": "Emerald (Panna)", "metal": "Bronze or brass", "colour": "Green", "charity": "Green gram, green cloth", "fast": "Wednesdays" },
-    "Jupiter": { "deity": "Lord Brihaspati, Lord Vishnu", "day": "Thursday", "mantra": "Om Graam Greem Graum Sah Gurave Namah", "gem": "Yellow sapphire (Pukhraj)", "metal": "Gold", "colour": "Yellow", "charity": "Chana dal, turmeric, yellow cloth", "fast": "Thursdays" },
-    "Venus": { "deity": "Goddess Lakshmi", "day": "Friday", "mantra": "Om Draam Dreem Draum Sah Shukraya Namah", "gem": "Diamond or white sapphire", "metal": "Silver", "colour": "White, pink", "charity": "Rice, sugar, curd, white cloth", "fast": "Fridays" },
-    "Saturn": { "deity": "Lord Shani, Lord Hanuman", "day": "Saturday", "mantra": "Om Praam Preem Praum Sah Shanaishcharaya Namah", "gem": "Blue sapphire (Neelam), only on expert advice", "metal": "Iron", "colour": "Black, dark blue", "charity": "Black sesame, mustard oil, iron items", "fast": "Saturdays" },
-    "Rahu": { "deity": "Goddess Durga, Lord Bhairava", "day": "Saturday", "mantra": "Om Bhraam Bhreem Bhraum Sah Rahave Namah", "gem": "Hessonite (Gomed), only on expert advice", "metal": "Lead or mixed metal", "colour": "Smoky, dark", "charity": "Black sesame, blankets", "fast": "Saturdays" },
-    "Ketu": { "deity": "Lord Ganesha, Lord Bhairava", "day": "Tuesday", "mantra": "Om Sraam Sreem Sraum Sah Ketave Namah", "gem": "Cat's eye (Lehsunia), only on expert advice", "metal": "Mixed metal", "colour": "Multicoloured, grey", "charity": "Blankets, sesame", "fast": "Tuesdays" }
+    "Sun": {
+      "deity": "Lord Surya",
+      "day": "Sunday",
+      "mantra": "Om Hraam Hreem Hraum Sah Suryaya Namah",
+      "gem": "Ruby (Manik)",
+      "metal": "Gold or copper",
+      "colour": "Red, saffron",
+      "charity": "Wheat, jaggery, copper items",
+      "fast": "Sundays"
+    },
+    "Moon": {
+      "deity": "Lord Shiva, Goddess Parvati",
+      "day": "Monday",
+      "mantra": "Om Shraam Shreem Shraum Sah Chandramase Namah",
+      "gem": "Pearl (Moti)",
+      "metal": "Silver",
+      "colour": "White",
+      "charity": "Rice, milk, white cloth",
+      "fast": "Mondays"
+    },
+    "Mars": {
+      "deity": "Lord Hanuman, Lord Kartikeya",
+      "day": "Tuesday",
+      "mantra": "Om Kraam Kreem Kraum Sah Bhaumaya Namah",
+      "gem": "Red coral (Moonga)",
+      "metal": "Copper",
+      "colour": "Red",
+      "charity": "Red lentils, jaggery",
+      "fast": "Tuesdays"
+    },
+    "Mercury": {
+      "deity": "Lord Vishnu, Lord Ganesha",
+      "day": "Wednesday",
+      "mantra": "Om Braam Breem Braum Sah Budhaya Namah",
+      "gem": "Emerald (Panna)",
+      "metal": "Bronze or brass",
+      "colour": "Green",
+      "charity": "Green gram, green cloth",
+      "fast": "Wednesdays"
+    },
+    "Jupiter": {
+      "deity": "Lord Brihaspati, Lord Vishnu",
+      "day": "Thursday",
+      "mantra": "Om Graam Greem Graum Sah Gurave Namah",
+      "gem": "Yellow sapphire (Pukhraj)",
+      "metal": "Gold",
+      "colour": "Yellow",
+      "charity": "Chana dal, turmeric, yellow cloth",
+      "fast": "Thursdays"
+    },
+    "Venus": {
+      "deity": "Goddess Lakshmi",
+      "day": "Friday",
+      "mantra": "Om Draam Dreem Draum Sah Shukraya Namah",
+      "gem": "Diamond or white sapphire",
+      "metal": "Silver",
+      "colour": "White, pink",
+      "charity": "Rice, sugar, curd, white cloth",
+      "fast": "Fridays"
+    },
+    "Saturn": {
+      "deity": "Lord Shani, Lord Hanuman",
+      "day": "Saturday",
+      "mantra": "Om Praam Preem Praum Sah Shanaishcharaya Namah",
+      "gem": "Blue sapphire (Neelam), only on expert advice",
+      "metal": "Iron",
+      "colour": "Black, dark blue",
+      "charity": "Black sesame, mustard oil, iron items",
+      "fast": "Saturdays"
+    },
+    "Rahu": {
+      "deity": "Goddess Durga, Lord Bhairava",
+      "day": "Saturday",
+      "mantra": "Om Bhraam Bhreem Bhraum Sah Rahave Namah",
+      "gem": "Hessonite (Gomed), only on expert advice",
+      "metal": "Lead or mixed metal",
+      "colour": "Smoky, dark",
+      "charity": "Black sesame, blankets",
+      "fast": "Saturdays"
+    },
+    "Ketu": {
+      "deity": "Lord Ganesha, Lord Bhairava",
+      "day": "Tuesday",
+      "mantra": "Om Sraam Sreem Sraum Sah Ketave Namah",
+      "gem": "Cat's eye (Lehsunia), only on expert advice",
+      "metal": "Mixed metal",
+      "colour": "Multicoloured, grey",
+      "charity": "Blankets, sesame",
+      "fast": "Tuesdays"
+    }
   },
   "remedyDosha": {
     "mangaldosha": "Worship Lord Hanuman and recite the Hanuman Chalisa on Tuesdays; seek guidance from an astrologer for marriage matching.",
@@ -461,11 +636,46 @@
     "sadesati": "Recite the Hanuman Chalisa and Shani mantra, light a sesame-oil lamp on Saturdays and serve people in need."
   },
   "koota": {
-    "varnaV": { "Brahmin": "Brahmin", "Kshatriya": "Kshatriya", "Vaishya": "Vaishya", "Shudra": "Shudra" },
-    "vashyaV": { "chatushpada": "Chatushpada (quadruped)", "chatushpada-half": "Chatushpada (quadruped, partly)", "manav": "Manav (human)", "jalachar": "Jalachar (water)", "vanachar": "Vanachar (wild)", "keet": "Keet (insect)" },
-    "ganaV": { "Deva": "Deva", "Manushya": "Manushya", "Rakshasa": "Rakshasa" },
-    "nadiV": { "Adi": "Adi (Vata)", "Madhya": "Madhya (Pitta)", "Antya": "Antya (Kapha)" },
-    "yoniV": { "Horse": "Horse", "Elephant": "Elephant", "Sheep": "Sheep", "Serpent": "Serpent", "Dog": "Dog", "Cat": "Cat", "Rat": "Rat", "Cow": "Cow", "Buffalo": "Buffalo", "Tiger": "Tiger", "Deer": "Deer", "Monkey": "Monkey", "Mongoose": "Mongoose", "Lion": "Lion" }
+    "varnaV": {
+      "Brahmin": "Brahmin",
+      "Kshatriya": "Kshatriya",
+      "Vaishya": "Vaishya",
+      "Shudra": "Shudra"
+    },
+    "vashyaV": {
+      "chatushpada": "Chatushpada (quadruped)",
+      "chatushpada-half": "Chatushpada (quadruped, partly)",
+      "manav": "Manav (human)",
+      "jalachar": "Jalachar (water)",
+      "vanachar": "Vanachar (wild)",
+      "keet": "Keet (insect)"
+    },
+    "ganaV": {
+      "Deva": "Deva",
+      "Manushya": "Manushya",
+      "Rakshasa": "Rakshasa"
+    },
+    "nadiV": {
+      "Adi": "Adi (Vata)",
+      "Madhya": "Madhya (Pitta)",
+      "Antya": "Antya (Kapha)"
+    },
+    "yoniV": {
+      "Horse": "Horse",
+      "Elephant": "Elephant",
+      "Sheep": "Sheep",
+      "Serpent": "Serpent",
+      "Dog": "Dog",
+      "Cat": "Cat",
+      "Rat": "Rat",
+      "Cow": "Cow",
+      "Buffalo": "Buffalo",
+      "Tiger": "Tiger",
+      "Deer": "Deer",
+      "Monkey": "Monkey",
+      "Mongoose": "Mongoose",
+      "Lion": "Lion"
+    }
   },
   "footer": {
     "brandLine": "{{site}} — Janam Kundali"
@@ -478,5 +688,444 @@
     "retry": "Try again",
     "hint": "In the print dialog choose “Save as PDF”, paper size A4 and turn on “Background graphics”. Margins: None.",
     "pages": "{{n}} pages"
+  },
+  "glance": {
+    "intro": "The most important facts of this horoscope on one page. Details follow in the chapters listed in the table of contents.",
+    "lagna": "Lagna (Ascendant)",
+    "rashi": "Rashi (Moon sign)",
+    "nakshatra": "Janma Nakshatra",
+    "lagnaLord": "Lagna lord",
+    "yogakaraka": "Yogakaraka planet",
+    "atmakaraka": "Atmakaraka (soul significator)",
+    "dasha": "Running Dasha",
+    "balance": "Dasha balance at birth",
+    "strongest": "Strongest planet (Shadbala)",
+    "weakest": "Weakest planet (Shadbala)",
+    "yogas": "Yogas found",
+    "doshas": "Doshas present",
+    "sadeSati": "Sade Sati",
+    "vargottama": "Vargottama planets",
+    "combust": "Combust planets",
+    "active": "Active ({{phase}} phase)",
+    "inactive": "Not active",
+    "count": "{{n}}"
+  },
+  "lagna2": {
+    "degreeTitle": "Lagna details",
+    "degree": "Lagna degree",
+    "nakshatra": "Lagna nakshatra",
+    "nakshatraLord": "Nakshatra lord",
+    "personality": "Character of the Lagna",
+    "moonPersonality": "Character of the Moon sign",
+    "unavailable": "Lagna degree and nakshatra could not be obtained from the astrology API."
+  },
+  "lagnaDesc": {
+    "Aries": "Energetic, courageous and direct; a natural initiator who prefers action to waiting.",
+    "Taurus": "Steady, practical and sensual; values security, comfort and loyalty, and is persistent once committed.",
+    "Gemini": "Curious, quick-witted and communicative; adaptable, with a need for variety and mental stimulation.",
+    "Cancer": "Sensitive, protective and intuitive; deeply attached to family, home and emotional security.",
+    "Leo": "Confident, generous and dignified; a natural leader who seeks recognition and warmth.",
+    "Virgo": "Analytical, modest and service-minded; attentive to detail, health and improvement.",
+    "Libra": "Diplomatic, fair-minded and sociable; seeks harmony, balance and partnership.",
+    "Scorpio": "Intense, determined and perceptive; private, resilient and drawn to depth and transformation.",
+    "Sagittarius": "Optimistic, philosophical and freedom-loving; seeks meaning, learning and adventure.",
+    "Capricorn": "Disciplined, ambitious and responsible; a patient builder who values achievement and structure.",
+    "Aquarius": "Independent, inventive and humanitarian; original in thought, friendly yet somewhat detached.",
+    "Pisces": "Compassionate, imaginative and intuitive; spiritually inclined, adaptable and empathetic."
+  },
+  "rashiDesc": {
+    "Aries": "Emotionally quick and spirited; reacts fast and recovers fast.",
+    "Taurus": "Emotionally steady, comfort-seeking and loyal.",
+    "Gemini": "Mentally restless, expressive and curious in feeling.",
+    "Cancer": "Deeply feeling, nurturing and strongly attached to home.",
+    "Leo": "Warm-hearted, proud and in need of appreciation.",
+    "Virgo": "Careful, self-critical and service-oriented in feeling.",
+    "Libra": "Seeks emotional harmony; dislikes conflict and values companionship.",
+    "Scorpio": "Intense, secretive and emotionally powerful.",
+    "Sagittarius": "Hopeful, outspoken and seeking emotional freedom.",
+    "Capricorn": "Reserved, dutiful and emotionally disciplined.",
+    "Aquarius": "Detached, friendly and independent in feeling.",
+    "Pisces": "Gentle, sympathetic, dreamy and sensitive to atmosphere."
+  },
+  "nakProfile": {
+    "intro": "Your Janma Nakshatra (the Moon's lunar mansion at birth) colours temperament, instincts and the Vimshottari Dasha sequence.",
+    "nakshatra": "Nakshatra",
+    "lord": "Ruling planet",
+    "deity": "Deity",
+    "symbol": "Symbol",
+    "gana": "Gana",
+    "yoni": "Yoni",
+    "nadi": "Nadi",
+    "pada": "Pada",
+    "about": "About this nakshatra",
+    "lagnaNak": "Lagna nakshatra: {{nakshatra}}, pada {{pada}}"
+  },
+  "nakshatraInfo": {
+    "Ashwini": {
+      "deity": "Ashwini Kumaras",
+      "symbol": "Horse's head",
+      "text": "Swift, energetic and pioneering, with a healing touch."
+    },
+    "Bharani": {
+      "deity": "Yama",
+      "symbol": "Yoni (womb)",
+      "text": "Intense and responsible, able to bear heavy burdens and see things through."
+    },
+    "Krittika": {
+      "deity": "Agni",
+      "symbol": "Razor or flame",
+      "text": "Sharp, purifying and courageous; speaks plainly."
+    },
+    "Rohini": {
+      "deity": "Prajapati (Brahma)",
+      "symbol": "Chariot or ox-cart",
+      "text": "Charming, creative and fertile in ideas; attached to comfort and beauty."
+    },
+    "Mrigashira": {
+      "deity": "Soma",
+      "symbol": "Deer's head",
+      "text": "Curious, gentle and ever searching; restless in mind."
+    },
+    "Ardra": {
+      "deity": "Rudra",
+      "symbol": "Teardrop",
+      "text": "Intense and emotional; grows through storms and change."
+    },
+    "Punarvasu": {
+      "deity": "Aditi",
+      "symbol": "Quiver of arrows",
+      "text": "Optimistic and nurturing, with a power to recover and renew."
+    },
+    "Pushya": {
+      "deity": "Brihaspati",
+      "symbol": "Flower, udder",
+      "text": "Nourishing, dutiful and wise; a protector and supporter."
+    },
+    "Ashlesha": {
+      "deity": "Nagas (serpents)",
+      "symbol": "Coiled serpent",
+      "text": "Perceptive, magnetic and strategic; guarded about feelings."
+    },
+    "Magha": {
+      "deity": "Pitris (ancestors)",
+      "symbol": "Royal throne",
+      "text": "Dignified and proud, with respect for tradition and a sense of authority."
+    },
+    "Purva Phalguni": {
+      "deity": "Bhaga",
+      "symbol": "Front legs of a bed",
+      "text": "Pleasure-loving, creative, affectionate and sociable."
+    },
+    "Uttara Phalguni": {
+      "deity": "Aryaman",
+      "symbol": "Back legs of a bed",
+      "text": "Helpful, reliable and generous; committed to duty and friendship."
+    },
+    "Hasta": {
+      "deity": "Savitar",
+      "symbol": "Open hand",
+      "text": "Skilful, resourceful and clever with hands and mind."
+    },
+    "Chitra": {
+      "deity": "Tvashtar (Vishvakarma)",
+      "symbol": "Bright jewel",
+      "text": "Creative, attractive and artistic; attentive to detail."
+    },
+    "Swati": {
+      "deity": "Vayu",
+      "symbol": "Sprout swaying in the wind",
+      "text": "Independent, flexible and diplomatic; enterprising."
+    },
+    "Vishakha": {
+      "deity": "Indra and Agni",
+      "symbol": "Triumphal arch",
+      "text": "Determined and goal-driven; persistent in reaching targets."
+    },
+    "Anuradha": {
+      "deity": "Mitra",
+      "symbol": "Lotus",
+      "text": "Devoted, friendly and cooperative; disciplined in effort."
+    },
+    "Jyeshtha": {
+      "deity": "Indra",
+      "symbol": "Circular amulet",
+      "text": "Protective, authoritative and responsible; proud of standing."
+    },
+    "Mula": {
+      "deity": "Nirriti",
+      "symbol": "Bunch of roots",
+      "text": "Investigative and truth-seeking; goes to the root of matters."
+    },
+    "Purva Ashadha": {
+      "deity": "Apas (Waters)",
+      "symbol": "Winnowing fan",
+      "text": "Invigorating, persuasive and optimistic; hard to defeat."
+    },
+    "Uttara Ashadha": {
+      "deity": "Vishvadevas",
+      "symbol": "Elephant tusk",
+      "text": "Principled and steady; wins through patience and leadership."
+    },
+    "Shravana": {
+      "deity": "Vishnu",
+      "symbol": "Ear, three footprints",
+      "text": "A good listener; learned, communicative and cooperative."
+    },
+    "Dhanishta": {
+      "deity": "Eight Vasus",
+      "symbol": "Drum",
+      "text": "Rhythmic, ambitious and generous; resourceful in action."
+    },
+    "Shatabhisha": {
+      "deity": "Varuna",
+      "symbol": "Empty circle",
+      "text": "Healing, independent and research-minded; private by nature."
+    },
+    "Purva Bhadrapada": {
+      "deity": "Aja Ekapada",
+      "symbol": "Front of a funeral cot",
+      "text": "Intense, idealistic and unconventional; transformative."
+    },
+    "Uttara Bhadrapada": {
+      "deity": "Ahir Budhnya",
+      "symbol": "Back of a funeral cot",
+      "text": "Calm, deep and compassionate; wise and steady."
+    },
+    "Revati": {
+      "deity": "Pushan",
+      "symbol": "Fish, drum",
+      "text": "Caring, protective and imaginative; a guide to others."
+    }
+  },
+  "functional": {
+    "intro": "From your Lagna, each planet takes on a functional role according to the houses it rules (Parashari principles). This guides how much a planet's Dasha and transit tend to help or strain you.",
+    "table": "Planets and the houses they rule",
+    "owned": "Rules houses",
+    "role": "Functional role",
+    "yogakaraka": "Yogakaraka",
+    "benefic": "Functional benefic",
+    "malefic": "Functional malefic",
+    "neutral": "Neutral",
+    "maraka": "Maraka (rules the 2nd or 7th)",
+    "yogakarakaText": "{{planets}} rules both a kendra and a trikona for your Lagna, which makes it the most helpful planet in this chart.",
+    "noYogakaraka": "No single planet rules both a kendra and a trikona for this Lagna.",
+    "beneficText": "Functional benefics (rulers of the trikona houses): {{planets}}.",
+    "maleficText": "Functional malefics (rulers of the 3rd, 6th or 11th): {{planets}}.",
+    "marakaText": "Maraka planets (rulers of the 2nd or 7th): {{planets}}.",
+    "eighthText": "The 8th lord is {{planet}}.",
+    "lagnaLordText": "The Lagna lord is {{planet}}.",
+    "combustTitle": "Combustion (Asta)",
+    "combustIntro": "A planet very close to the Sun is said to be combust and loses some of its independent strength.",
+    "combustNone": "No planet is combust in this chart.",
+    "combustLine": "{{planet}} is {{sep}}° from the Sun (combustion orb {{orb}}°): combust.",
+    "separation": "Distance from the Sun",
+    "orb": "Orb",
+    "state": "State",
+    "combust": "Combust",
+    "free": "Not combust",
+    "vargottamaTitle": "Vargottama planets",
+    "vargottamaText": "These planets occupy the same sign in the Rashi (D1) and Navamsa (D9) charts, which strengthens their results: {{planets}}.",
+    "vargottamaNone": "No planet is in the same sign in D1 and D9.",
+    "vargottamaNA": "Vargottama could not be determined because the Navamsa chart is not available.",
+    "vargottamaCol": "Vargottama"
+  },
+  "karakas": {
+    "intro": "In the Jaimini system the seven planets from the Sun to Saturn are ranked by their degree within a sign; the highest degree becomes the Atmakaraka, and so on down. These role-planets show where each life theme is held.",
+    "table": "Chara Karakas",
+    "karaka": "Karaka",
+    "planet": "Planet",
+    "degree": "Degree",
+    "meaning": "Signifies",
+    "Atmakaraka": "Atmakaraka",
+    "Amatyakaraka": "Amatyakaraka",
+    "Bhratrukaraka": "Bhratrukaraka",
+    "Matrukaraka": "Matrukaraka",
+    "Putrakaraka": "Putrakaraka",
+    "Gnatikaraka": "Gnatikaraka",
+    "Darakaraka": "Darakaraka",
+    "AtmakarakaM": "the soul, the self and life purpose",
+    "AmatyakarakaM": "career, advisers and professional support",
+    "BhratrukarakaM": "siblings, courage and co-workers",
+    "MatrukarakaM": "mother, home and nurturing",
+    "PutrakarakaM": "children, creativity and intellect",
+    "GnatikarakaM": "relatives, rivals and obstacles",
+    "DarakarakaM": "spouse and partnerships",
+    "karakamsa": "Karakamsa",
+    "karakamsaText": "The Atmakaraka {{planet}} falls in {{sign}} in the Navamsa; this sign is the Karakamsa, read in Jaimini astrology for the soul's inclinations and vocation.",
+    "karakamsaNA": "Karakamsa could not be determined because the Navamsa chart is not available."
+  },
+  "dashaPhala": {
+    "intro": "What each Mahadasha tends to bring, read from where its planet sits in your chart, the houses it rules, its dignity and strength, and its functional nature for your Lagna. These are classical indications, not predictions.",
+    "balance": "Balance of {{planet}} Mahadasha at birth: {{years}} years, {{months}} months, {{days}} days.",
+    "period": "{{planet}} Mahadasha: {{from}} – {{to}}",
+    "running": "Running now",
+    "line": "{{planet}} rules house(s) {{owned}} and is placed in the {{house}} house in {{sign}} ({{dignity}}). For your Lagna it is a {{nature}}.",
+    "nodeLine": "{{planet}} owns no sign and acts through {{dispositor}}, the lord of {{sign}}, in the {{house}} house.",
+    "strength": "Shadbala strength: {{percent}}%.",
+    "themes": "Themes of this period",
+    "antarNote": "In each Antardasha table, \"Relation\" is how the Mahadasha lord regards the Antardasha lord by natural friendship, and \"From Maha lord\" is the Antardasha lord's house counted from the Mahadasha lord.",
+    "relation": "Relation",
+    "fromMaha": "From Maha lord",
+    "relations": {
+      "self": "Same planet",
+      "friend": "Friend",
+      "enemy": "Enemy",
+      "neutral": "Neutral"
+    },
+    "natures": {
+      "yogakaraka": "Yogakaraka (most helpful)",
+      "benefic": "functional benefic",
+      "malefic": "functional malefic",
+      "neutral": "neutral planet"
+    }
+  },
+  "dashaNature": {
+    "Sun": "Themes of authority, recognition, health and vitality, father and government. Success comes through confidence and leadership; ego clashes and heat are the risks.",
+    "Moon": "Themes of mind, emotions, mother, home and public. A period of changing moods and nurturing; mental peace depends on the Moon's strength.",
+    "Mars": "Themes of energy, action, property, siblings and competition. Bold progress is possible; haste, anger and conflict need watching.",
+    "Mercury": "Themes of learning, communication, trade, skills and friends. Good for study and business; nervous restlessness is the risk.",
+    "Jupiter": "Themes of wisdom, growth, children, teachers, fortune and dharma. Generally expansive and protective; excess and complacency are the risks.",
+    "Venus": "Themes of love, marriage, comforts, art, vehicles and wealth. Pleasures and relationships come to the fore; indulgence is the risk.",
+    "Saturn": "Themes of discipline, work, responsibility, delay and karma. Slow but lasting results through effort; heaviness and obstacles test patience.",
+    "Rahu": "Themes of ambition, foreign matters, technology and the unconventional. Sudden rises and confusion alternate; clarity and ethics matter.",
+    "Ketu": "Themes of detachment, spirituality, research and past karma. A period of letting go and inner search; loss of interest in worldly matters is possible."
+  },
+  "panchang2": {
+    "timesTitle": "Auspicious and inauspicious periods on the day of birth",
+    "name": "Period",
+    "from": "From",
+    "to": "To",
+    "kind": "Nature",
+    "good": "Auspicious",
+    "bad": "Inauspicious",
+    "abhijit": "Abhijit Muhurat",
+    "amrit_kaal": "Amrit Kaal",
+    "brahma_muhurat": "Brahma Muhurat",
+    "rahu_kalam": "Rahu Kalam",
+    "yama_gandam": "Yama Gandam",
+    "gulika_kalam": "Gulika Kalam",
+    "dur_muhurat": "Dur Muhurat",
+    "varjyam": "Varjyam",
+    "birthIn": "Your birth time falls within: {{names}}.",
+    "birthNone": "Your birth time does not fall within any of these periods.",
+    "unavailable": "Auspicious and inauspicious periods could not be obtained from the astrology API."
+  },
+  "gunPartner": {
+    "title": "Ashtakoot Gun Milan with a partner",
+    "partner": "Partner",
+    "role": "{{native}} is taken as the {{role}} for the scoring.",
+    "groom": "groom",
+    "bride": "bride",
+    "providerTitle": "Score from the astrology API",
+    "localTitle": "Cross-check with classical tables (simplified)",
+    "koota": "Koota",
+    "max": "Max",
+    "score": "Score",
+    "total": "Total",
+    "verdict": "Overall: {{verdict}}",
+    "excellent": "Excellent match (28 or more)",
+    "good": "Good match (21 to 27.5)",
+    "average": "Average match (18 to 20.5); consider other factors",
+    "low": "Below 18: classical Guna Milan alone does not recommend the match",
+    "nadiDosha": "Nadi Dosha is indicated (Nadi score 0): both share the same Nadi.",
+    "bhakootDosha": "Bhakoot Dosha is indicated (Bhakoot score 0).",
+    "noDosha": "No Nadi or Bhakoot Dosha is indicated.",
+    "consistent": "Both calculations agree on the total score.",
+    "inconsistent": "The simplified cross-check differs from the astrology API on some kootas (total {{local}} against {{provider}}). The API score is the one to rely on.",
+    "providerDown": "The astrology API could not be reached, so only the simplified classical-table score is shown. Treat it as approximate.",
+    "moon": "Moon sign and nakshatra",
+    "note": "Matching is one input in a decision; the whole horoscope, Dasha and personal circumstances matter too.",
+    "localShort": "cross-check"
+  },
+  "toolbar2": {
+    "partnerButton": "Add partner for Gun Milan",
+    "partnerTitle": "Partner's birth details",
+    "partnerName": "Name",
+    "partnerDob": "Date of birth",
+    "partnerTob": "Time of birth",
+    "partnerPob": "Place of birth",
+    "partnerGo": "Add to book",
+    "partnerCancel": "Cancel",
+    "partnerWorking": "Calculating…",
+    "partnerPrivacy": "The partner's details are used for this calculation only and are not saved.",
+    "partnerError": "Gun Milan could not be calculated. Please check the details.",
+    "partnerRemove": "Remove partner"
+  },
+  "yogaNames2": {
+    "parivartanayoga": "Parivartana Yoga",
+    "adhiyoga": "Adhi Yoga",
+    "amalayoga": "Amala Yoga",
+    "lakshmiyoga": "Lakshmi Yoga",
+    "saraswatiyoga": "Saraswati Yoga",
+    "vasumatiyoga": "Vasumati Yoga",
+    "dharmakarmadhipatiyoga": "Dharma-Karmadhipati Yoga",
+    "neechabhangarajayoga": "Neecha Bhanga Raja Yoga",
+    "gurumangalyoga": "Guru-Mangal Yoga",
+    "vesiyoga": "Vesi Yoga",
+    "vosiyoga": "Vosi Yoga",
+    "ubhayachariyoga": "Ubhayachari Yoga",
+    "shubhakartariyoga": "Shubha Kartari Yoga"
+  },
+  "yogaText2": {
+    "parivartanayoga": "Two planets sit in each other's signs. Traditionally the two houses involved are linked and strengthen each other's matters.",
+    "adhiyoga": "Mercury, Venus and Jupiter occupy the 6th, 7th and 8th from the Moon. Traditionally linked with leadership, comfort and a position of authority.",
+    "amalayoga": "A natural benefic is in the 10th house from the Lagna or the Moon. Traditionally linked with a spotless reputation and lasting good name.",
+    "lakshmiyoga": "The 9th lord is strong in a kendra or trikona and the Lagna lord is well placed. Traditionally linked with wealth, fortune and refinement.",
+    "saraswatiyoga": "Jupiter, Venus and Mercury are in good houses with Jupiter strong. Traditionally linked with learning, skill in the arts and eloquence.",
+    "vasumatiyoga": "The three benefics occupy upachaya houses (3rd, 6th, 10th, 11th). Traditionally linked with growing wealth over time.",
+    "dharmakarmadhipatiyoga": "The lords of the 9th (fortune) and 10th (action) are united. Traditionally linked with success through right action and purpose.",
+    "neechabhangarajayoga": "A debilitated planet has its weakness cancelled by a well-placed dispositor or exaltation lord. Traditionally linked with a rise after early struggle.",
+    "gurumangalyoga": "Jupiter and Mars are together or opposite. Traditionally linked with courage guided by wisdom and good judgement in action.",
+    "vesiyoga": "A planet other than the Moon sits in the 2nd from the Sun. Traditionally linked with a balanced, steady nature.",
+    "vosiyoga": "A planet other than the Moon sits in the 12th from the Sun. Traditionally linked with skill, learning and a charitable nature.",
+    "ubhayachariyoga": "Planets sit on both sides of the Sun. Traditionally linked with composure, comfort and a respected position.",
+    "shubhakartariyoga": "Benefics flank the Lagna (2nd and 12th). Traditionally linked with protection of the body and personality."
+  },
+  "parivartanaKinds": {
+    "maha": "Maha Parivartana (favourable)",
+    "khala": "Khala Parivartana (mixed, involves the 3rd)",
+    "dainya": "Dainya Parivartana (involves 6th, 8th or 12th)"
+  },
+  "amalaFrom": {
+    "lagna": "from the Lagna",
+    "moon": "from the Moon"
+  },
+  "doshaNames2": {
+    "paapakartaridosha": "Papa Kartari Dosha",
+    "shakatadosha": "Shakata Yoga (Dosha)",
+    "gandmooldosha": "Gand Mool Dosha",
+    "mangalfrommoondosha": "Mangal Dosha from the Moon",
+    "pitrudosha": "Pitru Dosha",
+    "kaalsarptype": "Kaal Sarp type"
+  },
+  "doshaText2": {
+    "paapakartaridosha": "Malefic planets lie in both the 2nd and 12th from the Lagna. Traditionally associated with pressure on the body and personality that eases with patience.",
+    "shakatadosha": "The Moon is in the 6th, 8th or 12th from Jupiter without kendra support from the Lagna. Traditionally associated with ups and downs in fortune.",
+    "gandmooldosha": "The Moon is in a Gand Mool nakshatra (Ashwini, Ashlesha, Magha, Jyeshtha, Mula or Revati). Traditionally a shanti puja is performed for the native's and family's well-being.",
+    "mangalfrommoondosha": "Mars is in the 1st, 2nd, 4th, 7th, 8th or 12th from the Moon. Considered alongside the Mangal Dosha from the Lagna for marriage compatibility.",
+    "pitrudosha": "Rahu or Ketu is in the 9th house, or the Sun is joined by Rahu, Ketu or Saturn in the 9th. Traditionally associated with ancestral karma and obstacles to fortune; ancestral rites are customary.",
+    "kaalsarptype": "The type of Kaal Sarp is named by the house of Rahu."
+  },
+  "kaalSarpTypes": {
+    "Anant": "Anant",
+    "Kulik": "Kulik",
+    "Vasuki": "Vasuki",
+    "Shankhpal": "Shankhpal",
+    "Padma": "Padma",
+    "Mahapadma": "Mahapadma",
+    "Takshak": "Takshak",
+    "Karkotak": "Karkotak",
+    "Shankhchur": "Shankhchur",
+    "Ghatak": "Ghatak",
+    "Vishdhar": "Vishdhar",
+    "Sheshnag": "Sheshnag"
+  },
+  "remedyDosha2": {
+    "paapakartaridosha": "Chant the Hanuman Chalisa, serve the needy and keep a simple routine; donate on Saturdays.",
+    "shakatadosha": "Worship Lord Shiva and Jupiter's deity on Thursdays and keep the Moon's mantra on Mondays.",
+    "gandmooldosha": "A Gand Mool shanti puja is traditionally performed by a priest, followed by charity and a blessing from elders.",
+    "mangalfrommoondosha": "Worship Lord Hanuman on Tuesdays and chant the Mars mantra; seek an astrologer's guidance for matching.",
+    "pitrudosha": "Perform shraddha and tarpan for ancestors, feed the needy and donate on Amavasya.",
+    "kaalsarptype": "Worship Lord Shiva and chant the Maha Mrityunjaya mantra; Nag Panchami puja is customary."
   }
 }

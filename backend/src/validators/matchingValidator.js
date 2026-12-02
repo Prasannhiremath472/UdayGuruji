@@ -27,4 +27,4 @@ const createMatchValidator = [
 
 const idParamValidator = [param('id').isInt({ min: 1 }).withMessage('Invalid match id')];
 
-module.exports = { createMatchValidator, idParamValidator };
+module.exports = { createMatchValidator, idParamValidator, personValidator };

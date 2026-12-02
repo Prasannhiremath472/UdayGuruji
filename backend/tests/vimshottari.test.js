@@ -62,6 +62,10 @@ describe('currentPeriods / withPratyantars', () => {
     expect(currentPeriods(tree, '1900-01-01')).toBeNull();
     expect(findNodeAt([], '2026-01-01')).toBeNull();
   });
+  it('can include earlier Mahadashas for the full table', () => {
+    const out = withPratyantars(tree, '2043-06-01', 3, { includePast: true });
+    expect(out.every((m) => m.children.every((a) => a.children.length === 9))).toBe(true);
+  });
   it('attaches pratyantars only to the current and next mahadasha', () => {
     const out = withPratyantars(tree, '2026-12-02', 2);
     expect(out[0].children[0].children).toHaveLength(9);

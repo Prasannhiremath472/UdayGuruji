@@ -1,6 +1,7 @@
 const kundaliService = require('../services/kundaliService');
 const pdfService = require('../services/pdfService');
 const kundaliBookService = require('../services/kundaliBookService');
+const kundaliBookMatchService = require('../services/kundaliBookMatchService');
 const brandRepository = require('../repositories/brandRepository');
 const env = require('../config/env');
 const asyncHandler = require('../utils/asyncHandler');
@@ -95,4 +96,13 @@ const getBook = asyncHandler(async (req, res) => {
   return success(res, { message: 'Kundali book retrieved successfully', data: book });
 });
 
-module.exports = { getBook, create, getById, search, remove, downloadPdf, getTransits, getMine, getPublicStats };
+const compareBookPartner = asyncHandler(async (req, res) => {
+  const result = await kundaliBookMatchService.compareWithPartner(
+    req.params.id,
+    { accessToken: req.query.accessToken, isAuthenticated: Boolean(req.user) },
+    req.body.partner
+  );
+  return success(res, { message: 'Gun Milan calculated successfully', data: result });
+});
+
+module.exports = { compareBookPartner, getBook, create, getById, search, remove, downloadPdf, getTransits, getMine, getPublicStats };

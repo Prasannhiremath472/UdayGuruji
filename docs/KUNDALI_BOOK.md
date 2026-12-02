@@ -1,6 +1,6 @@
 # Kundali Book (complete Janam Kundali PDF)
 
-A 50-60 page, A4, printable horoscope book in English, Hindi and Marathi, generated
+A 65-70 page, A4, printable horoscope book in English, Hindi and Marathi, generated
 from a saved kundali. Open it from a report with **Complete Kundali Book**
 (`/report/:id/book`), then use the browser's **Print -> Save as PDF**.
 
@@ -30,8 +30,9 @@ sky from `/planets/extended`), Gun Milan (local tables).
 | Divisional charts | `/d2` `/d3` `/d4` `/d5` `/d6` `/d7` `/d8` `/d10` `/d11` `/d12` `/d16` `/d20` `/d24` `/d27` `/d30` `/d40` `/d45` `/d60` `-chart-info`, and D9 re-fetched with sign data |
 | Shadbala | `/shadbala/summary`, `/shadbala/break-up` |
 | Current dasha cross-check | `/vimsottari/dasa-information` |
-| Panchang extras | `/lunarmonthinfo`, `/rituinfo`, `/samvatinfo`, `/aayanam`, `/hora-timings`, `/choghadiya-timings` |
-| Matching (provider method only) | `/match-making/ashtakoot-score` - `getAshtakootScore()`; the existing local matching is unchanged |
+| Panchang extras | `/lunarmonthinfo`, `/rituinfo`, `/samvatinfo`, `/aayanam`, `/hora-timings`, `/choghadiya-timings`, `/good-bad-times` (Rahu Kalam, Yama Gandam, Gulika Kalam, Abhijit, Amrit Kaal, Brahma Muhurat, Dur Muhurat, Varjyam) |
+| Lagna details | `/planets/extended` Ascendant entry: degree, nakshatra, pada, nakshatra lord |
+| Gun Milan with a partner | `/match-making/ashtakoot-score`, used by the book's optional partner form |
 
 ### Not available (marked "unavailable", never estimated)
 
@@ -40,7 +41,6 @@ sky from `/planets/extended`), Gun Milan (local tables).
 | Bhava Chalit chart | No endpoint in the provider catalogue |
 | `/complete-panchang` | Documented as not available on the Free package (403 `ACCESS_DENIED`); the detailed Panchang is built from the individual endpoints |
 | Yogas / Doshas / Ashtakavarga endpoints | None exist; calculated by the software and labelled as such |
-| Full Pratyantardasha table | Provider only answers for one date (~81 calls per kundali) - see below |
 
 ### Calculation consistency
 
@@ -55,23 +55,28 @@ software from the chart), **software interpretation** (rule-based text), or **mi
 
 | # | Chapter | Source |
 |---|---|---|
-| 1 | Birth information | Input data |
-| 2 | Lagna and Rashi | API positions + software text |
-| 3-4 | Planetary positions, planet-wise | API positions; dignity by software |
-| 5 | Rashi chart D1 (North + South) | API |
-| 6 | Bhava Chalit / house table | Not offered; whole-sign house table by software |
-| 7 | Divisional charts D2-D60 (19 charts, North + South) | API |
-| 8 | Twelve houses | Software, from positions |
-| 9 | Aspects and conjunctions | Software (graha drishti) |
-| 10-11 | Yogas, Doshas | Software rules (16 yogas, 8 doshas checked) |
-| 12 | Shadbala | API |
-| 13 | Vimshottari | Maha/Antar from API; Pratyantar calculated |
-| 14 | Ashtakavarga | Software (classical tables) |
-| 15 | Panchang | API |
-| 16 | Ashtakoot Gun Milan | Native's Moon-based attributes by software; score needs a partner |
-| 17-22 | Marriage, career, finance, education, family, health | Software rules over houses, lords, significators, divisional charts and Shadbala |
-| 23 | Transits | Current sky vs natal Lagna; Sade Sati by rule |
-| 24 | Remedies | Software selection; traditional remedies text |
+| 1 | Kundali at a Glance | Summary of the chapters below |
+| 2 | Birth information | Input data |
+| 3 | Lagna and Rashi (with Lagna degree, nakshatra, character of Lagna and Moon sign) | API positions + software text |
+| 4 | Janma Nakshatra profile (lord, deity, symbol, Gana, Yoni, Nadi, Lagna nakshatra) | API + fixed reference text |
+| 5-6 | Planetary positions (dignity, combust, Vargottama), planet-wise analysis | API positions; the rest by software |
+| 7 | Functional nature of planets (Yogakaraka, benefics, malefics, marakas), combustion, Vargottama | Software (Parashari rules) |
+| 8 | Jaimini karakas and Karakamsa | Software, from degrees and D9 |
+| 9 | Rashi chart D1 (North + South) | API |
+| 10 | Bhava Chalit / house table | Not offered by the API; whole-sign house table by software |
+| 11 | Divisional charts D2-D60 (19 charts, North + South) | API |
+| 12 | Twelve houses | Software, from positions |
+| 13 | Aspects and conjunctions | Software (graha drishti) |
+| 14-15 | Yogas (29 rules), Doshas (14 rules) | Software rules |
+| 16 | Shadbala | API |
+| 17 | Vimshottari: Maha, Antar (with relation to the Maha lord), complete Pratyantar table | Maha/Antar from API; Pratyantar calculated |
+| 18 | Dasha Phala: effects of each Mahadasha | Software, from lordship, placement, dignity, strength |
+| 19 | Ashtakavarga | Software (classical tables, checked against the fixed totals 48/49/39/54/56/52/39 = 337) |
+| 20 | Panchang, with auspicious/inauspicious periods and the periods the birth time falls in | API |
+| 21 | Ashtakoot Gun Milan: native's attributes; with a partner, the full 36-point score | API score + local cross-check |
+| 22-27 | Marriage, career, finance, education, family, health | Software rules over houses, lords, significators, divisional charts and Shadbala |
+| 28 | Transits | Current sky vs natal Lagna; Sade Sati by rule |
+| 29 | Remedies | Software selection; traditional remedies text |
 
 Pratyantardasha is the fixed proportional split of each Antardasha (sub-period = antardasha
 length x lord's years / 120). It is cross-checked against the provider's own answer for today
@@ -115,16 +120,29 @@ cd backend  && npm run book:sample      # renders en/hi/mr PDFs, fails on any pa
 generic birth (1 Jan 1990, 10:00, New Delhi). Regenerate the data with
 `npm run book:fixture` (uses ~40 provider calls).
 
-## 5. Known limits
+## 5. Gun Milan with a partner
+
+The book's toolbar has **Add partner for Gun Milan** (name, date, time and place of birth). The
+partner's details are sent to `POST /kundalis/:id/book/gun-milan`, used for that one calculation
+and **not stored**. The page shows the API's 36-point score as the authority, and the classical
+tables the site's Matching feature uses as a cross-check.
+
+**Finding in the existing Matching feature:** on the live sample the two calculators disagree
+(API 25, local 27). Tara, Gana, Bhakoot and Nadi agree; Varna, Vashya, Yoni and Graha Maitri differ.
+The local code has a reversed Varna comparison, uses nakshatra lords instead of Moon-sign lords
+for Graha Maitri, and uses simplified Vashya/Yoni scoring. The book therefore relies on the API
+score. Fixing `gunaMilanService.js` (or switching Matching to the API score) is a separate task.
+
+## 6. Known limits
 
 * Bhava Chalit is unavailable (provider), and Complete Panchang needs a paid plan.
-* Life-area readings are classical rule summaries, not predictions; remedies are customary
-  practices. Both are stated in the book.
-* Rahu/Ketu aspects: only the 7th is applied (schools differ).
-* Ashtakavarga and Gun Milan tables were not cross-checked against a second calculator
-  (noted in their source files).
-* A bug was found and fixed while building this: the Gana table in
-  `constants/gunaMilanTables.js` had 8 nakshatras in the wrong group (Bharani, Mrigashira, Ardra,
-  Purva Phalguni, Hasta, Swati, Dhanishta, Purva Bhadrapada). It now follows the classical list;
-  this changes the Gana koota in the existing Kundali Matching feature for people born under
-  those nakshatras.
+* Life-area and Dasha Phala readings are classical rule summaries, not predictions; remedies
+  are customary practices. Both are stated in the book. No AI-written text is used (the Gemini
+  key is not set), so every sentence comes from fixed, reviewed text.
+* Rahu/Ketu aspects: only the 7th is applied (schools differ). Planet friendships follow BPHS.
+* Yoga and dosha definitions differ between schools; the rules used are listed in
+  `bookAdvancedService.js` and each is stated mechanically in the book.
+* Two existing-code bugs were found and fixed on the way: the Gana table in
+  `constants/gunaMilanTables.js` had 8 nakshatras in the wrong group (changes the Gana koota in
+  Matching for those nakshatras), and Matching could not read the provider's nakshatra spellings
+  (e.g. "Poorvaashaada"); both Gun Milan and the book now normalise them.

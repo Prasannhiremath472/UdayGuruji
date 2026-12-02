@@ -8,6 +8,8 @@ const shadbalaSummary = require('../fixtures/shadbala-summary.json');
 const shadbalaBreakup = require('../fixtures/shadbala-breakup.json');
 const dasaInfo = require('../fixtures/dasa-information.json');
 const horaFixture = require('../fixtures/hora-timings.json');
+const extendedFixture = require('../fixtures/planets_extended.json');
+const goodBadFixture = require('../fixtures/good-bad-times.json');
 
 const provider = require('../../src/providers/astrology/kundaliBookProvider');
 
@@ -27,6 +29,8 @@ function routeMock(overrides = {}) {
       case '/shadbala/summary': return Promise.resolve({ data: shadbalaSummary });
       case '/shadbala/break-up': return Promise.resolve({ data: shadbalaBreakup });
       case '/vimsottari/dasa-information': return Promise.resolve({ data: dasaInfo });
+      case '/planets/extended': return Promise.resolve({ data: extendedFixture });
+      case '/good-bad-times': return Promise.resolve({ data: goodBadFixture });
       case '/hora-timings': return Promise.resolve({ data: horaFixture });
       case '/choghadiya-timings': return Promise.resolve({ data: { output: JSON.stringify({ 1: { name: 'Amrit', starts_at: '1990-01-01 07:13:44', ends_at: '1990-01-01 08:31:22' }, 2: { name: 'Shubh', starts_at: '1990-01-01 09:49:00', ends_at: '1990-01-01 11:06:38' } }) } });
       case '/lunarmonthinfo': return Promise.resolve({ data: { output: JSON.stringify({ lunar_month_name: 'Pushyam' }) } });
@@ -63,6 +67,12 @@ describe('fetchBookData', () => {
     });
     expect(book.panchang.status).toBe('available');
     expect(book.panchang.data.horaAtBirth).toMatchObject({ lord: 'Jupiter' }); // 10:00 falls in 09:13-10:13? see fixture
+    expect(book.ascendant).toMatchObject({
+      status: 'available',
+      data: { sign: 11, signName: 'Aquarius', nakshatra: 'Dhanishta', pada: 3, nakshatraLord: 'Mars' },
+    });
+    expect(book.ascendant.data.degree).toBeCloseTo(2.13, 2);
+    expect(Object.keys(book.panchang.data.timesOfDay)).toEqual(expect.arrayContaining(['rahu_kalam', 'yama_gandam', 'gulika_kalam', 'abhijit', 'varjyam']));
     expect(book.bhavaChalit).toMatchObject({ status: 'unavailable' });
     expect(book.meta).toMatchObject({ ayanamsha: 'lahiri', observationPoint: 'topocentric' });
   });
@@ -100,6 +110,18 @@ describe('fetchBookData', () => {
     expect(book.shadbala).toMatchObject({ status: 'unavailable', data: null });
     expect(book.shadbala.reason).toMatch(/403/);
     expect(book.charts.status).toBe('available'); // other sections unaffected
+  });
+
+  it('marks the Ascendant unavailable, and drops inauspicious times, without failing the rest', async () => {
+    routeMock({
+      '/planets/extended': () => Promise.resolve({ data: { output: {} } }),
+      '/good-bad-times': () => Promise.reject(httpError(500)),
+    });
+    const book = await provider.fetchBookData(birth);
+    expect(book.ascendant).toMatchObject({ status: 'unavailable', data: null });
+    expect(book.panchang.data.timesOfDay).toBeNull();
+    expect(book.panchang.status).not.toBe('unavailable');
+    expect(book.charts.status).toBe('available');
   });
 
   it('marks all charts unavailable when none can be fetched', async () => {

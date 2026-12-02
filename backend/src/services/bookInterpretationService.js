@@ -5,6 +5,7 @@ const {
 const {
   NAKSHATRAS, NAKSHATRA_GANA, NAKSHATRA_YONI, SIGN_VARNA, SIGN_VASHYA,
 } = require('../constants/gunaMilanTables');
+const { canonicalNakshatra } = require('../utils/nakshatra');
 
 /**
  * Rule-based (software-generated) Jyotish analysis for the Kundali book.
@@ -205,7 +206,7 @@ function extendedYogasAndDoshas(planets, lagnaSign) {
 
 /** Native's Moon-based Koota attributes (the inputs to Ashtakoot matching). */
 function nativeKootaAttributes(rashi, nakshatra) {
-  const ni = NAKSHATRAS.indexOf(nakshatra);
+  const ni = NAKSHATRAS.indexOf(canonicalNakshatra(nakshatra));
   const si = signIdx(rashi);
   if (ni < 0 || si < 0) return null;
   return {

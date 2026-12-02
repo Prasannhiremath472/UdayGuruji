@@ -21,7 +21,7 @@ function useFitScale() {
   return scale;
 }
 
-export default function KundaliBook({ kundali, book, onPageCount }) {
+export default function KundaliBook({ kundali, book, match, onPageCount }) {
   const { t, i18n } = useTranslation();
   const { brand } = useBrand();
   const lang = i18n.language;
@@ -29,8 +29,8 @@ export default function KundaliBook({ kundali, book, onPageCount }) {
   const T = (key, opts) => t(`kbook.${key}`, opts);
 
   const chapters = useMemo(
-    () => buildChapters({ kundali, book, t, lang }),
-    [kundali, book, t, lang]
+    () => buildChapters({ kundali, book, t, lang, match }),
+    [kundali, book, t, lang, match]
   );
   const { toc, totalPages } = planBook(
     FRONT_PAGES,

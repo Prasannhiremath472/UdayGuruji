@@ -45,7 +45,7 @@ async function main() {
   const chrome = CHROME_CANDIDATES.find((p) => fs.existsSync(p));
   if (!chrome) throw new Error('No Chrome/Edge found; set CHROME_PATH');
   if (!fs.existsSync(path.join(DIST, 'index.html'))) throw new Error('frontend/dist missing; run npm run build in frontend/');
-  const { kundali, book } = JSON.parse(fs.readFileSync(FIXTURE, 'utf8'));
+  const { kundali, book, partnerMatch } = JSON.parse(fs.readFileSync(FIXTURE, 'utf8'));
   fs.mkdirSync(OUT, { recursive: true });
 
   const server = serveDist();
@@ -61,7 +61,10 @@ async function main() {
       page.on('request', (req) => {
         const url = req.url();
         if (url.startsWith(`http://localhost:${PORT}`)) return req.continue();
-        const json = (data) => req.respond({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ success: true, data }) });
+        const cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
+        if (req.method() === 'OPTIONS') return req.respond({ status: 204, headers: cors });
+        const json = (data) => req.respond({ status: 200, contentType: 'application/json', headers: cors, body: JSON.stringify({ success: true, data }) });
+        if (/\/kundalis\/1\/book\/gun-milan/.test(url)) return json(partnerMatch);
         if (/\/kundalis\/1\/book/.test(url)) return json(book);
         if (/\/kundalis\/1(\?|$)/.test(url)) return json(kundali);
         if (/\/brand/.test(url)) return json({ site_name: 'UdayGuruji Kundali', logo_url: null, footer_text: null });
@@ -72,6 +75,26 @@ async function main() {
       await page.goto(`http://localhost:${PORT}/report/1/book`, { waitUntil: 'networkidle0', timeout: 120000 });
       await page.waitForSelector('.bk-page', { timeout: 120000 });
       await page.evaluateHandle('document.fonts.ready');
+
+      // Add a partner through the toolbar form, as a user would, so the sample and the
+      // layout check include the Gun Milan partner page.
+      if (partnerMatch) {
+        const before = await page.$$eval('.bk-page', (els) => els.length);
+        await page.click('.bk-partner-open');
+        await page.waitForSelector('form.bk-partner');
+        const fill = (name, value) => page.$eval(`input[name="${name}"]`, (el, v) => {
+          const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+          setter.call(el, v);
+          el.dispatchEvent(new Event('input', { bubbles: true }));
+        }, value);
+        await fill('partnerName', 'Sample Partner');
+        await fill('partnerDob', '1992-06-15');
+        await fill('partnerTob', '08:30');
+        await fill('partnerPob', 'Mumbai, India');
+        await page.click('.bk-partner-go');
+        await page.waitForFunction(() => !document.querySelector('form.bk-partner'), { timeout: 60000 });
+        await page.waitForFunction((n) => document.querySelectorAll('.bk-page').length > n, { timeout: 30000 }, before);
+      }
       // The toolbar's language switch should drive the same layout.
       const report = await page.evaluate(() => {
         const sheets = [...document.querySelectorAll('.bk-page')];
