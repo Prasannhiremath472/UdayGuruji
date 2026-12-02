@@ -3,6 +3,12 @@ const { calculateGunaMilan } = require('./gunaMilanService');
 const matchRepository = require('../repositories/matchRepository');
 const { ApiError } = require('../utils/apiResponse');
 
+/** Moon sign, nakshatra and degree within the sign, as Gun Milan needs them. */
+function moonOf(result) {
+  const moon = (result.planets || []).find((p) => p.planet === 'Moon');
+  return { moonSign: result.rashi, nakshatra: result.nakshatra, moonDegree: moon ? moon.degree : undefined };
+}
+
 async function generateMatch({ groom, bride }, createdBy = null, customerId = null) {
   const [groomAstrology, brideAstrology] = await Promise.all([
     kundaliService.computeAstrologyResult(groom),
@@ -10,8 +16,8 @@ async function generateMatch({ groom, bride }, createdBy = null, customerId = nu
   ]);
 
   const gunaMilan = calculateGunaMilan(
-    { moonSign: groomAstrology.result.rashi, nakshatra: groomAstrology.result.nakshatra },
-    { moonSign: brideAstrology.result.rashi, nakshatra: brideAstrology.result.nakshatra }
+    moonOf(groomAstrology.result),
+    moonOf(brideAstrology.result)
   );
 
   const { id, accessToken } = await matchRepository.create({

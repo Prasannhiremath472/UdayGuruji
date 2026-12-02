@@ -10694,7 +10694,8 @@
   "nativeRole": "groom",
   "native": {
    "moonSign": "Aquarius",
-   "nakshatra": "Dhanishta"
+   "nakshatra": "Dhanishta",
+   "moonDegree": 5.971003011203152
   },
   "partner": {
    "fullName": "Sample Partner",
@@ -10702,21 +10703,22 @@
    "timeOfBirth": "08:30",
    "placeOfBirth": "Mumbai, India",
    "moonSign": "Scorpio",
-   "nakshatra": "Jyeshtha"
+   "nakshatra": "Jyeshtha",
+   "moonDegree": 28.880103386840887
   },
   "local": {
-   "totalScore": 27,
+   "totalScore": 25,
    "maxScore": 36,
    "verdict": "Good match",
    "kootas": [
     {
      "name": "Varna",
-     "score": 1,
+     "score": 0,
      "maxScore": 1
     },
     {
      "name": "Vashya",
-     "score": 0.5,
+     "score": 1,
      "maxScore": 2
     },
     {
@@ -10726,12 +10728,12 @@
     },
     {
      "name": "Yoni",
-     "score": 2,
+     "score": 1,
      "maxScore": 4
     },
     {
      "name": "Graha Maitri",
-     "score": 1,
+     "score": 0.5,
      "maxScore": 5
     },
     {
@@ -10791,6 +10793,6 @@
     }
    }
   },
-  "consistent": false
+  "consistent": true
  }
 }

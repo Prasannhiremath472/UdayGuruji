@@ -3,6 +3,7 @@ const {
 } = require('../constants/bookConstants');
 const { dignityOf, toneOfPlacement } = require('./bookInterpretationService');
 const { canonicalNakshatra } = require('../utils/nakshatra');
+const { naturalRelation } = require('../constants/planetaryFriendship');
 
 /**
  * Advanced, rule-based Jyotish facts for the Kundali book: combustion,
@@ -17,43 +18,6 @@ const houseFrom = (fromHouse, toHouse) => ((toHouse - fromHouse + 12) % 12) + 1;
 const NODES = ['Rahu', 'Ketu'];
 const BENEFICS = ['Jupiter', 'Venus', 'Mercury'];
 const TRIKONA = [1, 5, 9];
-
-// Natural (naisargika) friendship per Brihat Parashara Hora Shastra.
-const FRIENDS = {
-  Sun: ['Moon', 'Mars', 'Jupiter'],
-  Moon: ['Sun', 'Mercury'],
-  Mars: ['Sun', 'Moon', 'Jupiter'],
-  Mercury: ['Sun', 'Venus'],
-  Jupiter: ['Sun', 'Moon', 'Mars'],
-  Venus: ['Mercury', 'Saturn'],
-  Saturn: ['Mercury', 'Venus'],
-  Rahu: ['Mercury', 'Venus', 'Saturn'],
-  Ketu: ['Mercury', 'Venus', 'Saturn'],
-};
-const ENEMIES = {
-  Sun: ['Venus', 'Saturn'],
-  Moon: [],
-  Mars: ['Mercury'],
-  Mercury: ['Moon'],
-  Jupiter: ['Mercury', 'Venus'],
-  Venus: ['Sun', 'Moon'],
-  Saturn: ['Sun', 'Moon', 'Mars'],
-  Rahu: ['Sun', 'Moon', 'Mars'],
-  Ketu: ['Sun', 'Moon', 'Mars'],
-};
-
-/** Natural relation of `a` towards `b`: self | friend | enemy | neutral. */
-function naturalRelation(a, b) {
-  if (a === b) return 'self';
-  if (FRIENDS[a]?.includes(b)) return 'friend';
-  if (ENEMIES[a]?.includes(b)) return 'enemy';
-  // Nodes are not in every planet's list; mirror the node's own view.
-  if (NODES.includes(b) && !NODES.includes(a)) {
-    if (FRIENDS[b].includes(a)) return 'friend';
-    if (ENEMIES[b].includes(a)) return 'enemy';
-  }
-  return 'neutral';
-}
 
 const longitude = (p) => signIdx(p.sign) * 30 + Number(p.degree);
 

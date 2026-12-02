@@ -1,7 +1,9 @@
 const {
-  ZODIAC_SIGNS, NAKSHATRAS, NAKSHATRA_GANA, NAKSHATRA_LORDS, SIGN_VARNA, SIGN_VASHYA,
-  NAKSHATRA_YONI, PLANET_FRIENDSHIP, YONI_ENEMIES, YONI_FRIENDS,
+  ZODIAC_SIGNS, NAKSHATRAS, NAKSHATRA_GANA, SIGN_VARNA, SIGN_VASHYA, VASHYA_SCORES,
+  NAKSHATRA_YONI, YONI_ORDER, YONI_MATRIX, GANA_SCORES,
 } = require('../constants/gunaMilanTables');
+const { SIGN_LORDS, nadiForNakshatraIndex } = require('../constants/bookConstants');
+const { naturalRelation } = require('../constants/planetaryFriendship');
 const { canonicalNakshatra } = require('../utils/nakshatra');
 
 function nakIndex(name) {
@@ -10,32 +12,44 @@ function nakIndex(name) {
 }
 
 /**
- * Varna Koota (max 1): spiritual/work compatibility by Moon sign's Varna
- * class. Full point if bride's varna <= groom's varna in the hierarchy
- * (Brahmin > Kshatriya > Vaishya > Shudra), else 0.
+ * Varna Koota (max 1): 1 point when the groom's Varna is equal to or higher
+ * than the bride's (Brahmin > Kshatriya > Vaishya > Shudra), else 0.
+ * SIGN_VARNA numbers Brahmin = 1 ... Shudra = 4, so lower is higher.
  */
 function varnaKoota(groomSignIdx, brideSignIdx) {
-  const groomVarna = SIGN_VARNA[groomSignIdx];
-  const brideVarna = SIGN_VARNA[brideSignIdx];
-  const score = brideVarna <= groomVarna ? 1 : 0;
+  const score = SIGN_VARNA[groomSignIdx] <= SIGN_VARNA[brideSignIdx] ? 1 : 0;
   return { name: 'Varna', maxScore: 1, score, description: 'Spiritual and work compatibility.' };
 }
 
 /**
- * Vashya Koota (max 2): mutual control/attraction by sign group.
- * Simplified standard scoring: same group = 2, otherwise a partial score
- * based on known compatible group pairs, else 0.
+ * Vashya group of a Moon placement. Most signs have one group, but two are
+ * split by the Moon's degree: Sagittarius is Manav below 15 degrees and
+ * Chatushpada above; Capricorn is Chatushpada below 15 and Jalachar above.
+ * When the degree is unknown the nakshatra is used (Sagittarius: Mula is in the
+ * first half, Purva/Uttara Ashadha mostly in the second; Capricorn: Uttara
+ * Ashadha is in the first half, Shravana mostly in the second, Dhanishta in the
+ * second) - exact only when the degree is supplied.
  */
-function vashyaKoota(groomSignIdx, brideSignIdx) {
-  const groomGroup = SIGN_VASHYA[groomSignIdx];
-  const brideGroup = SIGN_VASHYA[brideSignIdx];
-  let score = 0;
-  if (groomGroup === brideGroup) score = 2;
-  else if (
-    (groomGroup === 'manav' && brideGroup === 'chatushpada') ||
-    (brideGroup === 'manav' && groomGroup === 'chatushpada')
-  ) score = 1;
-  else score = 0.5;
+function vashyaGroup(signIdx, degree, nakshatraIdx) {
+  const sign = ZODIAC_SIGNS[signIdx];
+  const hasDegree = Number.isFinite(degree);
+  if (sign === 'Sagittarius') {
+    if (hasDegree) return degree < 15 ? 'manav' : 'chatushpada';
+    return NAKSHATRAS[nakshatraIdx] === 'Mula' ? 'manav' : 'chatushpada';
+  }
+  if (sign === 'Capricorn') {
+    if (hasDegree) return degree < 15 ? 'chatushpada' : 'jalachar';
+    return NAKSHATRAS[nakshatraIdx] === 'Uttara Ashadha' ? 'chatushpada' : 'jalachar';
+  }
+  return SIGN_VASHYA[signIdx];
+}
+
+/**
+ * Vashya Koota (max 2): mutual attraction by the Vashya group of each Moon
+ * sign (chatushpada, manav, jalachar, vanachar, keet), from the 5x5 table.
+ */
+function vashyaKoota(groomSignIdx, brideSignIdx, groomDegree, brideDegree, groomNakIdx, brideNakIdx) {
+  const score = VASHYA_SCORES[vashyaGroup(groomSignIdx, groomDegree, groomNakIdx)][vashyaGroup(brideSignIdx, brideDegree, brideNakIdx)];
   return { name: 'Vashya', maxScore: 2, score, description: 'Mutual control and attraction in the relationship.' };
 }
 
@@ -50,7 +64,9 @@ function taraKoota(groomNakIdx, brideNakIdx) {
   const groomToBride = taraFrom(countForward(groomNakIdx, brideNakIdx));
   const brideToGroom = taraFrom(countForward(brideNakIdx, groomNakIdx));
 
-  const unfavorableTaras = new Set([3, 5, 7]);
+  // Vipat (3), Pratyak (5) and Vadha (7) are unfavourable; so is Janma (1), which only
+  // arises as (1, 1), i.e. the same nakshatra or one exactly nine apart.
+  const unfavorableTaras = new Set([1, 3, 5, 7]);
   const bothFavorable = !unfavorableTaras.has(groomToBride) && !unfavorableTaras.has(brideToGroom);
   const oneFavorable = !unfavorableTaras.has(groomToBride) || !unfavorableTaras.has(brideToGroom);
 
@@ -59,63 +75,39 @@ function taraKoota(groomNakIdx, brideNakIdx) {
 }
 
 /**
- * Yoni Koota (max 4): animal-symbol compatibility per Nakshatra.
+ * Yoni Koota (max 4): animal-symbol compatibility, from the 14x14 table.
  */
 function yoniKoota(groomNakIdx, brideNakIdx) {
-  const groomYoni = NAKSHATRA_YONI[groomNakIdx];
-  const brideYoni = NAKSHATRA_YONI[brideNakIdx];
-
-  const isPair = (list, a, b) => list.some(([x, y]) => (x === a && y === b) || (x === b && y === a));
-
-  let score = 2; // neutral default
-  if (groomYoni === brideYoni) score = 4;
-  else if (isPair(YONI_FRIENDS, groomYoni, brideYoni)) score = 3;
-  else if (isPair(YONI_ENEMIES, groomYoni, brideYoni)) score = 0;
-
+  const score = YONI_MATRIX[YONI_ORDER.indexOf(NAKSHATRA_YONI[groomNakIdx])][YONI_ORDER.indexOf(NAKSHATRA_YONI[brideNakIdx])];
   return { name: 'Yoni', maxScore: 4, score, description: 'Sexual and physical compatibility.' };
 }
 
 /**
- * Graha Maitri Koota (max 5): friendship between the two Moon-sign lords.
+ * Graha Maitri Koota (max 5): mutual natural friendship of the two Moon-sign
+ * lords. Same lord or two friends 5; friend + neutral 4; two neutrals 3;
+ * friend + enemy 1; neutral + enemy 0.5; two enemies 0.
  */
-function grahaMaitriKoota(groomNakIdx, brideNakIdx) {
-  const groomLord = NAKSHATRA_LORDS[groomNakIdx];
-  const brideLord = NAKSHATRA_LORDS[brideNakIdx];
+function grahaMaitriKoota(groomSignIdx, brideSignIdx) {
+  const groomLord = SIGN_LORDS[groomSignIdx];
+  const brideLord = SIGN_LORDS[brideSignIdx];
+  const toBride = naturalRelation(groomLord, brideLord);
+  const toGroom = naturalRelation(brideLord, groomLord);
+  const rank = [toBride, toGroom].sort().join('+');
 
-  const relation = (a, b) => {
-    if (!PLANET_FRIENDSHIP[a] || !PLANET_FRIENDSHIP[a][b]) return 'neutral';
-    return PLANET_FRIENDSHIP[a][b];
+  const scores = {
+    'self+self': 5, 'friend+friend': 5, 'friend+neutral': 4, 'neutral+neutral': 3,
+    'enemy+friend': 1, 'enemy+neutral': 0.5, 'enemy+enemy': 0,
   };
-
-  const groomToBride = relation(groomLord, brideLord);
-  const brideToGroom = relation(brideLord, groomLord);
-
-  let score;
-  if (groomLord === brideLord) score = 5;
-  else if (groomToBride === 'friend' && brideToGroom === 'friend') score = 5;
-  else if (groomToBride === 'enemy' && brideToGroom === 'enemy') score = 0;
-  else if (groomToBride === 'friend' || brideToGroom === 'friend') score = 4;
-  else if (groomToBride === 'enemy' || brideToGroom === 'enemy') score = 1;
-  else score = 3; // both neutral
-
+  const score = groomLord === brideLord ? 5 : scores[rank];
   return { name: 'Graha Maitri', maxScore: 5, score, description: 'Mental compatibility and intellectual rapport.' };
 }
 
 /**
- * Gana Koota (max 6): temperament group (Deva/Manushya/Rakshasa).
+ * Gana Koota (max 6): temperament group (Deva/Manushya/Rakshasa), scored by
+ * [groom gana][bride gana].
  */
 function ganaKoota(groomNakIdx, brideNakIdx) {
-  const groomGana = NAKSHATRA_GANA[groomNakIdx];
-  const brideGana = NAKSHATRA_GANA[brideNakIdx];
-
-  let score;
-  if (groomGana === brideGana) score = 6;
-  else if ((groomGana === 1 && brideGana === 2) || (groomGana === 2 && brideGana === 1)) score = 6;
-  else if ((groomGana === 2 && brideGana === 3) || (groomGana === 3 && brideGana === 2)) score = 1;
-  else if (groomGana === 1 && brideGana === 3) score = 0;
-  else if (groomGana === 3 && brideGana === 1) score = 3;
-  else score = 3;
-
+  const score = GANA_SCORES[NAKSHATRA_GANA[groomNakIdx]][NAKSHATRA_GANA[brideNakIdx]];
   return { name: 'Gana', maxScore: 6, score, description: 'Temperament and behavioral compatibility.' };
 }
 
@@ -132,20 +124,21 @@ function bhakootKoota(groomSignIdx, brideSignIdx) {
 }
 
 /**
- * Nadi Koota (max 8): the single most heavily weighted koota. Each
- * Nakshatra belongs to one of 3 Nadi groups (Aadi/Madhya/Antya, indices
- * 0/1/2 repeating every 3 nakshatras); same Nadi is classically
- * inauspicious (Nadi Dosha) for progeny/health compatibility.
+ * Nadi Koota (max 8): each nakshatra belongs to one of three Nadis (Adi, Madhya,
+ * Antya) in the zig-zag pattern Adi, Madhya, Antya, Antya, Madhya, Adi, ...
+ * Two people with the same Nadi get 0 (Nadi Dosha), otherwise 8.
  */
 function nadiKoota(groomNakIdx, brideNakIdx) {
-  const nadiGroup = (idx) => idx % 3;
-  const score = nadiGroup(groomNakIdx) === nadiGroup(brideNakIdx) ? 0 : 8;
+  const score = nadiForNakshatraIndex(groomNakIdx) === nadiForNakshatraIndex(brideNakIdx) ? 0 : 8;
   return { name: 'Nadi', maxScore: 8, score, description: 'Health and genetic compatibility for progeny.' };
 }
 
 /**
  * Computes the full classical Ashtakoot (36-point) Guna Milan between two
- * people's Moon sign + Nakshatra. Both inputs: { moonSign, nakshatra }.
+ * people's Moon sign + Nakshatra. Both inputs: { moonSign, nakshatra, moonDegree? }.
+ * moonDegree (0-30, the Moon's degree within its sign) makes Vashya exact for
+ * Sagittarius and Capricorn Moons. Scores reproduce the astrology API's
+ * Ashtakoot endpoint (tests/ashtakootParity.test.js).
  */
 function calculateGunaMilan(groom, bride) {
   const groomSignIdx = ZODIAC_SIGNS.indexOf(groom.moonSign);
@@ -155,10 +148,10 @@ function calculateGunaMilan(groom, bride) {
 
   const kootas = [
     varnaKoota(groomSignIdx, brideSignIdx),
-    vashyaKoota(groomSignIdx, brideSignIdx),
+    vashyaKoota(groomSignIdx, brideSignIdx, groom.moonDegree, bride.moonDegree, groomNakIdx, brideNakIdx),
     taraKoota(groomNakIdx, brideNakIdx),
     yoniKoota(groomNakIdx, brideNakIdx),
-    grahaMaitriKoota(groomNakIdx, brideNakIdx),
+    grahaMaitriKoota(groomSignIdx, brideSignIdx),
     ganaKoota(groomNakIdx, brideNakIdx),
     bhakootKoota(groomSignIdx, brideSignIdx),
     nadiKoota(groomNakIdx, brideNakIdx),
@@ -179,4 +172,4 @@ function calculateGunaMilan(groom, bride) {
   return { kootas, totalScore, maxScore, verdict, hasNadiDosha, hasBhakootDosha };
 }
 
-module.exports = { calculateGunaMilan };
+module.exports = { calculateGunaMilan, vashyaGroup };

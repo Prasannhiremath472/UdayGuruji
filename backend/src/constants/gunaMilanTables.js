@@ -46,8 +46,20 @@ const SIGN_VARNA = [2, 3, 4, 1, 2, 3, 4, 1, 2, 3, 4, 1];
 // Vashya group by sign index: chatushpada(quadruped)/manav(human)/jalachar(water)/vanachar(wild)/keet(insect).
 const SIGN_VASHYA = [
   'chatushpada', 'chatushpada', 'manav', 'jalachar', 'vanachar', 'manav',
-  'manav', 'keet', 'chatushpada-half', 'chatushpada-half', 'manav', 'jalachar',
+  'manav', 'keet', 'chatushpada', 'jalachar', 'manav', 'jalachar',
 ];
+
+// Vashya score by [groom group][bride group]. Verified cell by cell against the
+// astrology API's Ashtakoot endpoint (see tests/ashtakootParity.test.js).
+// Sagittarius and Capricorn belong to two groups depending on the Moon's degree;
+// see vashyaGroup() in gunaMilanService.js.
+const VASHYA_SCORES = {
+  chatushpada: { chatushpada: 2, manav: 1, jalachar: 1, vanachar: 0, keet: 1 },
+  manav: { chatushpada: 1, manav: 2, jalachar: 0.5, vanachar: 0, keet: 1 },
+  jalachar: { chatushpada: 1, manav: 0.5, jalachar: 2, vanachar: 1, keet: 1 },
+  vanachar: { chatushpada: 0, manav: 0, jalachar: 1, vanachar: 2, keet: 0 },
+  keet: { chatushpada: 1, manav: 1, jalachar: 1, vanachar: 0, keet: 2 },
+};
 
 // Yoni (animal symbol) by nakshatra index, used for the Yoni koota compatibility table.
 const NAKSHATRA_YONI = [
@@ -57,35 +69,34 @@ const NAKSHATRA_YONI = [
   'Cow', 'Elephant',
 ];
 
-// Friendship grid between planets: 'friend' | 'neutral' | 'enemy'.
-const PLANET_FRIENDSHIP = {
-  Sun: { Sun: 'friend', Moon: 'friend', Mars: 'friend', Mercury: 'neutral', Jupiter: 'friend', Venus: 'enemy', Saturn: 'enemy' },
-  Moon: { Sun: 'friend', Moon: 'friend', Mars: 'neutral', Mercury: 'friend', Jupiter: 'neutral', Venus: 'neutral', Saturn: 'neutral' },
-  Mars: { Sun: 'friend', Moon: 'friend', Mars: 'friend', Mercury: 'enemy', Jupiter: 'friend', Venus: 'neutral', Saturn: 'neutral' },
-  Mercury: { Sun: 'friend', Moon: 'enemy', Mars: 'neutral', Mercury: 'friend', Jupiter: 'neutral', Venus: 'friend', Saturn: 'neutral' },
-  Jupiter: { Sun: 'friend', Moon: 'friend', Mars: 'friend', Mercury: 'enemy', Jupiter: 'friend', Venus: 'enemy', Saturn: 'neutral' },
-  Venus: { Sun: 'enemy', Moon: 'neutral', Mars: 'neutral', Mercury: 'friend', Jupiter: 'neutral', Venus: 'friend', Saturn: 'friend' },
-  Saturn: { Sun: 'enemy', Moon: 'enemy', Mars: 'neutral', Mercury: 'friend', Jupiter: 'neutral', Venus: 'friend', Saturn: 'friend' },
-};
-
-const YONI_COMPATIBILITY = {
-  same: 4,
-  friendGroup: 3,
-  neutralGroup: 2,
-  enemyGroup: 0,
-};
-
-const YONI_ENEMIES = [
-  ['Cat', 'Rat'], ['Dog', 'Deer'], ['Horse', 'Buffalo'], ['Lion', 'Elephant'],
-  ['Serpent', 'Mongoose'], ['Cow', 'Tiger'], ['Sheep', 'Monkey'],
+// Yoni compatibility (0-4) by [yoni][yoni]; symmetric. Every one of the 105 distinct
+// pairs was checked against the astrology API's Ashtakoot endpoint (no conflicts).
+const YONI_ORDER = ['Horse', 'Elephant', 'Sheep', 'Serpent', 'Dog', 'Cat', 'Rat', 'Cow', 'Buffalo', 'Tiger', 'Deer', 'Monkey', 'Mongoose', 'Lion'];
+const YONI_MATRIX = [
+  [4, 2, 2, 3, 2, 2, 2, 1, 0, 1, 2, 3, 2, 1],
+  [2, 4, 3, 3, 2, 2, 2, 2, 3, 1, 2, 3, 2, 0],
+  [2, 3, 4, 2, 1, 2, 1, 3, 3, 1, 2, 0, 3, 1],
+  [3, 3, 2, 4, 2, 1, 1, 1, 1, 2, 2, 2, 0, 2],
+  [2, 2, 1, 2, 4, 2, 1, 2, 2, 1, 0, 2, 1, 1],
+  [2, 2, 2, 1, 2, 4, 0, 2, 2, 1, 3, 3, 2, 1],
+  [2, 2, 1, 1, 1, 0, 4, 2, 2, 2, 2, 2, 1, 2],
+  [1, 2, 3, 1, 2, 2, 2, 4, 3, 0, 3, 2, 2, 1],
+  [0, 3, 3, 1, 2, 2, 2, 3, 4, 1, 2, 2, 2, 1],
+  [1, 1, 1, 2, 1, 1, 2, 0, 1, 4, 1, 1, 2, 1],
+  [2, 2, 2, 2, 0, 3, 2, 3, 2, 1, 4, 2, 2, 1],
+  [3, 3, 0, 2, 2, 3, 2, 2, 2, 1, 2, 4, 3, 2],
+  [2, 2, 3, 0, 1, 2, 1, 2, 2, 2, 2, 3, 4, 2],
+  [1, 0, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2, 2, 4],
 ];
-const YONI_FRIENDS = [
-  ['Horse', 'Elephant'], ['Sheep', 'Monkey'], ['Serpent', 'Rat'], ['Dog', 'Cat'],
-  ['Cow', 'Buffalo'], ['Deer', 'Mongoose'], ['Tiger', 'Lion'],
-];
+
+// Gana score by [groom gana][bride gana], 1 = Deva, 2 = Manushya, 3 = Rakshasa.
+const GANA_SCORES = {
+  1: { 1: 6, 2: 5, 3: 0 },
+  2: { 1: 4, 2: 6, 3: 0 },
+  3: { 1: 2, 2: 1, 3: 6 },
+};
 
 module.exports = {
   ZODIAC_SIGNS, NAKSHATRAS, NAKSHATRA_GANA, NAKSHATRA_LORDS, SIGN_VARNA,
-  SIGN_VASHYA, NAKSHATRA_YONI, PLANET_FRIENDSHIP, YONI_COMPATIBILITY,
-  YONI_ENEMIES, YONI_FRIENDS,
+  SIGN_VASHYA, VASHYA_SCORES, NAKSHATRA_YONI, YONI_ORDER, YONI_MATRIX, GANA_SCORES,
 };

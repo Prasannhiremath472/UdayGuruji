@@ -35,8 +35,9 @@ async function compareWithPartner(id, access, partnerInput) {
   // The native is the bride when female, otherwise the groom (a convention
   // the scoring needs; the koota scores are symmetric except Varna/Vashya).
   const nativeIsBride = kundali.gender === 'female';
-  const native = { moonSign: kundali.rashi, nakshatra: canonicalNakshatra(kundali.nakshatra) };
-  const partner = { moonSign: result.rashi, nakshatra: canonicalNakshatra(result.nakshatra) };
+  const moonDegree = (planets) => { const m = (planets || []).find((p) => p.planet === 'Moon'); return m ? Number(m.degree) : undefined; };
+  const native = { moonSign: kundali.rashi, nakshatra: canonicalNakshatra(kundali.nakshatra), moonDegree: moonDegree(kundali.planets) };
+  const partner = { moonSign: result.rashi, nakshatra: canonicalNakshatra(result.nakshatra), moonDegree: moonDegree(result.planets) };
   const groom = nativeIsBride ? partner : native;
   const bride = nativeIsBride ? native : partner;
   const local = calculateGunaMilan(groom, bride);

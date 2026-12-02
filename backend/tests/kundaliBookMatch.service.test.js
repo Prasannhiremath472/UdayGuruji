@@ -81,9 +81,11 @@ describe('live sample partner match (recorded from the real provider)', () => {
   it('has the expected shape', () => {
     expect(partnerMatch.local.kootas.map((k) => k.name)).toEqual(['Varna', 'Vashya', 'Tara', 'Yoni', 'Graha Maitri', 'Gana', 'Bhakoot', 'Nadi']);
     expect(Object.keys(partnerMatch.provider.kootas)).toHaveLength(8);
-    // The kootas that depend only on nakshatra distance / groups agree between the two calculators.
-    for (const name of ['Tara', 'Gana', 'Bhakoot', 'Nadi']) {
-      expect(partnerMatch.provider.kootas[name].score).toBe(partnerMatch.local.kootas.find((k) => k.name === name).score);
+    // The site's own Gun Milan reproduces the API koota by koota.
+    for (const k of partnerMatch.local.kootas) {
+      expect(partnerMatch.provider.kootas[k.name].score).toBe(k.score);
     }
+    expect(partnerMatch.local.totalScore).toBe(partnerMatch.provider.totalScore);
+    expect(partnerMatch.consistent).toBe(true);
   });
 });

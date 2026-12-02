@@ -125,13 +125,27 @@ generic birth (1 Jan 1990, 10:00, New Delhi). Regenerate the data with
 The book's toolbar has **Add partner for Gun Milan** (name, date, time and place of birth). The
 partner's details are sent to `POST /kundalis/:id/book/gun-milan`, used for that one calculation
 and **not stored**. The page shows the API's 36-point score as the authority, and the classical
-tables the site's Matching feature uses as a cross-check.
+site's own Gun Milan calculation as a cross-check.
 
-**Finding in the existing Matching feature:** on the live sample the two calculators disagree
-(API 25, local 27). Tara, Gana, Bhakoot and Nadi agree; Varna, Vashya, Yoni and Graha Maitri differ.
-The local code has a reversed Varna comparison, uses nakshatra lords instead of Moon-sign lords
-for Graha Maitri, and uses simplified Vashya/Yoni scoring. The book therefore relies on the API
-score. Fixing `gunaMilanService.js` (or switching Matching to the API score) is a separate task.
+**Matching accuracy (fixed):** while building this, the site's own Gun Milan (used by the
+Matching page) disagreed with the astrology API (live example: API 25, site 27). Causes: a reversed
+Varna comparison, Graha Maitri computed from nakshatra lords instead of Moon-sign lords (and with a
+non-classical friendship grid), a Nadi grouping by index mod 3 instead of the zig-zag
+Adi/Madhya/Antya/Antya/Madhya/Adi pattern, simplified Vashya/Yoni/Gana scoring, and Janma Tara
+not treated as unfavourable. All were corrected from the API's own behaviour.
+
+* **Evidence:** 201 random and targeted bride/groom pairs were recorded from the API
+  (`tests/fixtures/ashtakootSamples.json`); `tests/ashtakootParity.test.js` requires the site's
+  calculation to give the same score on every koota and the same total. All 105 distinct Yoni
+  pairs were checked individually (one cell of my first table was wrong: Horse-Deer is 2).
+* **Vashya for Sagittarius/Capricorn Moons** depends on the Moon's degree (Sagittarius: Manav
+  below 15, Chatushpada above; Capricorn: Chatushpada below 15, Jalachara above). Matching and the
+  book now pass the Moon's degree. Without it, the nakshatra is used and agrees with the API in
+  over 80% of those pairs.
+* **Effect on existing data:** matches already saved in `kundali_matches` keep their old stored
+  scores; new matches use the corrected scoring.
+* The API's 28th "star" (an Abhijit slot) has no equivalent in the 27-nakshatra system and is not
+  modelled.
 
 ## 6. Known limits
 
@@ -142,7 +156,6 @@ score. Fixing `gunaMilanService.js` (or switching Matching to the API score) is 
 * Rahu/Ketu aspects: only the 7th is applied (schools differ). Planet friendships follow BPHS.
 * Yoga and dosha definitions differ between schools; the rules used are listed in
   `bookAdvancedService.js` and each is stated mechanically in the book.
-* Two existing-code bugs were found and fixed on the way: the Gana table in
-  `constants/gunaMilanTables.js` had 8 nakshatras in the wrong group (changes the Gana koota in
-  Matching for those nakshatras), and Matching could not read the provider's nakshatra spellings
-  (e.g. "Poorvaashaada"); both Gun Milan and the book now normalise them.
+* Existing-code bugs found and fixed on the way: the Gana table had 8 nakshatras in the wrong
+  group; Matching could not read the provider's nakshatra spellings (e.g. "Poorvaashaada"); and the
+  Gun Milan problems listed in section 5.

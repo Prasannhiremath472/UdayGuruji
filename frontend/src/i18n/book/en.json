@@ -1017,7 +1017,7 @@
     "groom": "groom",
     "bride": "bride",
     "providerTitle": "Score from the astrology API",
-    "localTitle": "Cross-check with classical tables (simplified)",
+    "localTitle": "Cross-check with this site's own calculation",
     "koota": "Koota",
     "max": "Max",
     "score": "Score",
@@ -1030,12 +1030,12 @@
     "nadiDosha": "Nadi Dosha is indicated (Nadi score 0): both share the same Nadi.",
     "bhakootDosha": "Bhakoot Dosha is indicated (Bhakoot score 0).",
     "noDosha": "No Nadi or Bhakoot Dosha is indicated.",
-    "consistent": "Both calculations agree on the total score.",
-    "inconsistent": "The simplified cross-check differs from the astrology API on some kootas (total {{local}} against {{provider}}). The API score is the one to rely on.",
-    "providerDown": "The astrology API could not be reached, so only the simplified classical-table score is shown. Treat it as approximate.",
+    "consistent": "The astrology API and this site's own calculation agree on every koota.",
+    "inconsistent": "The site's own calculation differs from the astrology API on some kootas (total {{local}} against {{provider}}). The API score is the one to rely on.",
+    "providerDown": "The astrology API could not be reached, so the score shown comes from this site's own tables, which reproduce the API's results.",
     "moon": "Moon sign and nakshatra",
     "note": "Matching is one input in a decision; the whole horoscope, Dasha and personal circumstances matter too.",
-    "localShort": "cross-check"
+    "localShort": "site"
   },
   "toolbar2": {
     "partnerButton": "Add partner for Gun Milan",
