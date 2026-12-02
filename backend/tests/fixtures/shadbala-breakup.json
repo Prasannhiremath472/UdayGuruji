@@ -1,0 +1,61 @@
+{
+  "statusCode": 200,
+  "output": {
+    "Sun": {
+      "sthana": 134.76,
+      "kaala": 93.081,
+      "dig_balam": 45.117,
+      "chesta": 3.498,
+      "drik_balam": 14.25,
+      "naisargika": 60
+    },
+    "Moon": {
+      "sthana": 169.74,
+      "kaala": 234.024,
+      "dig_balam": 31.28,
+      "chesta": 16.396,
+      "drik_balam": -4.2,
+      "naisargika": 51.429
+    },
+    "Mars": {
+      "sthana": 231.03,
+      "kaala": 57.812,
+      "dig_balam": 55.352,
+      "chesta": 21.486,
+      "drik_balam": -0.17,
+      "naisargika": 17.143
+    },
+    "Mercury": {
+      "sthana": 108.695,
+      "kaala": 193.074,
+      "dig_balam": 49.968,
+      "chesta": 53.152,
+      "drik_balam": 10.43,
+      "naisargika": 25.714
+    },
+    "Jupiter": {
+      "sthana": 177.775,
+      "kaala": 243.984,
+      "dig_balam": 16.893,
+      "chesta": 28.986,
+      "drik_balam": -35.08,
+      "naisargika": 34.286
+    },
+    "Venus": {
+      "sthana": 173.93,
+      "kaala": 70.616,
+      "dig_balam": 23.47,
+      "chesta": 48.558,
+      "drik_balam": 7.81,
+      "naisargika": 42.857
+    },
+    "Saturn": {
+      "sthana": 157.485,
+      "kaala": 114.43,
+      "dig_balam": 13.408,
+      "chesta": 34.968,
+      "drik_balam": 12.96,
+      "naisargika": 8.571
+    }
+  }
+}

@@ -40,6 +40,16 @@ export async function getTransits(id, accessToken) {
   return res.data.data;
 }
 
+// The book is generated on first request (about 40 provider calls), so allow
+// far longer than the default request timeout; later requests are cached.
+export async function getKundaliBook(id, accessToken, { refresh = false } = {}) {
+  const params = {};
+  if (accessToken) params.accessToken = accessToken;
+  if (refresh) params.refresh = '1';
+  const res = await apiClient.get(`/kundalis/${id}/book`, { params, timeout: 120000 });
+  return res.data.data;
+}
+
 export function getPublicPdfUrl(id, accessToken) {
   const base = import.meta.env.VITE_API_BASE_URL || 'http://localhost:5000/api/v1';
   return `${base}/kundalis/${id}/pdf?accessToken=${encodeURIComponent(accessToken)}`;

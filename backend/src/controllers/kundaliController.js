@@ -1,5 +1,6 @@
 const kundaliService = require('../services/kundaliService');
 const pdfService = require('../services/pdfService');
+const kundaliBookService = require('../services/kundaliBookService');
 const brandRepository = require('../repositories/brandRepository');
 const env = require('../config/env');
 const asyncHandler = require('../utils/asyncHandler');
@@ -85,4 +86,13 @@ const getTransits = asyncHandler(async (req, res) => {
   return success(res, { message: 'Transits retrieved successfully', data: transits });
 });
 
-module.exports = { create, getById, search, remove, downloadPdf, getTransits, getMine, getPublicStats };
+const getBook = asyncHandler(async (req, res) => {
+  const book = await kundaliBookService.getBook(req.params.id, {
+    accessToken: req.query.accessToken,
+    isAuthenticated: Boolean(req.user),
+    refresh: req.query.refresh === '1',
+  });
+  return success(res, { message: 'Kundali book retrieved successfully', data: book });
+});
+
+module.exports = { getBook, create, getById, search, remove, downloadPdf, getTransits, getMine, getPublicStats };

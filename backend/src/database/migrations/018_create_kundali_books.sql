@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS kundali_books (
+  kundali_id INT UNSIGNED NOT NULL PRIMARY KEY,
+  book_json LONGTEXT NOT NULL,
+  generated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_kundali_books_kundali FOREIGN KEY (kundali_id) REFERENCES kundalis(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

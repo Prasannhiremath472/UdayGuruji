@@ -46,6 +46,9 @@ export default function KundaliDetailPage() {
           &larr; {t('common.back')}
         </Button>
         <div className="detail-toolbar-actions">
+          <Button variant="secondary" onClick={() => window.open(`/report/${kundali.id}/book`, '_blank')}>
+            {t('report.kundaliBook')}
+          </Button>
           <Button onClick={() => window.open(`/report/${kundali.id}/print?autoprint=1`, '_blank')}>
             {t('report.downloadPdf')}
           </Button>

@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import PublicLayout from './layouts/PublicLayout';
 import AdminLayout from './layouts/AdminLayout';
@@ -11,6 +12,8 @@ import ContactPage from './pages/customer/ContactPage';
 import KundaliFormPage from './pages/customer/KundaliFormPage';
 import KundaliReportPage from './pages/customer/KundaliReportPage';
 import KundaliPrintPage from './pages/customer/KundaliPrintPage';
+// Loaded on demand: the book and its translations are large and rarely needed.
+const KundaliBookPage = lazy(() => import('./pages/customer/KundaliBookPage'));
 import HoroscopePage from './pages/customer/HoroscopePage';
 import PanchangPage from './pages/customer/PanchangPage';
 import MuhuratPage from './pages/customer/MuhuratPage';
@@ -59,6 +62,7 @@ export default function App() {
       {/* Chrome-less print/PDF route: intentionally outside PublicLayout so
           Puppeteer renders only the report itself, with no nav/footer. */}
       <Route path="/report/:id/print" element={<KundaliPrintPage />} />
+      <Route path="/report/:id/book" element={<Suspense fallback={null}><KundaliBookPage /></Suspense>} />
 
       <Route path="/admin/login" element={<LoginPage />} />
       <Route element={<ProtectedRoute />}>

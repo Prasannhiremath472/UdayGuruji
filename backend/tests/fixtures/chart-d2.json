@@ -1,0 +1,83 @@
+{
+  "statusCode": 200,
+  "output": {
+    "0": {
+      "name": "Ascendant",
+      "isRetro": "false",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "1": {
+      "name": "Sun",
+      "isRetro": "false",
+      "current_sign": 4,
+      "house_number": 12
+    },
+    "2": {
+      "name": "Moon",
+      "isRetro": "false",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "3": {
+      "name": "Mars",
+      "isRetro": "false",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "4": {
+      "name": "Mercury",
+      "isRetro": "true",
+      "current_sign": 4,
+      "house_number": 12
+    },
+    "5": {
+      "name": "Jupiter",
+      "isRetro": "true",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "6": {
+      "name": "Venus",
+      "isRetro": "true",
+      "current_sign": 4,
+      "house_number": 12
+    },
+    "7": {
+      "name": "Saturn",
+      "isRetro": "false",
+      "current_sign": 4,
+      "house_number": 12
+    },
+    "8": {
+      "name": "Rahu",
+      "isRetro": "true",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "9": {
+      "name": "Ketu",
+      "isRetro": "true",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "10": {
+      "name": "Uranus",
+      "isRetro": "false",
+      "current_sign": 5,
+      "house_number": 1
+    },
+    "11": {
+      "name": "Neptune",
+      "isRetro": "false",
+      "current_sign": 4,
+      "house_number": 12
+    },
+    "12": {
+      "name": "Pluto",
+      "isRetro": "false",
+      "current_sign": 4,
+      "house_number": 12
+    }
+  }
+}

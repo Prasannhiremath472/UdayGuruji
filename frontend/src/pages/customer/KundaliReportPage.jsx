@@ -45,6 +45,12 @@ export default function KundaliReportPage() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [id, accessToken]);
 
+  const openBook = () => {
+    const qs = new URLSearchParams();
+    if (accessToken) qs.set('accessToken', accessToken);
+    window.open(`/report/${id}/book?${qs}`, '_blank');
+  };
+
   const openPrintView = () => {
     const qs = new URLSearchParams({ autoprint: '1' });
     if (accessToken) qs.set('accessToken', accessToken);
@@ -108,6 +114,7 @@ export default function KundaliReportPage() {
         {/* Opens the chrome-less print route, which renders every section
             one after another (the tabs here only show one at a time). */}
         <Button onClick={openPrintView}>{t('report.downloadPdf')}</Button>
+        <Button variant="secondary" onClick={openBook}>{t('report.kundaliBook')}</Button>
       </div>
       <Tabs tabs={tabs} />
     </div>

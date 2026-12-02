@@ -1,0 +1,54 @@
+{
+  "statusCode": 200,
+  "output": {
+    "Sun": {
+      "Shadbala": 350.70599999999996,
+      "rupas": 5.845,
+      "percentage_strength": 116.902,
+      "ishta_phala": 8.824,
+      "kashta_phala": 46.178
+    },
+    "Moon": {
+      "Shadbala": 498.66857,
+      "rupas": 8.311,
+      "percentage_strength": 138.519,
+      "ishta_phala": 22.541,
+      "kashta_phala": 35.566
+    },
+    "Mars": {
+      "Shadbala": 382.6528599999999,
+      "rupas": 6.378,
+      "percentage_strength": 127.551,
+      "ishta_phala": 27.823,
+      "kashta_phala": 30.384
+    },
+    "Mercury": {
+      "Shadbala": 441.03329,
+      "rupas": 7.351,
+      "percentage_strength": 105.008,
+      "ishta_phala": 35.954,
+      "kashta_phala": 15.631
+    },
+    "Jupiter": {
+      "Shadbala": 466.84371000000004,
+      "rupas": 7.781,
+      "percentage_strength": 119.704,
+      "ishta_phala": 38.88,
+      "kashta_phala": 15.603
+    },
+    "Venus": {
+      "Shadbala": 367.24114000000003,
+      "rupas": 6.121,
+      "percentage_strength": 111.285,
+      "ishta_phala": 41.331,
+      "kashta_phala": 16.852
+    },
+    "Saturn": {
+      "Shadbala": 341.822429,
+      "rupas": 5.697,
+      "percentage_strength": 113.941,
+      "ishta_phala": 37.099,
+      "kashta_phala": 22.73
+    }
+  }
+}

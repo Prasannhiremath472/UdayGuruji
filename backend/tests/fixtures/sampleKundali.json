@@ -1,0 +1,6134 @@
+{
+ "kundali": {
+  "id": 1,
+  "full_name": "Sample Native",
+  "gender": "male",
+  "date_of_birth": "1990-01-01",
+  "time_of_birth": "10:00:00",
+  "place_of_birth": "New Delhi, India",
+  "latitude": "28.613900",
+  "longitude": "77.209000",
+  "timezone": "Asia/Kolkata",
+  "utc_offset_minutes": 330,
+  "ayanamsa": "Lahiri",
+  "language_preference": "en",
+  "lagna": "Aquarius",
+  "rashi": "Aquarius",
+  "nakshatra": "Dhanishta",
+  "nakshatra_pada": 4,
+  "personality_summary": null,
+  "status": "completed",
+  "created_at": "2026-12-02T09:05:28.325Z",
+  "planets": [
+   {
+    "id": 1,
+    "planet": "Sun",
+    "sign": "Sagittarius",
+    "degree": 16.78172161630272,
+    "house": 11,
+    "nakshatra": "Poorvaashaada",
+    "nakshatra_pada": 2,
+    "retrograde": 0
+   },
+   {
+    "id": 2,
+    "planet": "Moon",
+    "sign": "Aquarius",
+    "degree": 5.971003011203152,
+    "house": 1,
+    "nakshatra": "Dhanishta",
+    "nakshatra_pada": 4,
+    "retrograde": 0
+   },
+   {
+    "id": 3,
+    "planet": "Mars",
+    "sign": "Scorpio",
+    "degree": 16.076180880077345,
+    "house": 10,
+    "nakshatra": "Anuradha",
+    "nakshatra_pada": 4,
+    "retrograde": 0
+   },
+   {
+    "id": 4,
+    "planet": "Mercury",
+    "sign": "Capricorn",
+    "degree": 2.03439507605799,
+    "house": 12,
+    "nakshatra": "Uttaraashaada",
+    "nakshatra_pada": 2,
+    "retrograde": 1
+   },
+   {
+    "id": 5,
+    "planet": "Jupiter",
+    "sign": "Gemini",
+    "degree": 11.452088466272542,
+    "house": 5,
+    "nakshatra": "Aardra",
+    "nakshatra_pada": 2,
+    "retrograde": 1
+   },
+   {
+    "id": 6,
+    "planet": "Venus",
+    "sign": "Capricorn",
+    "degree": 12.542686682062879,
+    "house": 12,
+    "nakshatra": "Sravanam",
+    "nakshatra_pada": 1,
+    "retrograde": 1
+   },
+   {
+    "id": 7,
+    "planet": "Saturn",
+    "sign": "Sagittarius",
+    "degree": 21.90725921294859,
+    "house": 11,
+    "nakshatra": "Poorvaashaada",
+    "nakshatra_pada": 3,
+    "retrograde": 0
+   },
+   {
+    "id": 8,
+    "planet": "Rahu",
+    "sign": "Capricorn",
+    "degree": 24.734953429621044,
+    "house": 12,
+    "nakshatra": "Dhanishta",
+    "nakshatra_pada": 1,
+    "retrograde": 1
+   },
+   {
+    "id": 9,
+    "planet": "Ketu",
+    "sign": "Cancer",
+    "degree": 24.734953429621044,
+    "house": 6,
+    "nakshatra": "Aaslesha",
+    "nakshatra_pada": 3,
+    "retrograde": 1
+   },
+   {
+    "id": 10,
+    "planet": "Uranus",
+    "sign": "Sagittarius",
+    "degree": 12.053728835423783,
+    "house": 11,
+    "nakshatra": "Moola",
+    "nakshatra_pada": 4,
+    "retrograde": 0
+   },
+   {
+    "id": 11,
+    "planet": "Neptune",
+    "sign": "Sagittarius",
+    "degree": 18.31297599396561,
+    "house": 11,
+    "nakshatra": "Poorvaashaada",
+    "nakshatra_pada": 2,
+    "retrograde": 0
+   },
+   {
+    "id": 12,
+    "planet": "Pluto",
+    "sign": "Libra",
+    "degree": 23.363471156968956,
+    "house": 9,
+    "nakshatra": "Visakha",
+    "nakshatra_pada": 2,
+    "retrograde": 0
+   }
+  ],
+  "charts": [
+   {
+    "id": 1,
+    "chart_type": "D1",
+    "chart_json": [
+     {
+      "house": 1,
+      "planets": [
+       "Moon"
+      ]
+     },
+     {
+      "house": 5,
+      "planets": [
+       "Jupiter"
+      ]
+     },
+     {
+      "house": 6,
+      "planets": [
+       "Ketu"
+      ]
+     },
+     {
+      "house": 9,
+      "planets": [
+       "Pluto"
+      ]
+     },
+     {
+      "house": 10,
+      "planets": [
+       "Mars"
+      ]
+     },
+     {
+      "house": 11,
+      "planets": [
+       "Sun",
+       "Saturn",
+       "Uranus",
+       "Neptune"
+      ]
+     },
+     {
+      "house": 12,
+      "planets": [
+       "Mercury",
+       "Venus",
+       "Rahu"
+      ]
+     }
+    ]
+   },
+   {
+    "id": 2,
+    "chart_type": "D9",
+    "chart_json": [
+     {
+      "house": 1,
+      "planets": [
+       "Saturn"
+      ]
+     },
+     {
+      "house": 2,
+      "planets": [
+       "Moon",
+       "Mars"
+      ]
+     },
+     {
+      "house": 4,
+      "planets": [
+       "Mercury",
+       "Jupiter"
+      ]
+     },
+     {
+      "house": 5,
+      "planets": [
+       "Ketu"
+      ]
+     },
+     {
+      "house": 7,
+      "planets": [
+       "Venus"
+      ]
+     },
+     {
+      "house": 8,
+      "planets": [
+       "Pluto"
+      ]
+     },
+     {
+      "house": 10,
+      "planets": [
+       "Uranus"
+      ]
+     },
+     {
+      "house": 11,
+      "planets": [
+       "Rahu"
+      ]
+     },
+     {
+      "house": 12,
+      "planets": [
+       "Sun",
+       "Neptune"
+      ]
+     }
+    ]
+   }
+  ],
+  "dashas": [
+   {
+    "id": 1,
+    "dasha_level": 1,
+    "planet": "Mars",
+    "start_date": "1983-05-14",
+    "end_date": "1990-05-14",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 2,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "1983-05-14",
+    "end_date": "1983-10-11",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 3,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "1983-10-11",
+    "end_date": "1984-10-28",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 4,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "1984-10-28",
+    "end_date": "1985-10-04",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 5,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "1985-10-04",
+    "end_date": "1986-11-13",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 6,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "1986-11-13",
+    "end_date": "1987-11-10",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 7,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "1987-11-10",
+    "end_date": "1988-04-07",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 8,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "1988-04-07",
+    "end_date": "1989-06-07",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 9,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "1989-06-07",
+    "end_date": "1989-10-13",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 10,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "1989-10-13",
+    "end_date": "1990-05-14",
+    "parent_dasha_id": 1
+   },
+   {
+    "id": 11,
+    "dasha_level": 1,
+    "planet": "Rahu",
+    "start_date": "1990-05-14",
+    "end_date": "2008-05-14",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 12,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "1990-05-14",
+    "end_date": "1993-01-24",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 13,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "1993-01-24",
+    "end_date": "1995-06-20",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 14,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "1995-06-20",
+    "end_date": "1998-04-26",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 15,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "1998-04-26",
+    "end_date": "2000-11-12",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 16,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2000-11-12",
+    "end_date": "2001-12-01",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 17,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2001-12-01",
+    "end_date": "2004-12-01",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 18,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2004-12-01",
+    "end_date": "2005-10-25",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 19,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2005-10-25",
+    "end_date": "2007-04-26",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 20,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2007-04-26",
+    "end_date": "2008-05-14",
+    "parent_dasha_id": 11
+   },
+   {
+    "id": 21,
+    "dasha_level": 1,
+    "planet": "Jupiter",
+    "start_date": "2008-05-14",
+    "end_date": "2024-05-14",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 22,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2008-05-14",
+    "end_date": "2010-07-02",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 23,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2010-07-02",
+    "end_date": "2013-01-12",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 24,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2013-01-12",
+    "end_date": "2015-04-20",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 25,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2015-04-20",
+    "end_date": "2016-03-26",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 26,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2016-03-26",
+    "end_date": "2018-11-25",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 27,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2018-11-25",
+    "end_date": "2019-09-13",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 28,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2019-09-13",
+    "end_date": "2021-01-12",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 29,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2021-01-12",
+    "end_date": "2021-12-19",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 30,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2021-12-19",
+    "end_date": "2024-05-14",
+    "parent_dasha_id": 21
+   },
+   {
+    "id": 31,
+    "dasha_level": 1,
+    "planet": "Saturn",
+    "start_date": "2024-05-14",
+    "end_date": "2043-05-15",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 32,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2024-05-14",
+    "end_date": "2027-05-18",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 33,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2027-05-18",
+    "end_date": "2030-01-25",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 34,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2030-01-25",
+    "end_date": "2031-03-06",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 35,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2031-03-06",
+    "end_date": "2034-05-05",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 36,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2034-05-05",
+    "end_date": "2035-04-17",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 37,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2035-04-17",
+    "end_date": "2036-11-16",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 38,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2036-11-16",
+    "end_date": "2037-12-26",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 39,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2037-12-26",
+    "end_date": "2040-11-01",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 40,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2040-11-01",
+    "end_date": "2043-05-15",
+    "parent_dasha_id": 31
+   },
+   {
+    "id": 41,
+    "dasha_level": 1,
+    "planet": "Mercury",
+    "start_date": "2043-05-15",
+    "end_date": "2060-05-14",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 42,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2043-05-15",
+    "end_date": "2045-10-10",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 43,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2045-10-10",
+    "end_date": "2046-10-08",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 44,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2046-10-08",
+    "end_date": "2049-08-08",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 45,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2049-08-08",
+    "end_date": "2050-06-14",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 46,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2050-06-14",
+    "end_date": "2051-11-14",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 47,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2051-11-14",
+    "end_date": "2052-11-10",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 48,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2052-11-10",
+    "end_date": "2055-05-30",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 49,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2055-05-30",
+    "end_date": "2057-09-04",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 50,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2057-09-04",
+    "end_date": "2060-05-14",
+    "parent_dasha_id": 41
+   },
+   {
+    "id": 51,
+    "dasha_level": 1,
+    "planet": "Ketu",
+    "start_date": "2060-05-14",
+    "end_date": "2067-05-15",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 52,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2060-05-14",
+    "end_date": "2060-10-10",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 53,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2060-10-10",
+    "end_date": "2061-12-10",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 54,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2061-12-10",
+    "end_date": "2062-04-17",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 55,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2062-04-17",
+    "end_date": "2062-11-16",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 56,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2062-11-16",
+    "end_date": "2063-04-15",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 57,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2063-04-15",
+    "end_date": "2064-05-02",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 58,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2064-05-02",
+    "end_date": "2065-04-08",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 59,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2065-04-08",
+    "end_date": "2066-05-18",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 60,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2066-05-18",
+    "end_date": "2067-05-15",
+    "parent_dasha_id": 51
+   },
+   {
+    "id": 61,
+    "dasha_level": 1,
+    "planet": "Venus",
+    "start_date": "2067-05-15",
+    "end_date": "2087-05-15",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 62,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2067-05-15",
+    "end_date": "2070-09-14",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 63,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2070-09-14",
+    "end_date": "2071-09-14",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 64,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2071-09-14",
+    "end_date": "2073-05-15",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 65,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2073-05-15",
+    "end_date": "2074-07-15",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 66,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2074-07-15",
+    "end_date": "2077-07-14",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 67,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2077-07-14",
+    "end_date": "2080-03-14",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 68,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2080-03-14",
+    "end_date": "2083-05-15",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 69,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2083-05-15",
+    "end_date": "2086-03-15",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 70,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2086-03-15",
+    "end_date": "2087-05-15",
+    "parent_dasha_id": 61
+   },
+   {
+    "id": 71,
+    "dasha_level": 1,
+    "planet": "Sun",
+    "start_date": "2087-05-15",
+    "end_date": "2093-05-15",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 72,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2087-05-15",
+    "end_date": "2087-09-02",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 73,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2087-09-02",
+    "end_date": "2088-03-02",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 74,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2088-03-02",
+    "end_date": "2088-07-08",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 75,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2088-07-08",
+    "end_date": "2089-06-02",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 76,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2089-06-02",
+    "end_date": "2090-03-21",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 77,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2090-03-21",
+    "end_date": "2091-03-03",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 78,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2091-03-03",
+    "end_date": "2092-01-08",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 79,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2092-01-08",
+    "end_date": "2092-05-14",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 80,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2092-05-14",
+    "end_date": "2093-05-15",
+    "parent_dasha_id": 71
+   },
+   {
+    "id": 81,
+    "dasha_level": 1,
+    "planet": "Moon",
+    "start_date": "2093-05-15",
+    "end_date": "2103-05-16",
+    "parent_dasha_id": null
+   },
+   {
+    "id": 82,
+    "dasha_level": 2,
+    "planet": "Moon",
+    "start_date": "2093-05-15",
+    "end_date": "2094-03-15",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 83,
+    "dasha_level": 2,
+    "planet": "Mars",
+    "start_date": "2094-03-15",
+    "end_date": "2094-10-14",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 84,
+    "dasha_level": 2,
+    "planet": "Rahu",
+    "start_date": "2094-10-14",
+    "end_date": "2096-04-14",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 85,
+    "dasha_level": 2,
+    "planet": "Jupiter",
+    "start_date": "2096-04-14",
+    "end_date": "2097-08-14",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 86,
+    "dasha_level": 2,
+    "planet": "Saturn",
+    "start_date": "2097-08-14",
+    "end_date": "2099-03-15",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 87,
+    "dasha_level": 2,
+    "planet": "Mercury",
+    "start_date": "2099-03-15",
+    "end_date": "2100-08-15",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 88,
+    "dasha_level": 2,
+    "planet": "Ketu",
+    "start_date": "2100-08-15",
+    "end_date": "2101-03-16",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 89,
+    "dasha_level": 2,
+    "planet": "Venus",
+    "start_date": "2101-03-16",
+    "end_date": "2102-11-15",
+    "parent_dasha_id": 81
+   },
+   {
+    "id": 90,
+    "dasha_level": 2,
+    "planet": "Sun",
+    "start_date": "2102-11-15",
+    "end_date": "2103-05-16",
+    "parent_dasha_id": 81
+   }
+  ],
+  "yogas": [],
+  "doshas": [
+   {
+    "id": 1,
+    "dosha_name": "Mangal Dosha (Manglik)",
+    "present": 0,
+    "description": "Mars is not placed in a house associated with Mangal Dosha (1, 2, 4, 7, 8, or 12 from the Lagna).",
+    "ai_explanation": null
+   },
+   {
+    "id": 2,
+    "dosha_name": "Kaal Sarp Dosha",
+    "present": 0,
+    "description": "The classical planets are not all hemmed between Rahu and Ketu - Kaal Sarp Dosha is not indicated.",
+    "ai_explanation": null
+   }
+  ],
+  "ashtakavarga": [
+   {
+    "id": 1,
+    "planet": "Sun",
+    "house": 3,
+    "points": 3
+   },
+   {
+    "id": 2,
+    "planet": "Sun",
+    "house": 4,
+    "points": 3
+   },
+   {
+    "id": 3,
+    "planet": "Sun",
+    "house": 5,
+    "points": 5
+   },
+   {
+    "id": 4,
+    "planet": "Sun",
+    "house": 6,
+    "points": 6
+   },
+   {
+    "id": 5,
+    "planet": "Sun",
+    "house": 7,
+    "points": 3
+   },
+   {
+    "id": 6,
+    "planet": "Sun",
+    "house": 8,
+    "points": 4
+   },
+   {
+    "id": 7,
+    "planet": "Sun",
+    "house": 9,
+    "points": 4
+   },
+   {
+    "id": 8,
+    "planet": "Sun",
+    "house": 10,
+    "points": 5
+   },
+   {
+    "id": 9,
+    "planet": "Sun",
+    "house": 11,
+    "points": 7
+   },
+   {
+    "id": 10,
+    "planet": "Sun",
+    "house": 12,
+    "points": 3
+   },
+   {
+    "id": 11,
+    "planet": "Sun",
+    "house": 1,
+    "points": 2
+   },
+   {
+    "id": 12,
+    "planet": "Sun",
+    "house": 2,
+    "points": 3
+   },
+   {
+    "id": 13,
+    "planet": "Moon",
+    "house": 3,
+    "points": 7
+   },
+   {
+    "id": 14,
+    "planet": "Moon",
+    "house": 4,
+    "points": 5
+   },
+   {
+    "id": 15,
+    "planet": "Moon",
+    "house": 5,
+    "points": 2
+   },
+   {
+    "id": 16,
+    "planet": "Moon",
+    "house": 6,
+    "points": 6
+   },
+   {
+    "id": 17,
+    "planet": "Moon",
+    "house": 7,
+    "points": 3
+   },
+   {
+    "id": 18,
+    "planet": "Moon",
+    "house": 8,
+    "points": 4
+   },
+   {
+    "id": 19,
+    "planet": "Moon",
+    "house": 9,
+    "points": 4
+   },
+   {
+    "id": 20,
+    "planet": "Moon",
+    "house": 10,
+    "points": 4
+   },
+   {
+    "id": 21,
+    "planet": "Moon",
+    "house": 11,
+    "points": 4
+   },
+   {
+    "id": 22,
+    "planet": "Moon",
+    "house": 12,
+    "points": 3
+   },
+   {
+    "id": 23,
+    "planet": "Moon",
+    "house": 1,
+    "points": 3
+   },
+   {
+    "id": 24,
+    "planet": "Moon",
+    "house": 2,
+    "points": 4
+   },
+   {
+    "id": 25,
+    "planet": "Mars",
+    "house": 3,
+    "points": 4
+   },
+   {
+    "id": 26,
+    "planet": "Mars",
+    "house": 4,
+    "points": 4
+   },
+   {
+    "id": 27,
+    "planet": "Mars",
+    "house": 5,
+    "points": 4
+   },
+   {
+    "id": 28,
+    "planet": "Mars",
+    "house": 6,
+    "points": 3
+   },
+   {
+    "id": 29,
+    "planet": "Mars",
+    "house": 7,
+    "points": 3
+   },
+   {
+    "id": 30,
+    "planet": "Mars",
+    "house": 8,
+    "points": 3
+   },
+   {
+    "id": 31,
+    "planet": "Mars",
+    "house": 9,
+    "points": 2
+   },
+   {
+    "id": 32,
+    "planet": "Mars",
+    "house": 10,
+    "points": 5
+   },
+   {
+    "id": 33,
+    "planet": "Mars",
+    "house": 11,
+    "points": 5
+   },
+   {
+    "id": 34,
+    "planet": "Mars",
+    "house": 12,
+    "points": 0
+   },
+   {
+    "id": 35,
+    "planet": "Mars",
+    "house": 1,
+    "points": 3
+   },
+   {
+    "id": 36,
+    "planet": "Mars",
+    "house": 2,
+    "points": 3
+   },
+   {
+    "id": 37,
+    "planet": "Mercury",
+    "house": 3,
+    "points": 3
+   },
+   {
+    "id": 38,
+    "planet": "Mercury",
+    "house": 4,
+    "points": 7
+   },
+   {
+    "id": 39,
+    "planet": "Mercury",
+    "house": 5,
+    "points": 3
+   },
+   {
+    "id": 40,
+    "planet": "Mercury",
+    "house": 6,
+    "points": 4
+   },
+   {
+    "id": 41,
+    "planet": "Mercury",
+    "house": 7,
+    "points": 4
+   },
+   {
+    "id": 42,
+    "planet": "Mercury",
+    "house": 8,
+    "points": 6
+   },
+   {
+    "id": 43,
+    "planet": "Mercury",
+    "house": 9,
+    "points": 3
+   },
+   {
+    "id": 44,
+    "planet": "Mercury",
+    "house": 10,
+    "points": 7
+   },
+   {
+    "id": 45,
+    "planet": "Mercury",
+    "house": 11,
+    "points": 5
+   },
+   {
+    "id": 46,
+    "planet": "Mercury",
+    "house": 12,
+    "points": 4
+   },
+   {
+    "id": 47,
+    "planet": "Mercury",
+    "house": 1,
+    "points": 3
+   },
+   {
+    "id": 48,
+    "planet": "Mercury",
+    "house": 2,
+    "points": 5
+   },
+   {
+    "id": 49,
+    "planet": "Jupiter",
+    "house": 3,
+    "points": 3
+   },
+   {
+    "id": 50,
+    "planet": "Jupiter",
+    "house": 4,
+    "points": 5
+   },
+   {
+    "id": 51,
+    "planet": "Jupiter",
+    "house": 5,
+    "points": 7
+   },
+   {
+    "id": 52,
+    "planet": "Jupiter",
+    "house": 6,
+    "points": 3
+   },
+   {
+    "id": 53,
+    "planet": "Jupiter",
+    "house": 7,
+    "points": 5
+   },
+   {
+    "id": 54,
+    "planet": "Jupiter",
+    "house": 8,
+    "points": 5
+   },
+   {
+    "id": 55,
+    "planet": "Jupiter",
+    "house": 9,
+    "points": 5
+   },
+   {
+    "id": 56,
+    "planet": "Jupiter",
+    "house": 10,
+    "points": 5
+   },
+   {
+    "id": 57,
+    "planet": "Jupiter",
+    "house": 11,
+    "points": 5
+   },
+   {
+    "id": 58,
+    "planet": "Jupiter",
+    "house": 12,
+    "points": 3
+   },
+   {
+    "id": 59,
+    "planet": "Jupiter",
+    "house": 1,
+    "points": 6
+   },
+   {
+    "id": 60,
+    "planet": "Jupiter",
+    "house": 2,
+    "points": 4
+   },
+   {
+    "id": 61,
+    "planet": "Venus",
+    "house": 3,
+    "points": 6
+   },
+   {
+    "id": 62,
+    "planet": "Venus",
+    "house": 4,
+    "points": 4
+   },
+   {
+    "id": 63,
+    "planet": "Venus",
+    "house": 5,
+    "points": 3
+   },
+   {
+    "id": 64,
+    "planet": "Venus",
+    "house": 6,
+    "points": 3
+   },
+   {
+    "id": 65,
+    "planet": "Venus",
+    "house": 7,
+    "points": 2
+   },
+   {
+    "id": 66,
+    "planet": "Venus",
+    "house": 8,
+    "points": 6
+   },
+   {
+    "id": 67,
+    "planet": "Venus",
+    "house": 9,
+    "points": 7
+   },
+   {
+    "id": 68,
+    "planet": "Venus",
+    "house": 10,
+    "points": 3
+   },
+   {
+    "id": 69,
+    "planet": "Venus",
+    "house": 11,
+    "points": 2
+   },
+   {
+    "id": 70,
+    "planet": "Venus",
+    "house": 12,
+    "points": 4
+   },
+   {
+    "id": 71,
+    "planet": "Venus",
+    "house": 1,
+    "points": 5
+   },
+   {
+    "id": 72,
+    "planet": "Venus",
+    "house": 2,
+    "points": 7
+   },
+   {
+    "id": 73,
+    "planet": "Saturn",
+    "house": 3,
+    "points": 5
+   },
+   {
+    "id": 74,
+    "planet": "Saturn",
+    "house": 4,
+    "points": 3
+   },
+   {
+    "id": 75,
+    "planet": "Saturn",
+    "house": 5,
+    "points": 3
+   },
+   {
+    "id": 76,
+    "planet": "Saturn",
+    "house": 6,
+    "points": 3
+   },
+   {
+    "id": 77,
+    "planet": "Saturn",
+    "house": 7,
+    "points": 2
+   },
+   {
+    "id": 78,
+    "planet": "Saturn",
+    "house": 8,
+    "points": 3
+   },
+   {
+    "id": 79,
+    "planet": "Saturn",
+    "house": 9,
+    "points": 5
+   },
+   {
+    "id": 80,
+    "planet": "Saturn",
+    "house": 10,
+    "points": 4
+   },
+   {
+    "id": 81,
+    "planet": "Saturn",
+    "house": 11,
+    "points": 5
+   },
+   {
+    "id": 82,
+    "planet": "Saturn",
+    "house": 12,
+    "points": 2
+   },
+   {
+    "id": 83,
+    "planet": "Saturn",
+    "house": 1,
+    "points": 2
+   },
+   {
+    "id": 84,
+    "planet": "Saturn",
+    "house": 2,
+    "points": 2
+   },
+   {
+    "id": 85,
+    "planet": "SARVA",
+    "house": 1,
+    "points": 24
+   },
+   {
+    "id": 86,
+    "planet": "SARVA",
+    "house": 2,
+    "points": 28
+   },
+   {
+    "id": 87,
+    "planet": "SARVA",
+    "house": 3,
+    "points": 31
+   },
+   {
+    "id": 88,
+    "planet": "SARVA",
+    "house": 4,
+    "points": 31
+   },
+   {
+    "id": 89,
+    "planet": "SARVA",
+    "house": 5,
+    "points": 27
+   },
+   {
+    "id": 90,
+    "planet": "SARVA",
+    "house": 6,
+    "points": 28
+   },
+   {
+    "id": 91,
+    "planet": "SARVA",
+    "house": 7,
+    "points": 22
+   },
+   {
+    "id": 92,
+    "planet": "SARVA",
+    "house": 8,
+    "points": 31
+   },
+   {
+    "id": 93,
+    "planet": "SARVA",
+    "house": 9,
+    "points": 30
+   },
+   {
+    "id": 94,
+    "planet": "SARVA",
+    "house": 10,
+    "points": 33
+   },
+   {
+    "id": 95,
+    "planet": "SARVA",
+    "house": 11,
+    "points": 33
+   },
+   {
+    "id": 96,
+    "planet": "SARVA",
+    "house": 12,
+    "points": 19
+   }
+  ]
+ },
+ "book": {
+  "kundaliId": 1,
+  "meta": {
+   "source": "freeastrologyapi.com",
+   "ayanamsha": "lahiri",
+   "observationPoint": "topocentric",
+   "generatedAt": "2026-12-02T09:05:28.336Z",
+   "asOf": "2026-12-02",
+   "validation": {
+    "chartsComplete": true,
+    "dashaTreeValid": true,
+    "dashaTreeErrors": [],
+    "pratyantarMatchesProvider": true
+   }
+  },
+  "provider": {
+   "charts": {
+    "status": "available",
+    "data": {
+     "D2": {
+      "ascendantSign": 5,
+      "ascendantSignName": "Leo",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 12,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 1,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 12,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 1,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 1,
+        "retrograde": true
+       }
+      ]
+     },
+     "D3": {
+      "ascendantSign": 11,
+      "ascendantSignName": "Aquarius",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 4,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 7,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 2,
+        "retrograde": true
+       }
+      ]
+     },
+     "D4": {
+      "ascendantSign": 11,
+      "ascendantSignName": "Aquarius",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 3,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 3,
+        "retrograde": true
+       }
+      ]
+     },
+     "D5": {
+      "ascendantSign": 1,
+      "ascendantSignName": "Aries",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 9,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 12,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 2,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 8,
+        "retrograde": true
+       }
+      ]
+     },
+     "D6": {
+      "ascendantSign": 1,
+      "ascendantSignName": "Aries",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 10,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 3,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 11,
+        "retrograde": true
+       }
+      ]
+     },
+     "D7": {
+      "ascendantSign": 11,
+      "ascendantSignName": "Aquarius",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 7,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 6,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 5,
+        "retrograde": true
+       }
+      ]
+     },
+     "D8": {
+      "ascendantSign": 9,
+      "ascendantSignName": "Sagittarius",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 5,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 11,
+        "retrograde": true
+       }
+      ]
+     },
+     "D9": {
+      "ascendantSign": 7,
+      "ascendantSignName": "Libra",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 12,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 4,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 4,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 5,
+        "retrograde": true
+       }
+      ]
+     },
+     "D10": {
+      "ascendantSign": 11,
+      "ascendantSignName": "Aquarius",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 11,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 6,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 4,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 10,
+        "retrograde": true
+       }
+      ]
+     },
+     "D11": {
+      "ascendantSign": 3,
+      "ascendantSignName": "Gemini",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 9,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 9,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 2,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 1,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 6,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 11,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 5,
+        "retrograde": true
+       }
+      ]
+     },
+     "D12": {
+      "ascendantSign": 11,
+      "ascendantSignName": "Aquarius",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 5,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 7,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 3,
+        "retrograde": true
+       }
+      ]
+     },
+     "D16": {
+      "ascendantSign": 6,
+      "ascendantSignName": "Virgo",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 12,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 8,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 10,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 2,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 9,
+        "retrograde": true
+       }
+      ]
+     },
+     "D20": {
+      "ascendantSign": 10,
+      "ascendantSignName": "Capricorn",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 7,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 10,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 5,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 3,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 10,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 8,
+        "retrograde": true
+       }
+      ]
+     },
+     "D24": {
+      "ascendantSign": 6,
+      "ascendantSignName": "Virgo",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 11,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 6,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 6,
+        "retrograde": true
+       }
+      ]
+     },
+     "D27": {
+      "ascendantSign": 8,
+      "ascendantSignName": "Scorpio",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 9,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 5,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 10,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 10,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 8,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 1,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 1,
+        "retrograde": true
+       }
+      ]
+     },
+     "D30": {
+      "ascendantSign": 1,
+      "ascendantSignName": "Aries",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 9,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 11,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 12,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 2,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 12,
+        "signName": "Pisces",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 10,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 10,
+        "retrograde": true
+       }
+      ]
+     },
+     "D40": {
+      "ascendantSign": 3,
+      "ascendantSignName": "Gemini",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 9,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 8,
+        "signName": "Scorpio",
+        "house": 6,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 9,
+        "signName": "Sagittarius",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 2,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 1,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 3,
+        "signName": "Gemini",
+        "house": 1,
+        "retrograde": true
+       }
+      ]
+     },
+     "D45": {
+      "ascendantSign": 8,
+      "ascendantSignName": "Scorpio",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 3,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 6,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 10,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 7,
+        "signName": "Libra",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 10,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 7,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 7,
+        "retrograde": true
+       }
+      ]
+     },
+     "D60": {
+      "ascendantSign": 3,
+      "ascendantSignName": "Gemini",
+      "planets": [
+       {
+        "planet": "Sun",
+        "sign": 6,
+        "signName": "Virgo",
+        "house": 4,
+        "retrograde": false
+       },
+       {
+        "planet": "Moon",
+        "sign": 10,
+        "signName": "Capricorn",
+        "house": 8,
+        "retrograde": false
+       },
+       {
+        "planet": "Mars",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Mercury",
+        "sign": 2,
+        "signName": "Taurus",
+        "house": 12,
+        "retrograde": true
+       },
+       {
+        "planet": "Jupiter",
+        "sign": 1,
+        "signName": "Aries",
+        "house": 11,
+        "retrograde": true
+       },
+       {
+        "planet": "Venus",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Saturn",
+        "sign": 4,
+        "signName": "Cancer",
+        "house": 2,
+        "retrograde": false
+       },
+       {
+        "planet": "Rahu",
+        "sign": 11,
+        "signName": "Aquarius",
+        "house": 9,
+        "retrograde": true
+       },
+       {
+        "planet": "Ketu",
+        "sign": 5,
+        "signName": "Leo",
+        "house": 3,
+        "retrograde": true
+       }
+      ]
+     }
+    },
+    "missing": {}
+   },
+   "shadbala": {
+    "status": "available",
+    "data": {
+     "summary": {
+      "Sun": {
+       "Shadbala": 350.70599999999996,
+       "rupas": 5.845,
+       "percentage_strength": 116.902,
+       "ishta_phala": 8.824,
+       "kashta_phala": 46.178
+      },
+      "Moon": {
+       "Shadbala": 498.66857,
+       "rupas": 8.311,
+       "percentage_strength": 138.519,
+       "ishta_phala": 22.541,
+       "kashta_phala": 35.566
+      },
+      "Mars": {
+       "Shadbala": 382.6528599999999,
+       "rupas": 6.378,
+       "percentage_strength": 127.551,
+       "ishta_phala": 27.823,
+       "kashta_phala": 30.384
+      },
+      "Mercury": {
+       "Shadbala": 441.03329,
+       "rupas": 7.351,
+       "percentage_strength": 105.008,
+       "ishta_phala": 35.954,
+       "kashta_phala": 15.631
+      },
+      "Jupiter": {
+       "Shadbala": 466.84371000000004,
+       "rupas": 7.781,
+       "percentage_strength": 119.704,
+       "ishta_phala": 38.88,
+       "kashta_phala": 15.603
+      },
+      "Venus": {
+       "Shadbala": 367.24114000000003,
+       "rupas": 6.121,
+       "percentage_strength": 111.285,
+       "ishta_phala": 41.331,
+       "kashta_phala": 16.852
+      },
+      "Saturn": {
+       "Shadbala": 341.822429,
+       "rupas": 5.697,
+       "percentage_strength": 113.941,
+       "ishta_phala": 37.099,
+       "kashta_phala": 22.73
+      }
+     },
+     "breakup": {
+      "Sun": {
+       "sthana": 134.76,
+       "kaala": 93.081,
+       "dig_balam": 45.117,
+       "chesta": 3.498,
+       "drik_balam": 14.25,
+       "naisargika": 60
+      },
+      "Moon": {
+       "sthana": 169.74,
+       "kaala": 234.024,
+       "dig_balam": 31.28,
+       "chesta": 16.396,
+       "drik_balam": -4.2,
+       "naisargika": 51.429
+      },
+      "Mars": {
+       "sthana": 231.03,
+       "kaala": 57.812,
+       "dig_balam": 55.352,
+       "chesta": 21.486,
+       "drik_balam": -0.17,
+       "naisargika": 17.143
+      },
+      "Mercury": {
+       "sthana": 108.695,
+       "kaala": 193.074,
+       "dig_balam": 49.968,
+       "chesta": 53.152,
+       "drik_balam": 10.43,
+       "naisargika": 25.714
+      },
+      "Jupiter": {
+       "sthana": 177.775,
+       "kaala": 243.984,
+       "dig_balam": 16.893,
+       "chesta": 28.986,
+       "drik_balam": -35.08,
+       "naisargika": 34.286
+      },
+      "Venus": {
+       "sthana": 173.93,
+       "kaala": 70.616,
+       "dig_balam": 23.47,
+       "chesta": 48.558,
+       "drik_balam": 7.81,
+       "naisargika": 42.857
+      },
+      "Saturn": {
+       "sthana": 157.485,
+       "kaala": 114.43,
+       "dig_balam": 13.408,
+       "chesta": 34.968,
+       "drik_balam": 12.96,
+       "naisargika": 8.571
+      }
+     }
+    }
+   },
+   "dashaNow": {
+    "status": "available",
+    "data": {
+     "asOf": "2026-12-02",
+     "maha": {
+      "planet": "Saturn",
+      "startDate": "2024-05-14",
+      "endDate": "2043-05-15"
+     },
+     "antar": {
+      "planet": "Saturn",
+      "startDate": "2024-05-14",
+      "endDate": "2027-05-18"
+     },
+     "pratyantar": {
+      "planet": "Rahu",
+      "startDate": "2026-07-10",
+      "endDate": "2026-12-22"
+     }
+    }
+   },
+   "panchang": {
+    "status": "available",
+    "data": {
+     "base": {
+      "tithi": {
+       "number": 5,
+       "name": "Panchami",
+       "paksha": "shukla",
+       "completes_at": "1990-01-02 07:49:39",
+       "left_precentage": 93.18
+      },
+      "nakshatra": {
+       "number": 23,
+       "name": "Dhanishta",
+       "starts_at": "1989-12-31 11:36:04",
+       "ends_at": "1990-01-01 11:55:55",
+       "remaining_percentage_at_given_time": 7.983990915459671
+      },
+      "yoga": {
+       "1": {
+        "number": 16,
+        "name": "Siddhi",
+        "completion": "1990-01-02 04:22:05",
+        "yoga_left_percentage": 82.10930332151634
+       },
+       "2": {
+        "number": 17,
+        "name": "Vyatipaata",
+        "completion": "1990-01-03 02:28:02"
+       }
+      },
+      "karana": {
+       "1": {
+        "number": 9,
+        "name": "Bava",
+        "karana_left_percentage": 86.3526189097854,
+        "completion": "1990-01-01 20:09:48"
+       },
+       "2": {
+        "number": 10,
+        "name": "Balava",
+        "completion": "1990-01-02 07:49:41"
+       },
+       "3": {
+        "number": 11,
+        "name": "Kaulava",
+        "completion": "1990-01-02 19:25:44"
+       }
+      },
+      "weekday": {
+       "weekday_number": 1,
+       "weekday_name": "Monday",
+       "vedic_weekday_number": 1,
+       "vedic_weekday_name": "Monday"
+      },
+      "sunrise": "7:13:59",
+      "sunset": "17:35:28"
+     },
+     "lunarMonth": {
+      "lunar_month_number": 10,
+      "lunar_month_name": "Pushyam",
+      "lunar_month_full_name": "Pushyam",
+      "adhika": 0,
+      "nija": 0,
+      "kshaya": 0
+     },
+     "ritu": {
+      "number": 6,
+      "name": "Sisira (Winter & Fall)"
+     },
+     "samvat": {
+      "status": "success",
+      "timestamp": "1990-03-27 00:17:01",
+      "saka_salivahana_number": 1911,
+      "saka_salivahana_name_number": 3,
+      "saka_salivahana_year_name": "Sukla",
+      "vikram_chaitradi_number": 2046,
+      "vikram_chaitradi_name_number": 17,
+      "vikram_chaitradi_year_name": "Svabhaanu"
+     },
+     "aayanam": "Dakshinayanam",
+     "horaAtBirth": {
+      "lord": "Jupiter",
+      "starts_at": "1990-01-01 09:13:45.250000",
+      "ends_at": "1990-01-01 10:13:45.875000"
+     },
+     "choghadiyaAtBirth": {
+      "name": "Shubh",
+      "starts_at": "1990-01-01 09:49:00",
+      "ends_at": "1990-01-01 11:06:38"
+     }
+    }
+   },
+   "bhavaChalit": {
+    "status": "unavailable",
+    "reason": "The astrology provider does not offer a Bhava Chalit chart",
+    "data": null
+   }
+  },
+  "calculated": {
+   "dasha": {
+    "tree": [
+     {
+      "planet": "Mars",
+      "startDate": "1983-05-14",
+      "endDate": "1990-05-14",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Mars",
+        "startDate": "1983-05-14",
+        "endDate": "1983-10-11",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "1983-10-11",
+        "endDate": "1984-10-28",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "1984-10-28",
+        "endDate": "1985-10-04",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "1985-10-04",
+        "endDate": "1986-11-13",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "1986-11-13",
+        "endDate": "1987-11-10",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "1987-11-10",
+        "endDate": "1988-04-07",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Venus",
+        "startDate": "1988-04-07",
+        "endDate": "1989-06-07",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Sun",
+        "startDate": "1989-06-07",
+        "endDate": "1989-10-13",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       },
+       {
+        "planet": "Moon",
+        "startDate": "1989-10-13",
+        "endDate": "1990-05-14",
+        "level": 2,
+        "parentId": 1,
+        "children": []
+       }
+      ]
+     },
+     {
+      "planet": "Rahu",
+      "startDate": "1990-05-14",
+      "endDate": "2008-05-14",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Rahu",
+        "startDate": "1990-05-14",
+        "endDate": "1993-01-24",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "1993-01-24",
+        "endDate": "1995-06-20",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "1995-06-20",
+        "endDate": "1998-04-26",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "1998-04-26",
+        "endDate": "2000-11-12",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2000-11-12",
+        "endDate": "2001-12-01",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2001-12-01",
+        "endDate": "2004-12-01",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2004-12-01",
+        "endDate": "2005-10-25",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2005-10-25",
+        "endDate": "2007-04-26",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2007-04-26",
+        "endDate": "2008-05-14",
+        "level": 2,
+        "parentId": 11,
+        "children": []
+       }
+      ]
+     },
+     {
+      "planet": "Jupiter",
+      "startDate": "2008-05-14",
+      "endDate": "2024-05-14",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Jupiter",
+        "startDate": "2008-05-14",
+        "endDate": "2010-07-02",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2010-07-02",
+        "endDate": "2013-01-12",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2013-01-12",
+        "endDate": "2015-04-20",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2015-04-20",
+        "endDate": "2016-03-26",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2016-03-26",
+        "endDate": "2018-11-25",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2018-11-25",
+        "endDate": "2019-09-13",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2019-09-13",
+        "endDate": "2021-01-12",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2021-01-12",
+        "endDate": "2021-12-19",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2021-12-19",
+        "endDate": "2024-05-14",
+        "level": 2,
+        "parentId": 21,
+        "children": []
+       }
+      ]
+     },
+     {
+      "planet": "Saturn",
+      "startDate": "2024-05-14",
+      "endDate": "2043-05-15",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Saturn",
+        "startDate": "2024-05-14",
+        "endDate": "2027-05-18",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2024-05-14",
+          "endDate": "2024-11-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2024-11-04",
+          "endDate": "2025-04-08"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2025-04-08",
+          "endDate": "2025-06-11"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2025-06-11",
+          "endDate": "2025-12-11"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2025-12-11",
+          "endDate": "2026-02-04"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2026-02-04",
+          "endDate": "2026-05-07"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2026-05-07",
+          "endDate": "2026-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2026-07-10",
+          "endDate": "2026-12-22"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2026-12-22",
+          "endDate": "2027-05-18"
+         }
+        ]
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2027-05-18",
+        "endDate": "2030-01-25",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2027-05-18",
+          "endDate": "2027-10-04"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2027-10-04",
+          "endDate": "2027-11-30"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2027-11-30",
+          "endDate": "2028-05-12"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2028-05-12",
+          "endDate": "2028-06-30"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2028-06-30",
+          "endDate": "2028-09-20"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2028-09-20",
+          "endDate": "2028-11-16"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2028-11-16",
+          "endDate": "2029-04-13"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2029-04-13",
+          "endDate": "2029-08-22"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2029-08-22",
+          "endDate": "2030-01-25"
+         }
+        ]
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2030-01-25",
+        "endDate": "2031-03-06",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2030-01-25",
+          "endDate": "2030-02-17"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2030-02-17",
+          "endDate": "2030-04-26"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2030-04-26",
+          "endDate": "2030-05-16"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2030-05-16",
+          "endDate": "2030-06-19"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2030-06-19",
+          "endDate": "2030-07-12"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2030-07-12",
+          "endDate": "2030-09-11"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2030-09-11",
+          "endDate": "2030-11-04"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2030-11-04",
+          "endDate": "2031-01-07"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2031-01-07",
+          "endDate": "2031-03-06"
+         }
+        ]
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2031-03-06",
+        "endDate": "2034-05-05",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2031-03-06",
+          "endDate": "2031-09-14"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2031-09-14",
+          "endDate": "2031-11-11"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2031-11-11",
+          "endDate": "2032-02-15"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2032-02-15",
+          "endDate": "2032-04-23"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2032-04-23",
+          "endDate": "2032-10-13"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2032-10-13",
+          "endDate": "2033-03-16"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2033-03-16",
+          "endDate": "2033-09-15"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2033-09-15",
+          "endDate": "2034-02-26"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2034-02-26",
+          "endDate": "2034-05-05"
+         }
+        ]
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2034-05-05",
+        "endDate": "2035-04-17",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2034-05-05",
+          "endDate": "2034-05-22"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2034-05-22",
+          "endDate": "2034-06-20"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2034-06-20",
+          "endDate": "2034-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2034-07-10",
+          "endDate": "2034-08-31"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2034-08-31",
+          "endDate": "2034-10-16"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2034-10-16",
+          "endDate": "2034-12-10"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2034-12-10",
+          "endDate": "2035-01-28"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2035-01-28",
+          "endDate": "2035-02-18"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2035-02-18",
+          "endDate": "2035-04-17"
+         }
+        ]
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2035-04-17",
+        "endDate": "2036-11-16",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2035-04-17",
+          "endDate": "2035-06-04"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2035-06-04",
+          "endDate": "2035-07-08"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2035-07-08",
+          "endDate": "2035-10-02"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2035-10-02",
+          "endDate": "2035-12-19"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2035-12-19",
+          "endDate": "2036-03-19"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2036-03-19",
+          "endDate": "2036-06-09"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2036-06-09",
+          "endDate": "2036-07-13"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2036-07-13",
+          "endDate": "2036-10-18"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2036-10-18",
+          "endDate": "2036-11-16"
+         }
+        ]
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2036-11-16",
+        "endDate": "2037-12-26",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2036-11-16",
+          "endDate": "2036-12-09"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2036-12-09",
+          "endDate": "2037-02-08"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2037-02-08",
+          "endDate": "2037-04-03"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2037-04-03",
+          "endDate": "2037-06-06"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2037-06-06",
+          "endDate": "2037-08-02"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2037-08-02",
+          "endDate": "2037-08-26"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2037-08-26",
+          "endDate": "2037-11-02"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2037-11-02",
+          "endDate": "2037-11-22"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2037-11-22",
+          "endDate": "2037-12-26"
+         }
+        ]
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2037-12-26",
+        "endDate": "2040-11-01",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2037-12-26",
+          "endDate": "2038-05-31"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2038-05-31",
+          "endDate": "2038-10-16"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2038-10-16",
+          "endDate": "2039-03-30"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2039-03-30",
+          "endDate": "2039-08-25"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2039-08-25",
+          "endDate": "2039-10-24"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2039-10-24",
+          "endDate": "2040-04-15"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2040-04-15",
+          "endDate": "2040-06-06"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2040-06-06",
+          "endDate": "2040-09-01"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2040-09-01",
+          "endDate": "2040-11-01"
+         }
+        ]
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2040-11-01",
+        "endDate": "2043-05-15",
+        "level": 2,
+        "parentId": 31,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2040-11-01",
+          "endDate": "2041-03-04"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2041-03-04",
+          "endDate": "2041-07-28"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2041-07-28",
+          "endDate": "2041-12-06"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2041-12-06",
+          "endDate": "2042-01-29"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2042-01-29",
+          "endDate": "2042-07-02"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2042-07-02",
+          "endDate": "2042-08-18"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2042-08-18",
+          "endDate": "2042-11-03"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2042-11-03",
+          "endDate": "2042-12-27"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2042-12-27",
+          "endDate": "2043-05-15"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "planet": "Mercury",
+      "startDate": "2043-05-15",
+      "endDate": "2060-05-14",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Mercury",
+        "startDate": "2043-05-15",
+        "endDate": "2045-10-10",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2043-05-15",
+          "endDate": "2043-09-16"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2043-09-16",
+          "endDate": "2043-11-06"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2043-11-06",
+          "endDate": "2044-04-01"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2044-04-01",
+          "endDate": "2044-05-15"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2044-05-15",
+          "endDate": "2044-07-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2044-07-27",
+          "endDate": "2044-09-16"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2044-09-16",
+          "endDate": "2045-01-26"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2045-01-26",
+          "endDate": "2045-05-23"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2045-05-23",
+          "endDate": "2045-10-10"
+         }
+        ]
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2045-10-10",
+        "endDate": "2046-10-08",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2045-10-10",
+          "endDate": "2045-10-31"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2045-10-31",
+          "endDate": "2045-12-30"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2045-12-30",
+          "endDate": "2046-01-17"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2046-01-17",
+          "endDate": "2046-02-17"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2046-02-17",
+          "endDate": "2046-03-10"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2046-03-10",
+          "endDate": "2046-05-03"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2046-05-03",
+          "endDate": "2046-06-21"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2046-06-21",
+          "endDate": "2046-08-17"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2046-08-17",
+          "endDate": "2046-10-08"
+         }
+        ]
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2046-10-08",
+        "endDate": "2049-08-08",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2046-10-08",
+          "endDate": "2047-03-29"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2047-03-29",
+          "endDate": "2047-05-20"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2047-05-20",
+          "endDate": "2047-08-14"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2047-08-14",
+          "endDate": "2047-10-13"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2047-10-13",
+          "endDate": "2048-03-17"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2048-03-17",
+          "endDate": "2048-08-02"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2048-08-02",
+          "endDate": "2049-01-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2049-01-13",
+          "endDate": "2049-06-08"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2049-06-08",
+          "endDate": "2049-08-08"
+         }
+        ]
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2049-08-08",
+        "endDate": "2050-06-14",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2049-08-08",
+          "endDate": "2049-08-23"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2049-08-23",
+          "endDate": "2049-09-18"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2049-09-18",
+          "endDate": "2049-10-06"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2049-10-06",
+          "endDate": "2049-11-21"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2049-11-21",
+          "endDate": "2050-01-02"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2050-01-02",
+          "endDate": "2050-02-20"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2050-02-20",
+          "endDate": "2050-04-05"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2050-04-05",
+          "endDate": "2050-04-23"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2050-04-23",
+          "endDate": "2050-06-14"
+         }
+        ]
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2050-06-14",
+        "endDate": "2051-11-14",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2050-06-14",
+          "endDate": "2050-07-27"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2050-07-27",
+          "endDate": "2050-08-26"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2050-08-26",
+          "endDate": "2050-11-12"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2050-11-12",
+          "endDate": "2051-01-20"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2051-01-20",
+          "endDate": "2051-04-12"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2051-04-12",
+          "endDate": "2051-06-24"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2051-06-24",
+          "endDate": "2051-07-24"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2051-07-24",
+          "endDate": "2051-10-19"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2051-10-19",
+          "endDate": "2051-11-14"
+         }
+        ]
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2051-11-14",
+        "endDate": "2052-11-10",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2051-11-14",
+          "endDate": "2051-12-05"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2051-12-05",
+          "endDate": "2052-01-28"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2052-01-28",
+          "endDate": "2052-03-16"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2052-03-16",
+          "endDate": "2052-05-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2052-05-13",
+          "endDate": "2052-07-03"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2052-07-03",
+          "endDate": "2052-07-24"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2052-07-24",
+          "endDate": "2052-09-22"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2052-09-22",
+          "endDate": "2052-10-10"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2052-10-10",
+          "endDate": "2052-11-10"
+         }
+        ]
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2052-11-10",
+        "endDate": "2055-05-30",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2052-11-10",
+          "endDate": "2053-03-29"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2053-03-29",
+          "endDate": "2053-07-31"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2053-07-31",
+          "endDate": "2053-12-26"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2053-12-26",
+          "endDate": "2054-05-07"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2054-05-07",
+          "endDate": "2054-06-30"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2054-06-30",
+          "endDate": "2054-12-02"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2054-12-02",
+          "endDate": "2055-01-18"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2055-01-18",
+          "endDate": "2055-04-05"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2055-04-05",
+          "endDate": "2055-05-30"
+         }
+        ]
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2055-05-30",
+        "endDate": "2057-09-04",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2055-05-30",
+          "endDate": "2055-09-17"
+         },
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2055-09-17",
+          "endDate": "2056-01-26"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2056-01-26",
+          "endDate": "2056-05-22"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2056-05-22",
+          "endDate": "2056-07-10"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2056-07-10",
+          "endDate": "2056-11-25"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2056-11-25",
+          "endDate": "2057-01-05"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2057-01-05",
+          "endDate": "2057-03-15"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2057-03-15",
+          "endDate": "2057-05-02"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2057-05-02",
+          "endDate": "2057-09-04"
+         }
+        ]
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2057-09-04",
+        "endDate": "2060-05-14",
+        "level": 2,
+        "parentId": 41,
+        "children": [
+         {
+          "level": 3,
+          "planet": "Saturn",
+          "startDate": "2057-09-04",
+          "endDate": "2058-02-06"
+         },
+         {
+          "level": 3,
+          "planet": "Mercury",
+          "startDate": "2058-02-06",
+          "endDate": "2058-06-25"
+         },
+         {
+          "level": 3,
+          "planet": "Ketu",
+          "startDate": "2058-06-25",
+          "endDate": "2058-08-22"
+         },
+         {
+          "level": 3,
+          "planet": "Venus",
+          "startDate": "2058-08-22",
+          "endDate": "2059-02-02"
+         },
+         {
+          "level": 3,
+          "planet": "Sun",
+          "startDate": "2059-02-02",
+          "endDate": "2059-03-23"
+         },
+         {
+          "level": 3,
+          "planet": "Moon",
+          "startDate": "2059-03-23",
+          "endDate": "2059-06-13"
+         },
+         {
+          "level": 3,
+          "planet": "Mars",
+          "startDate": "2059-06-13",
+          "endDate": "2059-08-09"
+         },
+         {
+          "level": 3,
+          "planet": "Rahu",
+          "startDate": "2059-08-09",
+          "endDate": "2060-01-03"
+         },
+         {
+          "level": 3,
+          "planet": "Jupiter",
+          "startDate": "2060-01-03",
+          "endDate": "2060-05-14"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "planet": "Ketu",
+      "startDate": "2060-05-14",
+      "endDate": "2067-05-15",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Ketu",
+        "startDate": "2060-05-14",
+        "endDate": "2060-10-10",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2060-10-10",
+        "endDate": "2061-12-10",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2061-12-10",
+        "endDate": "2062-04-17",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2062-04-17",
+        "endDate": "2062-11-16",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2062-11-16",
+        "endDate": "2063-04-15",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2063-04-15",
+        "endDate": "2064-05-02",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2064-05-02",
+        "endDate": "2065-04-08",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2065-04-08",
+        "endDate": "2066-05-18",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2066-05-18",
+        "endDate": "2067-05-15",
+        "level": 2,
+        "parentId": 51,
+        "children": []
+       }
+      ]
+     },
+     {
+      "planet": "Venus",
+      "startDate": "2067-05-15",
+      "endDate": "2087-05-15",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Venus",
+        "startDate": "2067-05-15",
+        "endDate": "2070-09-14",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2070-09-14",
+        "endDate": "2071-09-14",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2071-09-14",
+        "endDate": "2073-05-15",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2073-05-15",
+        "endDate": "2074-07-15",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2074-07-15",
+        "endDate": "2077-07-14",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2077-07-14",
+        "endDate": "2080-03-14",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2080-03-14",
+        "endDate": "2083-05-15",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2083-05-15",
+        "endDate": "2086-03-15",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2086-03-15",
+        "endDate": "2087-05-15",
+        "level": 2,
+        "parentId": 61,
+        "children": []
+       }
+      ]
+     },
+     {
+      "planet": "Sun",
+      "startDate": "2087-05-15",
+      "endDate": "2093-05-15",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Sun",
+        "startDate": "2087-05-15",
+        "endDate": "2087-09-02",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Moon",
+        "startDate": "2087-09-02",
+        "endDate": "2088-03-02",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2088-03-02",
+        "endDate": "2088-07-08",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2088-07-08",
+        "endDate": "2089-06-02",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2089-06-02",
+        "endDate": "2090-03-21",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2090-03-21",
+        "endDate": "2091-03-03",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2091-03-03",
+        "endDate": "2092-01-08",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2092-01-08",
+        "endDate": "2092-05-14",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2092-05-14",
+        "endDate": "2093-05-15",
+        "level": 2,
+        "parentId": 71,
+        "children": []
+       }
+      ]
+     },
+     {
+      "planet": "Moon",
+      "startDate": "2093-05-15",
+      "endDate": "2103-05-16",
+      "level": 1,
+      "parentId": null,
+      "children": [
+       {
+        "planet": "Moon",
+        "startDate": "2093-05-15",
+        "endDate": "2094-03-15",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Mars",
+        "startDate": "2094-03-15",
+        "endDate": "2094-10-14",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Rahu",
+        "startDate": "2094-10-14",
+        "endDate": "2096-04-14",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Jupiter",
+        "startDate": "2096-04-14",
+        "endDate": "2097-08-14",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Saturn",
+        "startDate": "2097-08-14",
+        "endDate": "2099-03-15",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Mercury",
+        "startDate": "2099-03-15",
+        "endDate": "2100-08-15",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Ketu",
+        "startDate": "2100-08-15",
+        "endDate": "2101-03-16",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Venus",
+        "startDate": "2101-03-16",
+        "endDate": "2102-11-15",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       },
+       {
+        "planet": "Sun",
+        "startDate": "2102-11-15",
+        "endDate": "2103-05-16",
+        "level": 2,
+        "parentId": 81,
+        "children": []
+       }
+      ]
+     }
+    ],
+    "current": {
+     "maha": {
+      "planet": "Saturn",
+      "startDate": "2024-05-14",
+      "endDate": "2043-05-15"
+     },
+     "antar": {
+      "planet": "Saturn",
+      "startDate": "2024-05-14",
+      "endDate": "2027-05-18"
+     },
+     "pratyantar": {
+      "level": 3,
+      "planet": "Rahu",
+      "startDate": "2026-07-10",
+      "endDate": "2026-12-22"
+     }
+    }
+   },
+   "houses": [
+    {
+     "house": 1,
+     "sign": "Aquarius",
+     "lord": "Saturn",
+     "lordHouse": 11,
+     "lordSign": "Sagittarius",
+     "lordDignity": "neutral",
+     "occupants": [
+      "Moon"
+     ],
+     "aspectedBy": [
+      "Mars",
+      "Jupiter",
+      "Saturn"
+     ]
+    },
+    {
+     "house": 2,
+     "sign": "Pisces",
+     "lord": "Jupiter",
+     "lordHouse": 5,
+     "lordSign": "Gemini",
+     "lordDignity": "neutral",
+     "occupants": [],
+     "aspectedBy": []
+    },
+    {
+     "house": 3,
+     "sign": "Aries",
+     "lord": "Mars",
+     "lordHouse": 10,
+     "lordSign": "Scorpio",
+     "lordDignity": "own",
+     "occupants": [],
+     "aspectedBy": [
+      "Pluto"
+     ]
+    },
+    {
+     "house": 4,
+     "sign": "Taurus",
+     "lord": "Venus",
+     "lordHouse": 12,
+     "lordSign": "Capricorn",
+     "lordDignity": "neutral",
+     "occupants": [],
+     "aspectedBy": [
+      "Mars"
+     ]
+    },
+    {
+     "house": 5,
+     "sign": "Gemini",
+     "lord": "Mercury",
+     "lordHouse": 12,
+     "lordSign": "Capricorn",
+     "lordDignity": "neutral",
+     "occupants": [
+      "Jupiter"
+     ],
+     "aspectedBy": [
+      "Sun",
+      "Mars",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+     ]
+    },
+    {
+     "house": 6,
+     "sign": "Cancer",
+     "lord": "Moon",
+     "lordHouse": 1,
+     "lordSign": "Aquarius",
+     "lordDignity": "neutral",
+     "occupants": [
+      "Ketu"
+     ],
+     "aspectedBy": [
+      "Mercury",
+      "Venus",
+      "Rahu"
+     ]
+    },
+    {
+     "house": 7,
+     "sign": "Leo",
+     "lord": "Sun",
+     "lordHouse": 11,
+     "lordSign": "Sagittarius",
+     "lordDignity": "neutral",
+     "occupants": [],
+     "aspectedBy": [
+      "Moon"
+     ]
+    },
+    {
+     "house": 8,
+     "sign": "Virgo",
+     "lord": "Mercury",
+     "lordHouse": 12,
+     "lordSign": "Capricorn",
+     "lordDignity": "neutral",
+     "occupants": [],
+     "aspectedBy": [
+      "Saturn"
+     ]
+    },
+    {
+     "house": 9,
+     "sign": "Libra",
+     "lord": "Venus",
+     "lordHouse": 12,
+     "lordSign": "Capricorn",
+     "lordDignity": "neutral",
+     "occupants": [
+      "Pluto"
+     ],
+     "aspectedBy": [
+      "Jupiter"
+     ]
+    },
+    {
+     "house": 10,
+     "sign": "Scorpio",
+     "lord": "Mars",
+     "lordHouse": 10,
+     "lordSign": "Scorpio",
+     "lordDignity": "own",
+     "occupants": [
+      "Mars"
+     ],
+     "aspectedBy": []
+    },
+    {
+     "house": 11,
+     "sign": "Sagittarius",
+     "lord": "Jupiter",
+     "lordHouse": 5,
+     "lordSign": "Gemini",
+     "lordDignity": "neutral",
+     "occupants": [
+      "Sun",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+     ],
+     "aspectedBy": [
+      "Jupiter"
+     ]
+    },
+    {
+     "house": 12,
+     "sign": "Capricorn",
+     "lord": "Saturn",
+     "lordHouse": 11,
+     "lordSign": "Sagittarius",
+     "lordDignity": "neutral",
+     "occupants": [
+      "Mercury",
+      "Venus",
+      "Rahu"
+     ],
+     "aspectedBy": [
+      "Ketu"
+     ]
+    }
+   ],
+   "aspects": [
+    {
+     "planet": "Sun",
+     "fromHouse": 11,
+     "offset": 7,
+     "targetHouse": 5,
+     "planetsAspected": [
+      "Jupiter"
+     ]
+    },
+    {
+     "planet": "Moon",
+     "fromHouse": 1,
+     "offset": 7,
+     "targetHouse": 7,
+     "planetsAspected": []
+    },
+    {
+     "planet": "Mars",
+     "fromHouse": 10,
+     "offset": 4,
+     "targetHouse": 1,
+     "planetsAspected": [
+      "Moon"
+     ]
+    },
+    {
+     "planet": "Mars",
+     "fromHouse": 10,
+     "offset": 7,
+     "targetHouse": 4,
+     "planetsAspected": []
+    },
+    {
+     "planet": "Mars",
+     "fromHouse": 10,
+     "offset": 8,
+     "targetHouse": 5,
+     "planetsAspected": [
+      "Jupiter"
+     ]
+    },
+    {
+     "planet": "Mercury",
+     "fromHouse": 12,
+     "offset": 7,
+     "targetHouse": 6,
+     "planetsAspected": [
+      "Ketu"
+     ]
+    },
+    {
+     "planet": "Jupiter",
+     "fromHouse": 5,
+     "offset": 5,
+     "targetHouse": 9,
+     "planetsAspected": [
+      "Pluto"
+     ]
+    },
+    {
+     "planet": "Jupiter",
+     "fromHouse": 5,
+     "offset": 7,
+     "targetHouse": 11,
+     "planetsAspected": [
+      "Sun",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+     ]
+    },
+    {
+     "planet": "Jupiter",
+     "fromHouse": 5,
+     "offset": 9,
+     "targetHouse": 1,
+     "planetsAspected": [
+      "Moon"
+     ]
+    },
+    {
+     "planet": "Venus",
+     "fromHouse": 12,
+     "offset": 7,
+     "targetHouse": 6,
+     "planetsAspected": [
+      "Ketu"
+     ]
+    },
+    {
+     "planet": "Saturn",
+     "fromHouse": 11,
+     "offset": 3,
+     "targetHouse": 1,
+     "planetsAspected": [
+      "Moon"
+     ]
+    },
+    {
+     "planet": "Saturn",
+     "fromHouse": 11,
+     "offset": 7,
+     "targetHouse": 5,
+     "planetsAspected": [
+      "Jupiter"
+     ]
+    },
+    {
+     "planet": "Saturn",
+     "fromHouse": 11,
+     "offset": 10,
+     "targetHouse": 8,
+     "planetsAspected": []
+    },
+    {
+     "planet": "Rahu",
+     "fromHouse": 12,
+     "offset": 7,
+     "targetHouse": 6,
+     "planetsAspected": [
+      "Ketu"
+     ]
+    },
+    {
+     "planet": "Ketu",
+     "fromHouse": 6,
+     "offset": 7,
+     "targetHouse": 12,
+     "planetsAspected": [
+      "Mercury",
+      "Venus",
+      "Rahu"
+     ]
+    },
+    {
+     "planet": "Uranus",
+     "fromHouse": 11,
+     "offset": 7,
+     "targetHouse": 5,
+     "planetsAspected": [
+      "Jupiter"
+     ]
+    },
+    {
+     "planet": "Neptune",
+     "fromHouse": 11,
+     "offset": 7,
+     "targetHouse": 5,
+     "planetsAspected": [
+      "Jupiter"
+     ]
+    },
+    {
+     "planet": "Pluto",
+     "fromHouse": 9,
+     "offset": 7,
+     "targetHouse": 3,
+     "planetsAspected": []
+    }
+   ],
+   "conjunctions": [
+    {
+     "house": 11,
+     "sign": "Sagittarius",
+     "planets": [
+      "Sun",
+      "Saturn",
+      "Uranus",
+      "Neptune"
+     ]
+    },
+    {
+     "house": 12,
+     "sign": "Capricorn",
+     "planets": [
+      "Mercury",
+      "Venus",
+      "Rahu"
+     ]
+    }
+   ],
+   "strengths": [
+    {
+     "planet": "Sun",
+     "sign": "Sagittarius",
+     "house": 11,
+     "dignity": "neutral",
+     "tone": "positive",
+     "shadbalaPercent": 116.902,
+     "rupas": 5.845
+    },
+    {
+     "planet": "Moon",
+     "sign": "Aquarius",
+     "house": 1,
+     "dignity": "neutral",
+     "tone": "positive",
+     "shadbalaPercent": 138.519,
+     "rupas": 8.311
+    },
+    {
+     "planet": "Mars",
+     "sign": "Scorpio",
+     "house": 10,
+     "dignity": "own",
+     "tone": "positive",
+     "shadbalaPercent": 127.551,
+     "rupas": 6.378
+    },
+    {
+     "planet": "Mercury",
+     "sign": "Capricorn",
+     "house": 12,
+     "dignity": "neutral",
+     "tone": "challenging",
+     "shadbalaPercent": 105.008,
+     "rupas": 7.351
+    },
+    {
+     "planet": "Jupiter",
+     "sign": "Gemini",
+     "house": 5,
+     "dignity": "neutral",
+     "tone": "positive",
+     "shadbalaPercent": 119.704,
+     "rupas": 7.781
+    },
+    {
+     "planet": "Venus",
+     "sign": "Capricorn",
+     "house": 12,
+     "dignity": "neutral",
+     "tone": "challenging",
+     "shadbalaPercent": 111.285,
+     "rupas": 6.121
+    },
+    {
+     "planet": "Saturn",
+     "sign": "Sagittarius",
+     "house": 11,
+     "dignity": "neutral",
+     "tone": "positive",
+     "shadbalaPercent": 113.941,
+     "rupas": 5.697
+    },
+    {
+     "planet": "Rahu",
+     "sign": "Capricorn",
+     "house": 12,
+     "dignity": null,
+     "tone": "challenging",
+     "shadbalaPercent": null,
+     "rupas": null
+    },
+    {
+     "planet": "Ketu",
+     "sign": "Cancer",
+     "house": 6,
+     "dignity": null,
+     "tone": "challenging",
+     "shadbalaPercent": null,
+     "rupas": null
+    },
+    {
+     "planet": "Uranus",
+     "sign": "Sagittarius",
+     "house": 11,
+     "dignity": null,
+     "tone": "positive",
+     "shadbalaPercent": null,
+     "rupas": null
+    },
+    {
+     "planet": "Neptune",
+     "sign": "Sagittarius",
+     "house": 11,
+     "dignity": null,
+     "tone": "positive",
+     "shadbalaPercent": null,
+     "rupas": null
+    },
+    {
+     "planet": "Pluto",
+     "sign": "Libra",
+     "house": 9,
+     "dignity": null,
+     "tone": "positive",
+     "shadbalaPercent": null,
+     "rupas": null
+    }
+   ],
+   "extraYogas": [
+    {
+     "key": "ruchakaYoga",
+     "name": "Ruchaka Yoga",
+     "planets": [
+      "Mars"
+     ],
+     "houses": [
+      10
+     ]
+    },
+    {
+     "key": "rajaYoga",
+     "name": "Raja Yoga",
+     "planets": [
+      "Venus",
+      "Mercury"
+     ],
+     "houses": [
+      12
+     ]
+    },
+    {
+     "key": "viparitaRajaYoga",
+     "name": "Viparita Raja Yoga",
+     "planets": [
+      "Mercury"
+     ],
+     "houses": [
+      8,
+      12
+     ]
+    },
+    {
+     "key": "anaphaYoga",
+     "name": "Anapha Yoga",
+     "planets": [
+      "Mercury",
+      "Venus"
+     ],
+     "houses": []
+    }
+   ],
+   "extraDoshas": [],
+   "kootaAttributes": {
+    "varna": "Shudra",
+    "vashya": "manav",
+    "gana": "Rakshasa",
+    "yoni": "Lion",
+    "nadi": "Madhya",
+    "rashiLord": "Saturn"
+   },
+   "transits": {
+    "status": "available",
+    "data": {
+     "generatedAt": "2026-12-02T09:05:28.396Z",
+     "transits": [
+      {
+       "planet": "Sun",
+       "currentSign": "Scorpio",
+       "houseFromNatalLagna": 10,
+       "retrograde": false,
+       "interpretation": "Sun brings focus and visibility to career, reputation, and public standing (house 10 from your Lagna)."
+      },
+      {
+       "planet": "Moon",
+       "currentSign": "Leo",
+       "houseFromNatalLagna": 7,
+       "retrograde": false,
+       "interpretation": "Moon stirs emotional attention toward partnerships, marriage, and business dealings (house 7 from your Lagna)."
+      },
+      {
+       "planet": "Mars",
+       "currentSign": "Leo",
+       "houseFromNatalLagna": 7,
+       "retrograde": false,
+       "interpretation": "Mars energizes and can create friction around partnerships, marriage, and business dealings (house 7 from your Lagna)."
+      },
+      {
+       "planet": "Mercury",
+       "currentSign": "Libra",
+       "houseFromNatalLagna": 9,
+       "retrograde": false,
+       "interpretation": "Mercury sharpens communication and decisions related to fortune, higher learning, and long journeys (house 9 from your Lagna)."
+      },
+      {
+       "planet": "Jupiter",
+       "currentSign": "Leo",
+       "houseFromNatalLagna": 7,
+       "retrograde": false,
+       "interpretation": "Jupiter brings growth and good fortune to partnerships, marriage, and business dealings (house 7 from your Lagna)."
+      },
+      {
+       "planet": "Venus",
+       "currentSign": "Libra",
+       "houseFromNatalLagna": 9,
+       "retrograde": false,
+       "interpretation": "Venus brings harmony and enjoyment to fortune, higher learning, and long journeys (house 9 from your Lagna)."
+      },
+      {
+       "planet": "Saturn",
+       "currentSign": "Pisces",
+       "houseFromNatalLagna": 2,
+       "retrograde": true,
+       "interpretation": "Saturn brings discipline, delay, or long-term restructuring to finances, family, and speech (house 2 from your Lagna)."
+      },
+      {
+       "planet": "Rahu",
+       "currentSign": "Aquarius",
+       "houseFromNatalLagna": 1,
+       "retrograde": true,
+       "interpretation": "Rahu brings ambition and unconventional shifts to self, health, and personal outlook (house 1 from your Lagna)."
+      },
+      {
+       "planet": "Ketu",
+       "currentSign": "Leo",
+       "houseFromNatalLagna": 7,
+       "retrograde": true,
+       "interpretation": "Ketu brings detachment or unexpected closure to partnerships, marriage, and business dealings (house 7 from your Lagna)."
+      },
+      {
+       "planet": "Uranus",
+       "currentSign": "Taurus",
+       "houseFromNatalLagna": 4,
+       "retrograde": true,
+       "interpretation": "Uranus is currently transiting home, comfort, and emotional foundation (house 4 from your Lagna)."
+      },
+      {
+       "planet": "Neptune",
+       "currentSign": "Pisces",
+       "houseFromNatalLagna": 2,
+       "retrograde": true,
+       "interpretation": "Neptune is currently transiting finances, family, and speech (house 2 from your Lagna)."
+      },
+      {
+       "planet": "Pluto",
+       "currentSign": "Capricorn",
+       "houseFromNatalLagna": 12,
+       "retrograde": false,
+       "interpretation": "Pluto is currently transiting expenses, rest, and letting go (house 12 from your Lagna)."
+      }
+     ]
+    }
+   },
+   "sadeSati": {
+    "active": true,
+    "phase": "setting",
+    "saturnFromMoon": 2
+   }
+  },
+  "interpretation": {
+   "lifeAreas": {
+    "marriage": {
+     "houses": [
+      {
+       "house": 7,
+       "sign": "Leo",
+       "lord": "Sun",
+       "lordHouse": 11,
+       "lordSign": "Sagittarius",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [
+        "Moon"
+       ],
+       "tone": "positive"
+      },
+      {
+       "house": 2,
+       "sign": "Pisces",
+       "lord": "Jupiter",
+       "lordHouse": 5,
+       "lordSign": "Gemini",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [],
+       "tone": "positive"
+      },
+      {
+       "house": 8,
+       "sign": "Virgo",
+       "lord": "Mercury",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [
+        "Saturn"
+       ],
+       "tone": "challenging"
+      }
+     ],
+     "significators": [
+      {
+       "planet": "Venus",
+       "house": 12,
+       "sign": "Capricorn",
+       "dignity": "neutral",
+       "tone": "challenging",
+       "shadbalaPercent": 111.285
+      }
+     ],
+     "divisional": {
+      "chart": "D9",
+      "houses": [
+       {
+        "house": 1,
+        "sign": "Libra",
+        "occupants": [
+         "Saturn"
+        ]
+       },
+       {
+        "house": 7,
+        "sign": "Aries",
+        "occupants": [
+         "Venus"
+        ]
+       }
+      ]
+     },
+     "mangalDosha": false
+    },
+    "career": {
+     "houses": [
+      {
+       "house": 10,
+       "sign": "Scorpio",
+       "lord": "Mars",
+       "lordHouse": 10,
+       "lordSign": "Scorpio",
+       "lordDignity": "own",
+       "occupants": [
+        "Mars"
+       ],
+       "aspectedBy": [],
+       "tone": "positive"
+      },
+      {
+       "house": 6,
+       "sign": "Cancer",
+       "lord": "Moon",
+       "lordHouse": 1,
+       "lordSign": "Aquarius",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Ketu"
+       ],
+       "aspectedBy": [
+        "Mercury",
+        "Venus",
+        "Rahu"
+       ],
+       "tone": "positive"
+      },
+      {
+       "house": 11,
+       "sign": "Sagittarius",
+       "lord": "Jupiter",
+       "lordHouse": 5,
+       "lordSign": "Gemini",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Sun",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+       ],
+       "aspectedBy": [
+        "Jupiter"
+       ],
+       "tone": "positive"
+      }
+     ],
+     "significators": [
+      {
+       "planet": "Sun",
+       "house": 11,
+       "sign": "Sagittarius",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 116.902
+      },
+      {
+       "planet": "Saturn",
+       "house": 11,
+       "sign": "Sagittarius",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 113.941
+      },
+      {
+       "planet": "Mercury",
+       "house": 12,
+       "sign": "Capricorn",
+       "dignity": "neutral",
+       "tone": "challenging",
+       "shadbalaPercent": 105.008
+      }
+     ],
+     "divisional": {
+      "chart": "D10",
+      "houses": [
+       {
+        "house": 10,
+        "sign": "Scorpio",
+        "occupants": [
+         "Ketu"
+        ]
+       }
+      ]
+     }
+    },
+    "finance": {
+     "houses": [
+      {
+       "house": 2,
+       "sign": "Pisces",
+       "lord": "Jupiter",
+       "lordHouse": 5,
+       "lordSign": "Gemini",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [],
+       "tone": "positive"
+      },
+      {
+       "house": 11,
+       "sign": "Sagittarius",
+       "lord": "Jupiter",
+       "lordHouse": 5,
+       "lordSign": "Gemini",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Sun",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+       ],
+       "aspectedBy": [
+        "Jupiter"
+       ],
+       "tone": "positive"
+      },
+      {
+       "house": 5,
+       "sign": "Gemini",
+       "lord": "Mercury",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Jupiter"
+       ],
+       "aspectedBy": [
+        "Sun",
+        "Mars",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+       ],
+       "tone": "challenging"
+      },
+      {
+       "house": 9,
+       "sign": "Libra",
+       "lord": "Venus",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Pluto"
+       ],
+       "aspectedBy": [
+        "Jupiter"
+       ],
+       "tone": "challenging"
+      }
+     ],
+     "significators": [
+      {
+       "planet": "Jupiter",
+       "house": 5,
+       "sign": "Gemini",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 119.704
+      },
+      {
+       "planet": "Venus",
+       "house": 12,
+       "sign": "Capricorn",
+       "dignity": "neutral",
+       "tone": "challenging",
+       "shadbalaPercent": 111.285
+      }
+     ],
+     "divisional": {
+      "chart": "D2",
+      "houses": [
+       {
+        "house": 1,
+        "sign": "Leo",
+        "occupants": [
+         "Moon",
+         "Mars",
+         "Jupiter",
+         "Rahu",
+         "Ketu"
+        ]
+       },
+       {
+        "house": 2,
+        "sign": "Virgo",
+        "occupants": []
+       }
+      ]
+     }
+    },
+    "education": {
+     "houses": [
+      {
+       "house": 4,
+       "sign": "Taurus",
+       "lord": "Venus",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [
+        "Mars"
+       ],
+       "tone": "challenging"
+      },
+      {
+       "house": 5,
+       "sign": "Gemini",
+       "lord": "Mercury",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Jupiter"
+       ],
+       "aspectedBy": [
+        "Sun",
+        "Mars",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+       ],
+       "tone": "challenging"
+      },
+      {
+       "house": 9,
+       "sign": "Libra",
+       "lord": "Venus",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Pluto"
+       ],
+       "aspectedBy": [
+        "Jupiter"
+       ],
+       "tone": "challenging"
+      }
+     ],
+     "significators": [
+      {
+       "planet": "Mercury",
+       "house": 12,
+       "sign": "Capricorn",
+       "dignity": "neutral",
+       "tone": "challenging",
+       "shadbalaPercent": 105.008
+      },
+      {
+       "planet": "Jupiter",
+       "house": 5,
+       "sign": "Gemini",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 119.704
+      }
+     ],
+     "divisional": {
+      "chart": "D24",
+      "houses": [
+       {
+        "house": 4,
+        "sign": "Sagittarius",
+        "occupants": [
+         "Moon"
+        ]
+       },
+       {
+        "house": 5,
+        "sign": "Capricorn",
+        "occupants": [
+         "Saturn"
+        ]
+       }
+      ]
+     }
+    },
+    "family": {
+     "houses": [
+      {
+       "house": 2,
+       "sign": "Pisces",
+       "lord": "Jupiter",
+       "lordHouse": 5,
+       "lordSign": "Gemini",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [],
+       "tone": "positive"
+      },
+      {
+       "house": 4,
+       "sign": "Taurus",
+       "lord": "Venus",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [
+        "Mars"
+       ],
+       "tone": "challenging"
+      },
+      {
+       "house": 3,
+       "sign": "Aries",
+       "lord": "Mars",
+       "lordHouse": 10,
+       "lordSign": "Scorpio",
+       "lordDignity": "own",
+       "occupants": [],
+       "aspectedBy": [
+        "Pluto"
+       ],
+       "tone": "positive"
+      },
+      {
+       "house": 5,
+       "sign": "Gemini",
+       "lord": "Mercury",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Jupiter"
+       ],
+       "aspectedBy": [
+        "Sun",
+        "Mars",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+       ],
+       "tone": "challenging"
+      },
+      {
+       "house": 9,
+       "sign": "Libra",
+       "lord": "Venus",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Pluto"
+       ],
+       "aspectedBy": [
+        "Jupiter"
+       ],
+       "tone": "challenging"
+      }
+     ],
+     "significators": [
+      {
+       "planet": "Moon",
+       "house": 1,
+       "sign": "Aquarius",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 138.519
+      },
+      {
+       "planet": "Sun",
+       "house": 11,
+       "sign": "Sagittarius",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 116.902
+      },
+      {
+       "planet": "Mars",
+       "house": 10,
+       "sign": "Scorpio",
+       "dignity": "own",
+       "tone": "positive",
+       "shadbalaPercent": 127.551
+      }
+     ],
+     "divisional": {
+      "chart": "D12",
+      "houses": [
+       {
+        "house": 1,
+        "sign": "Aquarius",
+        "occupants": []
+       },
+       {
+        "house": 4,
+        "sign": "Taurus",
+        "occupants": [
+         "Mars"
+        ]
+       },
+       {
+        "house": 9,
+        "sign": "Libra",
+        "occupants": [
+         "Jupiter",
+         "Rahu"
+        ]
+       }
+      ]
+     }
+    },
+    "health": {
+     "houses": [
+      {
+       "house": 1,
+       "sign": "Aquarius",
+       "lord": "Saturn",
+       "lordHouse": 11,
+       "lordSign": "Sagittarius",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Moon"
+       ],
+       "aspectedBy": [
+        "Mars",
+        "Jupiter",
+        "Saturn"
+       ],
+       "tone": "positive"
+      },
+      {
+       "house": 6,
+       "sign": "Cancer",
+       "lord": "Moon",
+       "lordHouse": 1,
+       "lordSign": "Aquarius",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Ketu"
+       ],
+       "aspectedBy": [
+        "Mercury",
+        "Venus",
+        "Rahu"
+       ],
+       "tone": "positive"
+      },
+      {
+       "house": 8,
+       "sign": "Virgo",
+       "lord": "Mercury",
+       "lordHouse": 12,
+       "lordSign": "Capricorn",
+       "lordDignity": "neutral",
+       "occupants": [],
+       "aspectedBy": [
+        "Saturn"
+       ],
+       "tone": "challenging"
+      },
+      {
+       "house": 12,
+       "sign": "Capricorn",
+       "lord": "Saturn",
+       "lordHouse": 11,
+       "lordSign": "Sagittarius",
+       "lordDignity": "neutral",
+       "occupants": [
+        "Mercury",
+        "Venus",
+        "Rahu"
+       ],
+       "aspectedBy": [
+        "Ketu"
+       ],
+       "tone": "positive"
+      }
+     ],
+     "significators": [
+      {
+       "planet": "Sun",
+       "house": 11,
+       "sign": "Sagittarius",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 116.902
+      },
+      {
+       "planet": "Moon",
+       "house": 1,
+       "sign": "Aquarius",
+       "dignity": "neutral",
+       "tone": "positive",
+       "shadbalaPercent": 138.519
+      }
+     ],
+     "divisional": {
+      "chart": "D6",
+      "houses": [
+       {
+        "house": 1,
+        "sign": "Aries",
+        "occupants": []
+       },
+       {
+        "house": 6,
+        "sign": "Virgo",
+        "occupants": []
+       }
+      ]
+     },
+     "lagnaLord": {
+      "planet": "Saturn",
+      "house": 11,
+      "dignity": "neutral",
+      "tone": "positive"
+     }
+    }
+   },
+   "remedies": {
+    "planets": [
+     {
+      "planet": "Mercury",
+      "reasons": [
+       {
+        "type": "dusthana",
+        "house": 12
+       }
+      ]
+     },
+     {
+      "planet": "Venus",
+      "reasons": [
+       {
+        "type": "dusthana",
+        "house": 12
+       }
+      ]
+     },
+     {
+      "planet": "Saturn",
+      "reasons": [
+       {
+        "type": "runningDasha"
+       },
+       {
+        "type": "sadeSati",
+        "phase": "setting"
+       }
+      ]
+     }
+    ],
+    "doshas": [],
+    "noRemedyNeeded": [
+     "Sun",
+     "Moon",
+     "Mars",
+     "Jupiter"
+    ]
+   }
+  }
+ }
+}

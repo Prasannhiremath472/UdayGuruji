@@ -24,10 +24,13 @@ const NAKSHATRAS = [
 ];
 
 // 1 = Deva, 2 = Manushya, 3 = Rakshasa - by nakshatra index (0-based).
+// Corrected to the classical list: Deva = Ashwini, Mrigashira, Punarvasu, Pushya,
+// Hasta, Swati, Anuradha, Shravana, Revati; Rakshasa = Krittika, Ashlesha, Magha,
+// Chitra, Vishakha, Jyeshtha, Mula, Dhanishta, Shatabhisha; the rest Manushya.
 const NAKSHATRA_GANA = [
-  1, 3, 3, 2, 2, 3, 1, 1, 3, 3, 3, 2,
-  2, 3, 2, 3, 1, 3, 3, 2, 2, 1, 1, 3,
-  3, 2, 1,
+  1, 2, 3, 2, 1, 2, 1, 1, 3, 3, 2, 2,
+  1, 3, 1, 3, 1, 3, 3, 2, 2, 1, 3, 3,
+  2, 2, 1,
 ];
 
 // Nakshatra lord cycle used for Vimshottari Dasha, reused here for Graha Maitri.
